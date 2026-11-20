@@ -1,0 +1,16 @@
+{
+  "full_description": "Use three arms to sort three wooden blocks into their assigned zones: left arm to red, right arm to blue, and third arm to green.",
+  "schema": "{A} denotes the wooden block variant shared by all three assigned objects.",
+  "seen": [
+    "Sort three copies of {A} into the red, blue, and green zones using their assigned arms.",
+    "Move copies of {A} with the left, right, and third arms into the red, blue, and green zones, respectively.",
+    "Place copies of {A} in red with the left arm, blue with the right arm, and green with the third arm.",
+    "Use three arms to place one copy of {A} in each assigned zone: red, blue, and green."
+  ],
+  "unseen": [
+    "Organize three copies of {A} into red, blue, and green zones with the assigned arms.",
+    "Put copies of {A} in the red, blue, and green zones with the left, right, and third arms, respectively.",
+    "Finish with one copy of {A} in each zone: red, blue, and green, using the assigned arms.",
+    "With three arms, sort copies of {A} into red, blue, and green zones and release them."
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "format": "panda_layout_split_v1",
+  "version": "teacher20-development-v1",
+  "cases": [
+    {
+      "episode_seed": 2026111701,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111701,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.244757274994,
+            0.096874690976
+          ],
+          [
+            0.242444012819,
+            0.098673570039
+          ],
+          [
+            0.007248058779,
+            0.018522082844
+          ]
+        ],
+        "stack_xy": [
+          -0.001146947989,
+          -0.082059363207
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-e6b4182604ea5f7d8646f331"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111702,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111702,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.24414393732,
+            0.093588472652
+          ],
+          [
+            0.247812562699,
+            0.10836419401
+          ],
+          [
+            -0.006347245339,
+            0.022814612566
+          ]
+        ],
+        "stack_xy": [
+          -0.004164443731,
+          -0.089638045755
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-1043a1092d00e6c477a0feb2"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111703,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111703,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.240010793569,
+            0.106979763249
+          ],
+          [
+            0.233652038792,
+            0.101399069739
+          ],
+          [
+            -0.000595578971,
+            0.022584269603
+          ]
+        ],
+        "stack_xy": [
+          0.000459887753,
+          -0.072736519038
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-38636b9d88dc62e37e4fb819"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111704,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111704,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.233308648506,
+            0.105464357834
+          ],
+          [
+            0.230503123864,
+            0.108171964859
+          ],
+          [
+            -0.001640458403,
+            0.015938082375
+          ]
+        ],
+        "stack_xy": [
+          0.002118043681,
+          -0.07722398488
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-32794b712f347934753bce44"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111705,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111705,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.230018275795,
+            0.09076239512
+          ],
+          [
+            0.242000912954,
+            0.099887617656
+          ],
+          [
+            0.004547952279,
+            0.01180720347
+          ]
+        ],
+        "stack_xy": [
+          0.009019832086,
+          -0.081615506283
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-684c0ec6a2ae932cfd9cfdad"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111706,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111706,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.249315236012,
+            0.105317312375
+          ],
+          [
+            0.246552948836,
+            0.095888035999
+          ],
+          [
+            0.007824475969,
+            0.016759753146
+          ]
+        ],
+        "stack_xy": [
+          0.001372683121,
+          -0.078956369117
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-0bff29a9fdda3808243f4103"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111707,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111707,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.248996745273,
+            0.105603997837
+          ],
+          [
+            0.231528946979,
+            0.105629429346
+          ],
+          [
+            -0.005341313664,
+            0.028755930061
+          ]
+        ],
+        "stack_xy": [
+          -0.002425088489,
+          -0.081587173426
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-29767fe6491772a90d64e0f5"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111708,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111708,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.231787401623,
+            0.093855844911
+          ],
+          [
+            0.237200521529,
+            0.101837940876
+          ],
+          [
+            0.006322224218,
+            0.018930776091
+          ]
+        ],
+        "stack_xy": [
+          -0.007446851032,
+          -0.074669273998
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-b307565810a236ae8e725fd1"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111709,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111709,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.232587406055,
+            0.094686004108
+          ],
+          [
+            0.232236627625,
+            0.101041942603
+          ],
+          [
+            0.006701642544,
+            0.018874507732
+          ]
+        ],
+        "stack_xy": [
+          0.003623795376,
+          -0.087271087222
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-d9c030760c461e3b750bab60"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111710,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111710,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.249889267263,
+            0.099942010803
+          ],
+          [
+            0.244236809358,
+            0.108305989762
+          ],
+          [
+            0.00422082903,
+            0.020168103137
+          ]
+        ],
+        "stack_xy": [
+          0.00068472435,
+          -0.078358262731
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-c2e9801aee6cb8f0c1e67942"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111711,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111711,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.239645025096,
+            0.101230679559
+          ],
+          [
+            0.231793283829,
+            0.106478238466
+          ],
+          [
+            0.007964177978,
+            0.012454415862
+          ]
+        ],
+        "stack_xy": [
+          0.001194350604,
+          -0.082767186675
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-857d2b174d5bc909fe03d66d"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111712,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111712,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.239652169092,
+            0.107386351811
+          ],
+          [
+            0.231416968718,
+            0.108975824767
+          ],
+          [
+            0.005184872562,
+            0.025258515517
+          ]
+        ],
+        "stack_xy": [
+          -0.00852353189,
+          -0.082490728655
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-711246e2dc8d86fef0811b43"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111713,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111713,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.231710106236,
+            0.100176670224
+          ],
+          [
+            0.230147133192,
+            0.093321156504
+          ],
+          [
+            0.003495910533,
+            0.029919554779
+          ]
+        ],
+        "stack_xy": [
+          0.000914885448,
+          -0.088664969894
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-283bb51c8397f91171628afb"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111714,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111714,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.23391327641,
+            0.101211508465
+          ],
+          [
+            0.239420869221,
+            0.10477580684
+          ],
+          [
+            -0.006465917549,
+            0.011120778061
+          ]
+        ],
+        "stack_xy": [
+          -0.004933890676,
+          -0.083883629278
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-1a0caff409d32b132d3d307d"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111715,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111715,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.238485885766,
+            0.097136136321
+          ],
+          [
+            0.243880006705,
+            0.109912314459
+          ],
+          [
+            -0.001043199406,
+            0.027602175807
+          ]
+        ],
+        "stack_xy": [
+          -0.000325890474,
+          -0.084552617255
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-61ddb25f0dd0a10fb1380279"
+      },
+      "reason": "additional complete teacher development data"
+    },
+    {
+      "episode_seed": 2026111716,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111716,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.245933464627,
+            0.109667346739
+          ],
+          [
+            0.24081680679,
+            0.105088576239
+          ],
+          [
+            0.004979836736,
+            0.024852860669
+          ]
+        ],
+        "stack_xy": [
+          0.006825104769,
+          -0.089324610544
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-5092991ccdce74794ed7d9b7"
+      },
+      "reason": "additional complete teacher development data"
+    }
+  ],
+  "execution_order": [
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705,
+    2026111706,
+    2026111707,
+    2026111708,
+    2026111709,
+    2026111710,
+    2026111711,
+    2026111712,
+    2026111713,
+    2026111714,
+    2026111715,
+    2026111716
+  ],
+  "teacher_stride": 100,
+  "max_requests": 1000
+}

@@ -1,0 +1,153 @@
+{
+  "format": "panda_layout_split_v1",
+  "version": "dp20-development-evaluation-v1",
+  "cases": [
+    {
+      "episode_seed": 0,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 0,
+        "mode": "fixed",
+        "starts": [
+          [
+            -0.24,
+            0.1
+          ],
+          [
+            0.24,
+            0.1
+          ],
+          [
+            0.0,
+            0.02
+          ]
+        ],
+        "stack_xy": [
+          0.0,
+          -0.08
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-e9edc3db09e0a282bd637f08"
+      }
+    },
+    {
+      "episode_seed": 2026111710,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111710,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.249889267263,
+            0.099942010803
+          ],
+          [
+            0.244236809358,
+            0.108305989762
+          ],
+          [
+            0.00422082903,
+            0.020168103137
+          ]
+        ],
+        "stack_xy": [
+          0.00068472435,
+          -0.078358262731
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-c2e9801aee6cb8f0c1e67942"
+      }
+    },
+    {
+      "episode_seed": 2026111716,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026111716,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.245933464627,
+            0.109667346739
+          ],
+          [
+            0.24081680679,
+            0.105088576239
+          ],
+          [
+            0.004979836736,
+            0.024852860669
+          ]
+        ],
+        "stack_xy": [
+          0.006825104769,
+          -0.089324610544
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-5092991ccdce74794ed7d9b7"
+      }
+    }
+  ]
+}

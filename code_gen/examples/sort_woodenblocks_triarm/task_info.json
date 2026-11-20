@@ -1,0 +1,34 @@
+{
+  "task_name": "sort_woodenblocks_triarm",
+  "task_description": "Use three arms to sort three wooden blocks into separate colored zones. arm_0 moves block_0 to the red zone, arm_1 moves block_1 to the blue zone, and arm_2 moves block_2 to the green zone. Complete each arm sequentially: grasp using a candidate contact point, lift 10 cm in world Z, place at get_sort_target(arm), release, retreat 10 cm in world Z, and return that arm to origin. Use the helper contract: functional_point_id=None (default), constrain=\"free\", pre_dis=0.08, dis=0.0, is_open=True, pre_dis_axis=[0.0, 0.0, -1.0]. The target frame is world-aligned; do not substitute the block quaternion. free still aligns actor local +Y with target +Z. Stop on every failed move. For this task use contact_point_id=0 for arm_0 and arm_1, and contact_point_id=1 for arm_2. The task-local selector checks approach, grasp and lift candidates; these choices do not certify the asset for other tasks. Only generate expert code; do not claim physical success.",
+  "actor_list": {
+    "self.block_0": {
+      "name": "wooden block 0",
+      "description": "Official wooden block variant 3, independent copy with provisional narrow-side grasp references.",
+      "modelname": "triarm_woodenblock_annotated",
+      "model_id": 3
+    },
+    "self.block_1": {
+      "name": "wooden block 1",
+      "description": "Official wooden block variant 3, independent copy with provisional narrow-side grasp references.",
+      "modelname": "triarm_woodenblock_annotated",
+      "model_id": 3
+    },
+    "self.block_2": {
+      "name": "wooden block 2",
+      "description": "Official wooden block variant 3, independent copy with provisional narrow-side grasp references.",
+      "modelname": "triarm_woodenblock_annotated",
+      "model_id": 3
+    }
+  },
+  "arm_roles": {
+    "arm_0": "block_0",
+    "arm_1": "block_1",
+    "arm_2": "block_2"
+  },
+  "task_helpers": [
+    "get_sort_target"
+  ],
+  "current_code": "class gpt_sort_woodenblocks_triarm(sort_woodenblocks_triarm):\n    def play_once(self):\n        pass\n"
+}
+

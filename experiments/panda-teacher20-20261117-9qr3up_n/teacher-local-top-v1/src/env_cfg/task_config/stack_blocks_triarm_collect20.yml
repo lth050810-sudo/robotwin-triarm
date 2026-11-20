@@ -1,0 +1,115 @@
+panda_stack_collection_v1: true
+render_freq: 0
+episode_num: 3
+use_seed: false
+save_freq: 15
+clear_cache_freq: 1
+collect_data: true
+save_data: true
+eval_video_log: false
+save_path: data/stack_blocks_triarm_panda_v1
+language_num: 4
+eval_instruction: seen
+robot_mode: tri_arm
+arm_order:
+- arm_0
+- arm_1
+- arm_2
+embodiment_name: franka_panda_triarm
+robot_profile: env_cfg/robot_profiles/tri_panda.yml
+robots:
+- id: panda_0
+  embodiment: franka-panda
+  base_pose:
+  - -0.65
+  - 0.0
+  - 0.75
+  - 1.0
+  - 0.0
+  - 0.0
+  - 0.0
+  initial_arm_qpos:
+  - 0.0
+  - 0.19634954084936207
+  - 0.0
+  - -2.617993877991494
+  - 0.0
+  - 2.941592653589793
+  - 0.7853981633974483
+  arms:
+  - id: arm_0
+    slot: 0
+- id: panda_1
+  embodiment: franka-panda
+  base_pose:
+  - 0.65
+  - 0.0
+  - 0.75
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+  initial_arm_qpos:
+  - 0.0
+  - 0.19634954084936207
+  - 0.0
+  - -2.617993877991494
+  - 0.0
+  - 2.941592653589793
+  - 0.7853981633974483
+  arms:
+  - id: arm_1
+    slot: 0
+- id: panda_2
+  embodiment: franka-panda
+  base_pose:
+  - 0.0
+  - 0.65
+  - 0.75
+  - 0.7071067811865476
+  - 0.0
+  - 0.0
+  - -0.7071067811865476
+  initial_arm_qpos:
+  - 0.0
+  - 0.19634954084936207
+  - 0.0
+  - -2.617993877991494
+  - 0.0
+  - 2.941592653589793
+  - 0.7853981633974483
+  arms:
+  - id: arm_2
+    slot: 0
+domain_randomization:
+  random_background: false
+  cluttered_table: false
+  clean_background_rate: 1
+  random_head_camera_dis: 0
+  random_table_height: 0
+  random_light: false
+  crazy_random_light_rate: 0
+  random_embodiment: false
+camera:
+  head_camera_type: D435
+  wrist_camera_type: D435
+  collect_head_camera: true
+  collect_wrist_camera: true
+data_schema: v2_triarm
+data_type:
+  rgb: true
+  third_view: true
+  depth: false
+  pointcloud: false
+  observer: false
+  endpose: true
+  qpos: true
+  mesh_segmentation: false
+  actor_segmentation: false
+pcd_down_sample_num: 1024
+pcd_crop: true
+stack_layout_v1:
+  mode: development_manifest
+  max_offset_m: 0.01
+  manifest: /mnt/yy2607004_hs/robotwin-triarm/panda-teacher20-20261117-9qr3up_n/layouts.json
+  manifest_sha256: 8b1ac1f47bacbf8af9e6674461ee6640585c6bc23ecb87e748fb4612a93d7f4f

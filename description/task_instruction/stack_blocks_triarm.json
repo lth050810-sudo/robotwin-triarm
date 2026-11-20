@@ -1,0 +1,16 @@
+{
+  "full_description": "Use three Panda arms to stack three cubes: blue on the table, red on blue, and green on red. Pick up the three cubes together, keep the waiting cubes held, then release the cubes in order and withdraw all arms.",
+  "schema": "Fixed layout: the left arm handles blue, the right arm handles red, and the third arm handles green.",
+  "seen": [
+    "Use the three arms to build a tower with the {A} at the bottom, the {B} in the middle, and the {C} on top.",
+    "Pick up the {A}, {B}, and {C} together, then stack them in that order and withdraw the arms.",
+    "Place the {A} with the left arm, the {B} with the right arm, and the {C} with the third arm to form a three-cube stack.",
+    "Keep the waiting cubes held while placing the {A}, then the {B}, then the {C}. Release the completed tower and move the arms away."
+  ],
+  "unseen": [
+    "Build a three-level tower using one arm per cube: the {A} as base, the {B} in the middle, and the {C} on top.",
+    "Coordinate all three arms to lift their cubes, stack the {A} below the {B} below the {C}, and leave the tower standing freely.",
+    "Arrange the cubes vertically with the {A} supporting the {B} and the {B} supporting the {C}, then retreat all arms.",
+    "Lift the cubes together and place them one at a time: the {A} first, the {B} second, and the {C} last. Finish with all grippers clear."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "format": "panda_layout_split_v1",
+  "version": "teacher-development-20261116-v1",
+  "cases": [
+    {
+      "episode_seed": 0,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 0,
+        "mode": "fixed",
+        "starts": [
+          [
+            -0.24,
+            0.1
+          ],
+          [
+            0.24,
+            0.1
+          ],
+          [
+            0.0,
+            0.02
+          ]
+        ],
+        "stack_xy": [
+          0.0,
+          -0.08
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-e9edc3db09e0a282bd637f08"
+      },
+      "reason": "fixed scene used throughout development",
+      "reference": "/mnt/yy2607004_hs/robotwin-triarm/panda-stability-20261114-khtowq2_-data/fixed-v2-repeat-0/episodes/seed_0/panda-evidence/planning",
+      "reference_sha256": {
+        "result.json": "2098ba8b0764eb989de581f482487faaa34d565613c6900a0fe9f988fcca4815",
+        "commands.json.gz": "8c99c29284dbc5e6600f054244369c9008b7933c83412ec0e78e2012b2962635",
+        "physical_trace.json.gz": "21937d045025cd129754391855bfcdb3b0818e1a3ffcc74658ea10a2a787be11",
+        "phase-manifest.json": "0700a5b6c9752701cddae208406572254fd70dc355d8c2de265b4f00f0db82db"
+      },
+      "geometry_witness": {
+        "kind": "fixed_source",
+        "path": "/mnt/yy2607004_hs/robotwin-triarm/panda-stability-20261114-khtowq2_-data/fixed-v2-repeat-0/episodes/seed_0/panda-evidence/planning/source/envs/task_support/stack_blocks_triarm/factory_task.py",
+        "sha256": "edc5d428a3e84beb1ccb55a4e95d54e15b8d8dfaae8b33217288d81419da6566"
+      },
+      "reference_episode_seed": 0
+    },
+    {
+      "episode_seed": 20261114,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 20261114,
+        "mode": "development_import",
+        "starts": [
+          [
+            -0.24871851649270837,
+            0.10107073166772004
+          ],
+          [
+            0.24859013207023592,
+            0.10010756816930672
+          ],
+          [
+            -0.007420745864929362,
+            0.01049116409384964
+          ]
+        ],
+        "stack_xy": [
+          0.005665249652356727,
+          -0.08527228065880002
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-d17d6d4145f3f1af477d1372"
+      },
+      "reason": "previous isolated random debug/acceptance scene",
+      "reference": "/mnt/yy2607004_hs/robotwin-triarm/panda-stability-20261114-khtowq2_-data/random-v2-layout-0/episodes/seed_0/panda-evidence/planning",
+      "reference_sha256": {
+        "result.json": "a05f09994b5152a2102b422fd5b3b6167893978efec25387df44881bdefdfffa",
+        "commands.json.gz": "edd7f3b3f19b56877ed79e86acf100941829cf6416a0ff5ae83d0c8ff242c8ab",
+        "physical_trace.json.gz": "d719735da0ed9b6fe3cee3a61f136d046722f168d8469715f6480597c6be1087",
+        "phase-manifest.json": "326a212feca565952760894fd81784edd2b966b79de6185e57792ec6f8a3a88d"
+      },
+      "geometry_witness": {
+        "kind": "timing_layout_records",
+        "path": "/root/robotwin-triarm/experiments/panda-stability-20261114-khtowq2_/random-v2-layout-0-timing.json",
+        "sha256": "8ce5c350a300020f4b9b7463395b15efecb9ab3e8683255df27be21d5b976498"
+      },
+      "reference_episode_seed": 0
+    },
+    {
+      "episode_seed": 20261115,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 20261115,
+        "mode": "development_import",
+        "starts": [
+          [
+            -0.24398325249175087,
+            0.09951389114593744
+          ],
+          [
+            0.24532508369060738,
+            0.1032218374056297
+          ],
+          [
+            0.0021002000810911355,
+            0.01703236388823064
+          ]
+        ],
+        "stack_xy": [
+          0.003948513671952021,
+          -0.07441175583007727
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-0a813d842b28f37309b17650"
+      },
+      "reason": "previous isolated random debug/acceptance scene",
+      "reference": "/mnt/yy2607004_hs/robotwin-triarm/panda-stability-20261114-khtowq2_-data/random-v2-layout-1/episodes/seed_1/panda-evidence/planning",
+      "reference_sha256": {
+        "result.json": "de74297e2a28319079406757a9d846b4de2288b020f6beb745745bf11d87fd0a",
+        "commands.json.gz": "28cd999d7bfc4cf96ca87f30c05fcf987282b16ff3c8df73a306558480efb143",
+        "physical_trace.json.gz": "bde2fc5d082f61be0eed097d64f456ef98872d0631bfc84b88aa5fa6441362bd",
+        "phase-manifest.json": "ac22a40869683ddc398a1833847215dd4f4f489f97498ef3548564ee04e97fea"
+      },
+      "geometry_witness": {
+        "kind": "timing_layout_records",
+        "path": "/root/robotwin-triarm/experiments/panda-stability-20261114-khtowq2_/random-v2-layout-1-timing.json",
+        "sha256": "201039c424e92a4744023bbfbd892eca4985eb553f72f78d7fc2fe2582ede018"
+      },
+      "reference_episode_seed": 1
+    },
+    {
+      "episode_seed": 20261116,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 20261116,
+        "mode": "development_import",
+        "starts": [
+          [
+            -0.24579264939633283,
+            0.09427934194139305
+          ],
+          [
+            0.23809055281532865,
+            0.10860845436712126
+          ],
+          [
+            8.47978364068129e-05,
+            0.01643423804263694
+          ]
+        ],
+        "stack_xy": [
+          -0.00973689205856186,
+          -0.08622333575969882
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-7ddc1673831e1568f8240d53"
+      },
+      "reason": "previous isolated random debug/acceptance scene",
+      "reference": "/mnt/yy2607004_hs/robotwin-triarm/panda-stability-20261114-khtowq2_-data/random-v2-layout-2/episodes/seed_2/panda-evidence/planning",
+      "reference_sha256": {
+        "result.json": "51b1e20fa9c2f6ad3f47b57b06bfcc71c881612c0e7ddc80425451c7441d19ff",
+        "commands.json.gz": "cbf766dc64dc7392b7b0f298ec1cf1ebcb1e52fd78a38d15e21569c80122a997",
+        "physical_trace.json.gz": "016b1eb691becf90aff1e5dc554d2d20411c48a129c34ffff62ecfe87b8dcf4a",
+        "phase-manifest.json": "e6baf59c9d4f34580afea1d99bb69dfb436cb2e2bfc813dc8ea52b978f16ba9a"
+      },
+      "geometry_witness": {
+        "kind": "timing_layout_records",
+        "path": "/root/robotwin-triarm/experiments/panda-stability-20261114-khtowq2_/random-v2-layout-2-timing.json",
+        "sha256": "7037417e051a089de0d1626cfee218184808467d1b8df290d33574d7f7b5097d"
+      },
+      "reference_episode_seed": 2
+    }
+  ],
+  "execution_order": [
+    0,
+    20261114,
+    20261115,
+    20261116
+  ],
+  "policy": "fixed development first; then three existing development layouts; no replacement on failure; test excluded",
+  "teacher_stride": 100,
+  "max_requests": 1000
+}

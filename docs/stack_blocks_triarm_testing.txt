@@ -1,0 +1,63 @@
+三臂堆叠方块：正式专家测试入口
+
+任务名：stack_blocks_triarm
+配置：stack_blocks_triarm_test
+用途：固定布局的三臂专家执行与回归。不是数据采集或策略模型评测入口。
+当前初始方块布局不随seed变化；多个seed用于重复性检查，不代表随机布局鲁棒性。
+
+服务器运行方法（替换输出路径，必须是不存在的新目录）：
+cd /root/robotwin-triarm/RoboTwin-src
+PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 \
+VK_ICD_FILENAMES=/etc/vulkan/icd.d/nvidia_icd.json CUDA_VISIBLE_DEVICES=6 \
+/root/robotwin-runtime-20261024/venv/bin/python -u -B scripts/test_task.py \
+  --task stack_blocks_triarm --task-config stack_blocks_triarm_test \
+  --seeds 0 1 2 --output-root /root/robotwin-triarm/stack-test-NEW-UNIQUE
+
+该命令顺序启动独立种子进程，任何种子失败即停止后续种子。
+GPU编号按当时资源选择；不要终止他人的作业腾出GPU。
+返回0表示请求阶段全部通过，非0表示失败；结合summary.json和各seed/result.json判断。
+可加 --stop-after setup / grasp / lift 分阶段诊断；默认full。
+部分阶段通过不代表完整任务通过。full要求full_task_passed与task_success_predicate同时为true。
+
+输出：
+summary.json：种子、子进程退出码、总体结果。
+seed_N.log：完整运行日志。
+seed_N/result.json：实际参数、接触事件、阶段、源码来源与失败原因。
+seed_N/physical_trace.json.gz：逐物理步的三臂/方块反馈。
+seed_N/factory_stack.mp4：斜视角视频，10 fps。
+seed_N/factory_stack.camera.json：诊断相机参数，不改变策略观测相机。
+seed_N/source/：本次实现与配置快照。
+阶段PNG：头部相机图像。
+已有目录拒绝复用，不覆盖旧视频、数据或备份。
+
+完整运行后独立回读（将路径替换为实际输出）：
+PYTHONUTF8=1 OPENBLAS_NUM_THREADS=1 \
+/root/robotwin-runtime-20261024/venv/bin/python -B \
+  -m envs.task_support.stack_blocks_triarm.verification \
+  /root/robotwin-triarm/stack-test-NEW-UNIQUE/seed_0 \
+  /root/robotwin-triarm/stack-test-NEW-UNIQUE/seed_1 \
+  /root/robotwin-triarm/stack-test-NEW-UNIQUE/seed_2
+
+实现：
+envs/stack_blocks_triarm.py：正式任务生命周期与专家入口。
+envs/task_support/stack_blocks_triarm/：任务专用抓取、同步、接触、几何和诊断。
+env_cfg/task_config/stack_blocks_triarm_test.yml：专用非采集配置。
+env_cfg/stack_blocks_triarm_contact.json：原已验证接触参数的独立副本。
+scripts/test_task.py：正式专家测试命令，当前明确支持此任务。
+现有双臂任务、公共控制器、task_entry路由和XPolicyLab没有为该任务修改。
+运行不依赖任何历史实验目录。
+
+标准与安全：
+蓝→红→绿，50 mm方块。三臂实际同步闭合与抬升；依次放置期间等待臂保持夹持。
+层间XY≤41.605339 mm、高差50±6.25 mm、目标半径150 mm、底层中心桌面上方25±6.25 mm。
+环境按真实物理步观察释放，专家撤手后继续125步（0.5秒），末0.2秒需连续满足几何与释放条件。
+不设支撑瞬时角速度0.05 rad/s、线速度5 mm/s、3 mm精密对齐或90%重叠门槛。
+保留10 N、1 mm、关节限位、真实抓取/夹持丢失和未允许碰撞的拒绝/停止。
+工程碰撞模式5 mm为警告，不等同于严格连续证明。
+质量、摩擦、求解器和驱动数值与已验证基线相同。
+
+能力边界：
+本任务显式拒绝采集(save_data/collect_data)、轨迹重放(need_plan=False)和策略评测(eval_mode=True)。
+正式采集需另行验收记录/重放闭环；策略评测需另行接入动作与接触生命周期。
+不得为绕过拒绝而直接将相关标志伪装成专家模式。
+固定布局、有限观察窗口不保证随机布局或长时间稳定性。
