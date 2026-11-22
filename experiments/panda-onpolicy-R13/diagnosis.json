@@ -1,0 +1,1132 @@
+{
+  "2026112201": {
+    "proof": {
+      "matched_requests": 33,
+      "public_actions_feedback_sha256": "df02ea5b92d04c9333ed03ab5ddb8e7a8ae6c727a901b3e8b9da460721370b18",
+      "prefix_end_step": 8171,
+      "prefix_end_physics_sha256": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "encoded_inputs": {
+        "head_camera": "df56317ae7d293b9ed2898d791c2aa2f95ea238332f2d89ada2e5d7937c74b8c",
+        "left_camera": "aa33959e3b6126c58fb6672f5d5817b99acf7dbaebf5d3a260357b4492f14d00",
+        "right_camera": "611fc7b1a319f211b2e7638951114a5f1c70e73453d30f418b952c4decbe7a6f",
+        "third_camera": "c651579c32ca91286366c85e0d170d44eb8915b7b6dba7e7c69e23e1704670a9",
+        "low": "4247d736b382b269537c5e04200aa71f72c495a52a2e6b0c802a4883bbe81dd5",
+        "copy_lag_feedback": "c08ba3256bbd6e7849b6f23a74e8de10ba60f8c2e244c8769f6a2210af33070a",
+        "opening_view": "a25c59bcf5f5e57d9999f7764bfbe4bd19e8d198d7fcf0470b91e9d853d53609"
+      },
+      "history_sha256": "5e455c206cb48ead20588a286ca39643b322b995f5f05af6bfbb48b69bee9ceb",
+      "rng_sha256": "bee8b0a79e6539aa2acd7587c358b74345792dd543dbb57f029ae074c060420d",
+      "handoff_step": 8171,
+      "handoff_public_sha256": "19b528749e9a8e82f7ec5431cf24768443d97afdc3159c5510275666a3f79ee9"
+    },
+    "R10": {
+      "prefix_ready": true,
+      "first_joint_improvement": {
+        "index": 34,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 75.05815459531729,
+          "xy_mm": 28.168442425297794,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 34.93881924310705,
+          "xy_mm": 9.032274678287955,
+          "state": "HELD"
+        }
+      },
+      "first_joint_reversal": {
+        "index": 36,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 33.32202345442059,
+          "xy_mm": 17.204813293134816,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 63.658017056295705,
+          "xy_mm": 43.53310004272603,
+          "state": "HELD"
+        }
+      },
+      "reversal_kind_logits": [
+        16.61615562438965,
+        -16.949256896972656,
+        -14.709606170654297,
+        -17.13332176208496,
+        -16.758302688598633,
+        -21.43345069885254,
+        -5.696494102478027,
+        -1.1042879819869995
+      ],
+      "autonomous_kind_counts": {
+        "0": 12
+      },
+      "first_refusal": {
+        "event": 44,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 9637,
+        "after": 9637,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 162,
+          "samples_checked": 157,
+          "samples_required": 218,
+          "collision": null
+        }
+      },
+      "final_record": {
+        "event": 44,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 9637,
+        "after": 9637,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 162,
+          "samples_checked": 157,
+          "samples_required": 218,
+          "collision": null
+        }
+      },
+      "first_refusal_blue_target": {
+        "measured_before": {
+          "xy_mm": 25.36060321431514,
+          "gap_mm": 44.08521831152035
+        },
+        "projected_endpoint": {
+          "xy_mm": 14.387746545974501,
+          "gap_mm": -15.73064445979555
+        },
+        "measured_q": [
+          -0.05191434547305107,
+          0.701628565788269,
+          -0.041361454874277115,
+          -1.7690238952636719,
+          0.07235678285360336,
+          2.4775471687316895,
+          0.6118162274360657
+        ],
+        "target_q": [
+          -0.10894139111042023,
+          0.8055419921875,
+          -0.012936413288116455,
+          -1.7550077438354492,
+          0.024491064250469208,
+          2.524739980697632,
+          0.6329896450042725
+        ]
+      },
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 26.041090293714294,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 18.312313910573753,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      }
+    },
+    "R13": {
+      "prefix_ready": true,
+      "first_joint_improvement": {
+        "index": 33,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 78.58250376535581,
+          "xy_mm": 26.041090293714294,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 69.46098794229327,
+          "xy_mm": 21.760750658080276,
+          "state": "HELD"
+        }
+      },
+      "first_joint_reversal": {
+        "index": 43,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 19.264702163636738,
+          "xy_mm": 6.393597296541767,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 31.04514515958723,
+          "xy_mm": 9.296819138265425,
+          "state": "HELD"
+        }
+      },
+      "reversal_kind_logits": [
+        17.52999496459961,
+        -4.408129692077637,
+        -14.380165100097656,
+        -29.965116500854492,
+        -21.34687042236328,
+        -29.183725357055664,
+        -2.043210983276367,
+        -16.571054458618164
+      ],
+      "autonomous_kind_counts": {
+        "0": 12
+      },
+      "first_refusal": {
+        "event": 44,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 9502,
+        "after": 9502,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 129,
+          "samples_checked": 139,
+          "samples_required": 178,
+          "collision": null
+        }
+      },
+      "final_record": {
+        "event": 44,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 9502,
+        "after": 9502,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 129,
+          "samples_checked": 139,
+          "samples_required": 178,
+          "collision": null
+        }
+      },
+      "first_refusal_blue_target": {
+        "measured_before": {
+          "xy_mm": 9.296819138265425,
+          "gap_mm": 31.04514515958723
+        },
+        "projected_endpoint": {
+          "xy_mm": 19.262859731500164,
+          "gap_mm": -7.915534003730684
+        },
+        "measured_q": [
+          -0.0705600157380104,
+          0.7051352262496948,
+          -0.0534469299018383,
+          -1.8021312952041626,
+          0.017137739807367325,
+          2.5067291259765625,
+          0.665541410446167
+        ],
+        "target_q": [
+          -0.12919127941131592,
+          0.7713407278060913,
+          0.0019288957118988037,
+          -1.803273320198059,
+          -0.003951713442802429,
+          2.5584962368011475,
+          0.6690579056739807
+        ]
+      },
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 26.041090293714294,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 6.505412319675052,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      }
+    }
+  },
+  "2026112202": {
+    "proof": {
+      "matched_requests": 33,
+      "public_actions_feedback_sha256": "54560bf3c1f2af3e03f2b26862d6d90cc9eddc515bc0e749c098b1661bc37157",
+      "prefix_end_step": 8171,
+      "prefix_end_physics_sha256": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "encoded_inputs": {
+        "head_camera": "df56317ae7d293b9ed2898d791c2aa2f95ea238332f2d89ada2e5d7937c74b8c",
+        "left_camera": "aa33959e3b6126c58fb6672f5d5817b99acf7dbaebf5d3a260357b4492f14d00",
+        "right_camera": "611fc7b1a319f211b2e7638951114a5f1c70e73453d30f418b952c4decbe7a6f",
+        "third_camera": "c651579c32ca91286366c85e0d170d44eb8915b7b6dba7e7c69e23e1704670a9",
+        "low": "a164958ecaa912ed2f1cb294e2fad3d1ee43df57c6dc0d00e6aa2cc759277b50",
+        "copy_lag_feedback": "c08ba3256bbd6e7849b6f23a74e8de10ba60f8c2e244c8769f6a2210af33070a",
+        "opening_view": "a25c59bcf5f5e57d9999f7764bfbe4bd19e8d198d7fcf0470b91e9d853d53609"
+      },
+      "history_sha256": "5e455c206cb48ead20588a286ca39643b322b995f5f05af6bfbb48b69bee9ceb",
+      "rng_sha256": "bee8b0a79e6539aa2acd7587c358b74345792dd543dbb57f029ae074c060420d",
+      "handoff_step": 8171,
+      "handoff_public_sha256": "7d61de8eb09d9e414f180846971976b10a62207778dcc9c21e76acd1cfe6389c"
+    },
+    "R10": {
+      "prefix_ready": true,
+      "first_joint_improvement": {
+        "index": 36,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 47.25497829727831,
+          "xy_mm": 12.485426784145762,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 31.829283625993465,
+          "xy_mm": 2.453116770808072,
+          "state": "HELD"
+        }
+      },
+      "first_joint_reversal": {
+        "index": 39,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 10.161630666843834,
+          "xy_mm": 2.313208040639125,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 14.344521742314154,
+          "xy_mm": 24.828770475829565,
+          "state": "HELD"
+        }
+      },
+      "reversal_kind_logits": [
+        16.12451171875,
+        -8.069626808166504,
+        -14.07615852355957,
+        -22.1319522857666,
+        -13.173898696899414,
+        -26.539915084838867,
+        -7.680252552032471,
+        -16.05913543701172
+      ],
+      "autonomous_kind_counts": {
+        "0": 20
+      },
+      "first_refusal": {
+        "event": 52,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 10674,
+        "after": 10674,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 174,
+          "samples_checked": 268,
+          "samples_required": 308,
+          "collision": null
+        }
+      },
+      "final_record": {
+        "event": 52,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 10674,
+        "after": 10674,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 174,
+          "samples_checked": 268,
+          "samples_required": 308,
+          "collision": null
+        }
+      },
+      "first_refusal_blue_target": {
+        "measured_before": {
+          "xy_mm": 15.824529479651774,
+          "gap_mm": 38.46408269833779
+        },
+        "projected_endpoint": {
+          "xy_mm": 11.16549163964333,
+          "gap_mm": -5.118145972815791
+        },
+        "measured_q": [
+          -0.0677778422832489,
+          0.6851227283477783,
+          -0.029731174930930138,
+          -1.821664571762085,
+          0.05572596192359924,
+          2.524594306945801,
+          0.6156690716743469
+        ],
+        "target_q": [
+          -0.17325147986412048,
+          0.8057767152786255,
+          0.04412780702114105,
+          -1.7304481267929077,
+          -0.0429387241601944,
+          2.531224489212036,
+          0.6707699298858643
+        ]
+      },
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 16.662436291894988,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 10.155117775284438,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      }
+    },
+    "R13": {
+      "prefix_ready": true,
+      "first_joint_improvement": {
+        "index": 33,
+        "action": "qpos",
+        "before": {
+          "gap_mm": 78.58250376535581,
+          "xy_mm": 16.662436291894988,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 68.49223169498143,
+          "xy_mm": 10.510612037102355,
+          "state": "HELD"
+        }
+      },
+      "first_joint_reversal": {
+        "index": 38,
+        "action": "qpos",
+        "before": {
+          "gap_mm": -0.0038446485995935475,
+          "xy_mm": 1.8329137486467515,
+          "state": "HELD"
+        },
+        "after": {
+          "gap_mm": 20.338152805343235,
+          "xy_mm": 51.88381479514244,
+          "state": "HELD"
+        }
+      },
+      "reversal_kind_logits": [
+        20.32366943359375,
+        -6.322062015533447,
+        -18.54873275756836,
+        -33.92121124267578,
+        -25.62725067138672,
+        -37.75516128540039,
+        1.3343454599380493,
+        -20.935962677001953
+      ],
+      "autonomous_kind_counts": {
+        "0": 20
+      },
+      "first_refusal": {
+        "event": 52,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 10892,
+        "after": 10892,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 140,
+          "samples_checked": 55,
+          "samples_required": 192,
+          "collision": null
+        }
+      },
+      "final_record": {
+        "event": 52,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "support": "table"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 10892,
+        "after": 10892,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "contact": {
+          "arm_0": "FAULT",
+          "arm_1": "FAULT",
+          "arm_2": "FAULT"
+        },
+        "pending": null,
+        "preflight": {
+          "waypoints": 140,
+          "samples_checked": 55,
+          "samples_required": 192,
+          "collision": null
+        }
+      },
+      "first_refusal_blue_target": {
+        "measured_before": {
+          "xy_mm": 11.807433088701051,
+          "gap_mm": 1.937379213050039
+        },
+        "projected_endpoint": {
+          "xy_mm": 6.7298247401287155,
+          "gap_mm": -9.917036875637276
+        },
+        "measured_q": [
+          -0.06126634031534195,
+          0.7480245232582092,
+          -0.04682895168662071,
+          -1.8184266090393066,
+          0.027326691895723343,
+          2.5590150356292725,
+          0.6651061773300171
+        ],
+        "target_q": [
+          -0.1138339415192604,
+          0.8057767152786255,
+          -0.0142306387424469,
+          -1.740349292755127,
+          0.006920710206031799,
+          2.5272939205169678,
+          0.6577646732330322
+        ]
+      },
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 16.662436291894988,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": -0.0038446485995935475,
+        "first_geometry_ready_step": 8855,
+        "stable_steps": 0,
+        "first_100_step": null
+      }
+    }
+  },
+  "2026112203": {
+    "proof": {
+      "matched_requests": 20,
+      "public_actions_feedback_sha256": "1d4777fc87631de8fc78c034a74296d34d5ce86d5f65525fb221296946581a90",
+      "prefix_end_step": 5033,
+      "prefix_end_physics_sha256": "bf43e68cc6e1c50a311ca3eaef7541d617c79cfab65f78d494f303bab1ac15f0"
+    },
+    "R10": {
+      "prefix_ready": false,
+      "first_joint_improvement": null,
+      "first_joint_reversal": null,
+      "reversal_kind_logits": null,
+      "autonomous_kind_counts": {},
+      "first_refusal": {
+        "event": 15,
+        "action": "begin_close",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2",
+            "op": "begin_close"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Invalid or uncentered cube closing geometry",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "final_record": {
+        "event": 19,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "first_refusal_blue_target": null,
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": null
+    },
+    "R13": {
+      "prefix_ready": false,
+      "first_joint_improvement": null,
+      "first_joint_reversal": null,
+      "reversal_kind_logits": null,
+      "autonomous_kind_counts": {},
+      "first_refusal": {
+        "event": 15,
+        "action": "begin_close",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2",
+            "op": "begin_close"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Invalid or uncentered cube closing geometry",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "final_record": {
+        "event": 19,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "first_refusal_blue_target": null,
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": null
+    }
+  },
+  "2026112204": {
+    "proof": {
+      "matched_requests": 20,
+      "public_actions_feedback_sha256": "73c83d5a6a61fdf93b54733413fc48a22feb020ea0da8360b5ddd35b9ea84354",
+      "prefix_end_step": 5033,
+      "prefix_end_physics_sha256": "700a1f39d0f1db4f5f9f659cc0da406ac594d4ec7b300e84eeb6c137fe92487e"
+    },
+    "R10": {
+      "prefix_ready": false,
+      "first_joint_improvement": null,
+      "first_joint_reversal": null,
+      "reversal_kind_logits": null,
+      "autonomous_kind_counts": {},
+      "first_refusal": {
+        "event": 15,
+        "action": "begin_close",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2",
+            "op": "begin_close"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Invalid or uncentered cube closing geometry",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "final_record": {
+        "event": 19,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "first_refusal_blue_target": null,
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": null
+    },
+    "R13": {
+      "prefix_ready": false,
+      "first_joint_improvement": null,
+      "first_joint_reversal": null,
+      "reversal_kind_logits": null,
+      "autonomous_kind_counts": {},
+      "first_refusal": {
+        "event": 15,
+        "action": "begin_close",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1",
+            "op": "begin_close"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2",
+            "op": "begin_close"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Invalid or uncentered cube closing geometry",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "final_record": {
+        "event": 19,
+        "action": "qpos",
+        "arms": [
+          {
+            "arm": "arm_0",
+            "object": "block_0"
+          },
+          {
+            "arm": "arm_1",
+            "object": "block_1"
+          },
+          {
+            "arm": "arm_2",
+            "object": "block_2"
+          }
+        ],
+        "accepted": false,
+        "before": 5033,
+        "after": 5033,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null,
+        "stage": null,
+        "contact": {
+          "arm_0": "FREE",
+          "arm_1": "FREE",
+          "arm_2": "FREE"
+        },
+        "pending": null,
+        "preflight": {}
+      },
+      "first_refusal_blue_target": null,
+      "output_only": null,
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "geometry": null
+    }
+  }
+}

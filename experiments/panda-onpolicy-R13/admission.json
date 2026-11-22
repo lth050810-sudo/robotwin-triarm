@@ -1,0 +1,100 @@
+{
+  "teach-0-36-v2": {
+    "layout_id": "layout-e9edc3db09e0a282bd637f08",
+    "cut": 36,
+    "end": 54,
+    "release": 52,
+    "completed": [
+      "begin_release",
+      "continue_release",
+      "continue_release"
+    ],
+    "admitted": 16,
+    "rejected": [
+      40,
+      44,
+      48
+    ],
+    "start": {
+      "step": 8457,
+      "states": [
+        "HELD",
+        "HELD",
+        "HELD"
+      ],
+      "xy_mm": 13.378145477865589,
+      "gap_mm": 45.0166411866667
+    },
+    "minimum_held_gap_in_zone_mm": 0.11128934216686481,
+    "first_geometry_ready_step": 9284,
+    "stable_steps": 284,
+    "first_100_step": 9547,
+    "boundaries": {}
+  },
+  "teach-16-43-v2": {
+    "layout_id": "layout-5092991ccdce74794ed7d9b7",
+    "cut": 43,
+    "end": 65,
+    "release": 63,
+    "completed": [
+      "begin_release",
+      "continue_release",
+      "continue_release"
+    ],
+    "admitted": 19,
+    "rejected": [
+      47,
+      51,
+      55,
+      59
+    ],
+    "start": {
+      "step": 9789,
+      "states": [
+        "HELD",
+        "HELD",
+        "HELD"
+      ],
+      "xy_mm": 40.497413578675165,
+      "gap_mm": 46.34030672255906
+    },
+    "minimum_held_gap_in_zone_mm": 0.22024667356168592,
+    "first_geometry_ready_step": 10926,
+    "stable_steps": 282,
+    "first_100_step": 11190,
+    "boundaries": {}
+  },
+  "teach-16-44-v2": {
+    "layout_id": "layout-5092991ccdce74794ed7d9b7",
+    "cut": 44,
+    "end": 64,
+    "release": 62,
+    "completed": [
+      "begin_release",
+      "continue_release",
+      "continue_release"
+    ],
+    "admitted": 17,
+    "rejected": [
+      46,
+      50,
+      54,
+      58
+    ],
+    "start": {
+      "step": 9995,
+      "states": [
+        "HELD",
+        "HELD",
+        "HELD"
+      ],
+      "xy_mm": 10.372014342517756,
+      "gap_mm": 22.300271700951278
+    },
+    "minimum_held_gap_in_zone_mm": 0.029047797725056945,
+    "first_geometry_ready_step": 10665,
+    "stable_steps": 284,
+    "first_100_step": 11136,
+    "boundaries": {}
+  }
+}

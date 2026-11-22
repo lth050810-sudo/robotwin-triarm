@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "1063a17a3f3a9382e79a71a506332e5cee2958acd6fc1a1cbb1d1ee51cdc9113",
+  "new_sha256": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+  "unet_tensors_changed": 148,
+  "discrete": [
+    "discrete.weight",
+    "discrete.bias"
+  ],
+  "total_tensors": 415,
+  "changed_tensors": 150,
+  "config_equal": true
+}

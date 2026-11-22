@@ -1,0 +1,3 @@
+../panda-history-20261120-R2/candidate/qpos.pt: OK
+../panda-blue-correction-R10/trained.pt: OK
+../panda-immediate-R8/history.npz: OK

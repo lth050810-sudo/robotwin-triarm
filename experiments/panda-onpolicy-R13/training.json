@@ -1,0 +1,48 @@
+{
+  "parent_sha256": "1063a17a3f3a9382e79a71a506332e5cee2958acd6fc1a1cbb1d1ee51cdc9113",
+  "protocol_sha256": "38ff72282a9c02e6dd2d922fd271b9899c0afe0338e619d789d8e1bc7859aec7",
+  "datasets": {
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-teacher20-20261117-9qr3up_n/data20/manifest.json": "04cf35ebb5ebf39dd35abff67fa16908ee605b95c4ab359a402f4571f93e2960",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-blue-correction-R10/dataset.json": "6af36255b92169fa7271a8590cca231a16f26436f97595bd115b66911f096690",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-onpolicy-R13/dataset.json": "3b3c53c6376e766c469efc2c333f4c1b99014fb32ca445b175db6d599f522831"
+  },
+  "seed": 42,
+  "steps": 500,
+  "counts": [
+    2270,
+    66,
+    52
+  ],
+  "batch": [
+    8,
+    4,
+    4
+  ],
+  "losses": [
+    [
+      1,
+      4.986162185668945
+    ],
+    [
+      100,
+      3.755293369293213
+    ],
+    [
+      200,
+      2.818904161453247
+    ],
+    [
+      300,
+      3.7719340324401855
+    ],
+    [
+      400,
+      1.5621397495269775
+    ],
+    [
+      500,
+      5.057529449462891
+    ]
+  ],
+  "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa"
+}
