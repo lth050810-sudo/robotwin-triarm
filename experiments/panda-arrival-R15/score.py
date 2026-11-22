@@ -96,6 +96,18 @@ def pair(seed):
                 new=action(b["payload"]),
             )
             break
+    pair["matching_issued_prefix_length"] = pair.get("first_divergence", {}).get(
+        "event", min(map(len, logs))
+    )
+    if seed == 2026112202 and min(map(len, logs)) > 38:
+        steps = [log[38]["observation_step"] for log in logs]
+        states = [state_key(d, step) for d, step in zip(ds, steps)]
+        pair["event38"] = dict(
+            public_equal=public_key(ds[0], 38) == public_key(ds[1], 38),
+            physical_equal=bool(states[0] and states[0] == states[1]),
+            steps=steps,
+            physical_hashes=states,
+        )
     return dict(R13=variant(folders[0]), R15=variant(folders[1]), pair=pair)
 
 

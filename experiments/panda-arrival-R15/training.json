@@ -1,0 +1,94 @@
+{
+  "parent_sha256": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+  "sources": {
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-teacher20-20261117-9qr3up_n/data20/manifest.json": "04cf35ebb5ebf39dd35abff67fa16908ee605b95c4ab359a402f4571f93e2960",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-blue-correction-R10/dataset.json": "6af36255b92169fa7271a8590cca231a16f26436f97595bd115b66911f096690",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-onpolicy-R13/dataset.json": "3b3c53c6376e766c469efc2c333f4c1b99014fb32ca445b175db6d599f522831",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-arrival-R15/dataset.json": "44ea7654c2511cc89737e8d0e55dc926ce8f59b23c0552155634644a9e3d488c"
+  },
+  "recipe": {
+    "parent": "R13",
+    "seed": 42,
+    "steps": 800,
+    "lr": 0.00025,
+    "batch": [
+      12,
+      5,
+      5,
+      5,
+      5
+    ],
+    "anchor": 0.04,
+    "groups": [
+      "original",
+      "R10 teacher",
+      "R13 teacher",
+      "new immediate begin_release",
+      "new subsequent teacher"
+    ],
+    "trainable": "current action kind, members, support; 19 linear outputs",
+    "diffusion_condition": "use frozen R13 logits to preserve continuous sampling on identical inputs",
+    "minimum_trajectories": 4,
+    "minimum_training_layouts": 2,
+    "heldout_protocol": "R13 identical R8 prefix, rng 42, 256 request budget, 5 zero-step refusals"
+  },
+  "before": [
+    {
+      "n": 2270,
+      "kind_ok": 2182,
+      "members_ok": 2236
+    },
+    {
+      "n": 66,
+      "kind_ok": 59,
+      "members_ok": 61
+    },
+    {
+      "n": 52,
+      "kind_ok": 48,
+      "members_ok": 44
+    },
+    {
+      "n": 6,
+      "kind_ok": 0,
+      "members_ok": 0
+    },
+    {
+      "n": 12,
+      "kind_ok": 6,
+      "members_ok": 8
+    }
+  ],
+  "after": [
+    {
+      "n": 2270,
+      "kind_ok": 2122,
+      "members_ok": 2187
+    },
+    {
+      "n": 66,
+      "kind_ok": 56,
+      "members_ok": 58
+    },
+    {
+      "n": 52,
+      "kind_ok": 51,
+      "members_ok": 50
+    },
+    {
+      "n": 6,
+      "kind_ok": 6,
+      "members_ok": 6
+    },
+    {
+      "n": 12,
+      "kind_ok": 12,
+      "members_ok": 12
+    }
+  ],
+  "weights": "6b82954684c173e3f1a11ab3d8713c6779d84f0f93cc92a8dc55ad5b5ba96114",
+  "changed": [
+    "discrete.weight",
+    "discrete.bias"
+  ]
+}

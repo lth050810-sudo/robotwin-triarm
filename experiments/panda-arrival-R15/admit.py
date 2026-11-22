@@ -115,10 +115,19 @@ def verify(run):
 
 
 if __name__ == "__main__":
+    # Let branches that already reached takeover finish their public release
+    # sequence before sealing a batch. Other collection runs are not awaited.
+    import time
+
+    arrivals_at_seal = sorted(J.glob("*/arrival.json"))
+    for _ in range(90):
+        if all((p.parent / "retest/result.json").is_file() for p in arrivals_at_seal):
+            break
+        time.sleep(2)
     eps = []
     metrics = {}
     skipped = {}
-    for p in sorted(J.glob("*/arrival.json")):
+    for p in arrivals_at_seal:
         if not (p.parent / "retest/result.json").is_file():
             continue
         try:

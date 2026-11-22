@@ -1,0 +1,240 @@
+{
+  "33": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 16.04185676574707,
+      "begin_release": -4.174180030822754
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 14.693717002868652,
+      "begin_release": -2.035078525543213
+    }
+  },
+  "34": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 200,
+      "move": 19.26497459411621,
+      "begin_release": -11.873287200927734
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 200,
+      "move": 12.666044235229492,
+      "begin_release": -4.116153717041016
+    }
+  },
+  "35": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 13.516854286193848,
+      "begin_release": -10.146029472351074
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 11.939814567565918,
+      "begin_release": -8.974242210388184
+    }
+  },
+  "36": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 200,
+      "move": 6.570704936981201,
+      "begin_release": -0.9646389484405518
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 200,
+      "move": 5.562935829162598,
+      "begin_release": -0.7750695943832397
+    }
+  },
+  "37": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 23.901819229125977,
+      "begin_release": -8.89065170288086
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 17.162050247192383,
+      "begin_release": -6.160539150238037
+    }
+  },
+  "38": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 20.32366943359375,
+      "begin_release": 1.3343454599380493
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 15.133591651916504,
+      "begin_release": 1.5603572130203247
+    }
+  },
+  "39": {
+    "R13": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 35.507896423339844,
+      "begin_release": -19.622007369995117
+    },
+    "R15": {
+      "choice": "move_qpos",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "move": 28.1297550201416,
+      "begin_release": -11.285102844238281
+    }
+  }
+}

@@ -12,6 +12,8 @@ def summarize(folder):
     progress = run / "progress.jsonl"
     recent = [json.loads(line) for line in progress.read_text().splitlines()] if progress.exists() else []
     entry = dict(requests=len(recent))
+    if (folder / "stopped-after-seal.json").exists():
+        entry["administrative_stop"] = read(folder / "stopped-after-seal.json")
     if result.exists():
         r = read(result)
         entry.update(

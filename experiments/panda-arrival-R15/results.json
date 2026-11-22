@@ -1,0 +1,1186 @@
+{
+  "2026112201": {
+    "R13": {
+      "prefix_ready": true,
+      "prefix_refusal": null,
+      "head_count": 45,
+      "record_count": 45,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 26.041090293714294,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 6.505412319675052,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "movements": [
+        {
+          "index": 33,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 78.58250376535581,
+            "xy_mm": 26.041090293714294,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 69.46098794229327,
+            "xy_mm": 21.760750658080276,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 34,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 69.46098794229327,
+            "xy_mm": 21.760750658080276,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 36.80234496074264,
+            "xy_mm": 12.444451418665643,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 35,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 36.80234496074264,
+            "xy_mm": 12.444451418665643,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.774774606805327,
+            "xy_mm": 19.485783862846805,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 36,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.774774606805327,
+            "xy_mm": 19.485783862846805,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 7.309277905151235,
+            "xy_mm": 16.893222298341264,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 37,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 7.309277905151235,
+            "xy_mm": 16.893222298341264,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 6.51890471577643,
+            "xy_mm": 21.562614124238817,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 38,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 6.51890471577643,
+            "xy_mm": 21.562614124238817,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 37.94690933078526,
+            "xy_mm": 17.753773773284948,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 39,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 37.94690933078526,
+            "xy_mm": 17.753773773284948,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 30.73792606242931,
+            "xy_mm": 19.91396009508138,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 40,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 30.73792606242931,
+            "xy_mm": 19.91396009508138,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 33.646070448739906,
+            "xy_mm": 4.209845294604384,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 41,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 33.646070448739906,
+            "xy_mm": 4.209845294604384,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.348993573337758,
+            "xy_mm": 10.598351418556915,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 42,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 31.348993573337758,
+            "xy_mm": 10.598351418556915,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 19.264702163636738,
+            "xy_mm": 6.393597296541767,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 43,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 19.264702163636738,
+            "xy_mm": 6.393597296541767,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.04514515958723,
+            "xy_mm": 9.296819138265425,
+            "state": "HELD"
+          }
+        }
+      ],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": {
+        "event": 44,
+        "action": "qpos",
+        "detail": "Support penetration",
+        "steps": 0
+      },
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": [],
+      "e38": {
+        "action": "qpos",
+        "accepted": true,
+        "gap_mm": 6.51890471577643,
+        "xy_mm": 21.562614124238817,
+        "move_score": 28.324596405029297,
+        "begin_score": -14.323773384094238
+      }
+    },
+    "R15": {
+      "prefix_ready": true,
+      "prefix_refusal": null,
+      "head_count": 45,
+      "record_count": 45,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 26.041090293714294,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 6.505412319675052,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "movements": [
+        {
+          "index": 33,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 78.58250376535581,
+            "xy_mm": 26.041090293714294,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 69.46098794229327,
+            "xy_mm": 21.760750658080276,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 34,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 69.46098794229327,
+            "xy_mm": 21.760750658080276,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 36.80234496074264,
+            "xy_mm": 12.444451418665643,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 35,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 36.80234496074264,
+            "xy_mm": 12.444451418665643,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.774774606805327,
+            "xy_mm": 19.485783862846805,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 36,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.774774606805327,
+            "xy_mm": 19.485783862846805,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 7.309277905151235,
+            "xy_mm": 16.893222298341264,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 37,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 7.309277905151235,
+            "xy_mm": 16.893222298341264,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 6.51890471577643,
+            "xy_mm": 21.562614124238817,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 38,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 6.51890471577643,
+            "xy_mm": 21.562614124238817,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 37.94690933078526,
+            "xy_mm": 17.753773773284948,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 39,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 37.94690933078526,
+            "xy_mm": 17.753773773284948,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 30.73792606242931,
+            "xy_mm": 19.91396009508138,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 40,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 30.73792606242931,
+            "xy_mm": 19.91396009508138,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 33.646070448739906,
+            "xy_mm": 4.209845294604384,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 41,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 33.646070448739906,
+            "xy_mm": 4.209845294604384,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.348993573337758,
+            "xy_mm": 10.598351418556915,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 42,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 31.348993573337758,
+            "xy_mm": 10.598351418556915,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 19.264702163636738,
+            "xy_mm": 6.393597296541767,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 43,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 19.264702163636738,
+            "xy_mm": 6.393597296541767,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.04514515958723,
+            "xy_mm": 9.296819138265425,
+            "state": "HELD"
+          }
+        }
+      ],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": {
+        "event": 44,
+        "action": "qpos",
+        "detail": "Support penetration",
+        "steps": 0
+      },
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": [],
+      "e38": {
+        "action": "qpos",
+        "accepted": true,
+        "gap_mm": 6.51890471577643,
+        "xy_mm": 21.562614124238817,
+        "move_score": 16.372819900512695,
+        "begin_score": -3.195904493331909
+      }
+    },
+    "pair": {
+      "prefix_matches": 33,
+      "gate": true,
+      "tensors_history_rng_equal": true,
+      "physical_sha256": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "matching_issued_prefix_length": 45
+    }
+  },
+  "2026112202": {
+    "R13": {
+      "prefix_ready": true,
+      "prefix_refusal": null,
+      "head_count": 53,
+      "record_count": 53,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 16.662436291894988,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": -0.0038446485995935475,
+        "first_geometry_ready_step": 8855,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "movements": [
+        {
+          "index": 33,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 78.58250376535581,
+            "xy_mm": 16.662436291894988,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 68.49223169498143,
+            "xy_mm": 10.510612037102355,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 34,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 68.49223169498143,
+            "xy_mm": 10.510612037102355,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.783818630501614,
+            "xy_mm": 5.22479837947339,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 35,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 31.783818630501614,
+            "xy_mm": 5.22479837947339,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.267757300287517,
+            "xy_mm": 4.573891939787101,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 36,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.267757300287517,
+            "xy_mm": 4.573891939787101,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 19.126683208160134,
+            "xy_mm": 40.06238035478478,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 37,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 19.126683208160134,
+            "xy_mm": 40.06238035478478,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": -0.0038446485995935475,
+            "xy_mm": 1.8329137486467515,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 38,
+          "action": "qpos",
+          "before": {
+            "gap_mm": -0.0038446485995935475,
+            "xy_mm": 1.8329137486467515,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 20.338152805343235,
+            "xy_mm": 51.88381479514244,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 39,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 20.338152805343235,
+            "xy_mm": 51.88381479514244,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.494734133360893,
+            "xy_mm": 22.8789601166239,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 40,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.494734133360893,
+            "xy_mm": 22.8789601166239,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 9.77051606401802,
+            "xy_mm": 15.268832828367728,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 41,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 9.77051606401802,
+            "xy_mm": 15.268832828367728,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 34.137784796766994,
+            "xy_mm": 8.30955680791349,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 42,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 34.137784796766994,
+            "xy_mm": 8.30955680791349,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.39897313714024,
+            "xy_mm": 2.8548551889190943,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 43,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.39897313714024,
+            "xy_mm": 2.8548551889190943,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.154597236774826,
+            "xy_mm": 9.661728888187573,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 44,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.154597236774826,
+            "xy_mm": 9.661728888187573,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 17.61037562042478,
+            "xy_mm": 36.660394368960624,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 45,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 17.61037562042478,
+            "xy_mm": 36.660394368960624,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 1.120844939723642,
+            "xy_mm": 53.59185190513575,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 46,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 1.120844939723642,
+            "xy_mm": 53.59185190513575,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 35.32848631963137,
+            "xy_mm": 18.033849412300015,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 47,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 35.32848631963137,
+            "xy_mm": 18.033849412300015,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 11.476904243463704,
+            "xy_mm": 34.339721247101345,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 48,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 11.476904243463704,
+            "xy_mm": 34.339721247101345,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 18.702425018418566,
+            "xy_mm": 18.932903699831076,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 49,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 18.702425018418566,
+            "xy_mm": 18.932903699831076,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.337280641775543,
+            "xy_mm": 38.36990750946692,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 50,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.337280641775543,
+            "xy_mm": 38.36990750946692,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 0.047484263777763935,
+            "xy_mm": 9.635676335668576,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 51,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 0.047484263777763935,
+            "xy_mm": 9.635676335668576,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 1.937379213050039,
+            "xy_mm": 11.807433088701051,
+            "state": "HELD"
+          }
+        }
+      ],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": {
+        "event": 52,
+        "action": "qpos",
+        "detail": "Support penetration",
+        "steps": 0
+      },
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": [],
+      "e38": {
+        "action": "qpos",
+        "accepted": true,
+        "gap_mm": -0.0038446485995935475,
+        "xy_mm": 1.8329137486467515,
+        "move_score": 20.32366943359375,
+        "begin_score": 1.3343454599380493
+      }
+    },
+    "R15": {
+      "prefix_ready": true,
+      "prefix_refusal": null,
+      "head_count": 53,
+      "record_count": 53,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 16.662436291894988,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": -0.0038446485995935475,
+        "first_geometry_ready_step": 8855,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "movements": [
+        {
+          "index": 33,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 78.58250376535581,
+            "xy_mm": 16.662436291894988,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 68.49223169498143,
+            "xy_mm": 10.510612037102355,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 34,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 68.49223169498143,
+            "xy_mm": 10.510612037102355,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 31.783818630501614,
+            "xy_mm": 5.22479837947339,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 35,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 31.783818630501614,
+            "xy_mm": 5.22479837947339,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.267757300287517,
+            "xy_mm": 4.573891939787101,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 36,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.267757300287517,
+            "xy_mm": 4.573891939787101,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 19.126683208160134,
+            "xy_mm": 40.06238035478478,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 37,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 19.126683208160134,
+            "xy_mm": 40.06238035478478,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": -0.0038446485995935475,
+            "xy_mm": 1.8329137486467515,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 38,
+          "action": "qpos",
+          "before": {
+            "gap_mm": -0.0038446485995935475,
+            "xy_mm": 1.8329137486467515,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 20.338152805343235,
+            "xy_mm": 51.88381479514244,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 39,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 20.338152805343235,
+            "xy_mm": 51.88381479514244,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 22.494734133360893,
+            "xy_mm": 22.8789601166239,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 40,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 22.494734133360893,
+            "xy_mm": 22.8789601166239,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 9.77051606401802,
+            "xy_mm": 15.268832828367728,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 41,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 9.77051606401802,
+            "xy_mm": 15.268832828367728,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 34.137784796766994,
+            "xy_mm": 8.30955680791349,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 42,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 34.137784796766994,
+            "xy_mm": 8.30955680791349,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.39897313714024,
+            "xy_mm": 2.8548551889190943,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 43,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.39897313714024,
+            "xy_mm": 2.8548551889190943,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.154597236774826,
+            "xy_mm": 9.661728888187573,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 44,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.154597236774826,
+            "xy_mm": 9.661728888187573,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 17.61037562042478,
+            "xy_mm": 36.660394368960624,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 45,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 17.61037562042478,
+            "xy_mm": 36.660394368960624,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 1.120844939723642,
+            "xy_mm": 53.59185190513575,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 46,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 1.120844939723642,
+            "xy_mm": 53.59185190513575,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 35.32848631963137,
+            "xy_mm": 18.033849412300015,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 47,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 35.32848631963137,
+            "xy_mm": 18.033849412300015,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 11.476904243463704,
+            "xy_mm": 34.339721247101345,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 48,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 11.476904243463704,
+            "xy_mm": 34.339721247101345,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 18.702425018418566,
+            "xy_mm": 18.932903699831076,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 49,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 18.702425018418566,
+            "xy_mm": 18.932903699831076,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 29.337280641775543,
+            "xy_mm": 38.36990750946692,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 50,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 29.337280641775543,
+            "xy_mm": 38.36990750946692,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 0.047484263777763935,
+            "xy_mm": 9.635676335668576,
+            "state": "HELD"
+          }
+        },
+        {
+          "index": 51,
+          "action": "qpos",
+          "before": {
+            "gap_mm": 0.047484263777763935,
+            "xy_mm": 9.635676335668576,
+            "state": "HELD"
+          },
+          "after": {
+            "gap_mm": 1.937379213050039,
+            "xy_mm": 11.807433088701051,
+            "state": "HELD"
+          }
+        }
+      ],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": {
+        "event": 52,
+        "action": "qpos",
+        "detail": "Support penetration",
+        "steps": 0
+      },
+      "terminal": "ValueError: Safety stop",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": [],
+      "e38": {
+        "action": "qpos",
+        "accepted": true,
+        "gap_mm": -0.0038446485995935475,
+        "xy_mm": 1.8329137486467515,
+        "move_score": 15.133591651916504,
+        "begin_score": 1.5603572130203247
+      }
+    },
+    "pair": {
+      "prefix_matches": 33,
+      "gate": true,
+      "tensors_history_rng_equal": true,
+      "physical_sha256": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "matching_issued_prefix_length": 53,
+      "event38": {
+        "public_equal": true,
+        "physical_equal": true,
+        "steps": [
+          8871,
+          8871
+        ],
+        "physical_hashes": [
+          "95cfe0d1dfbcb3d728136c4b16c2e35081bc691b4a27591bb399c7d3ffcd316e",
+          "95cfe0d1dfbcb3d728136c4b16c2e35081bc691b4a27591bb399c7d3ffcd316e"
+        ]
+      }
+    }
+  },
+  "2026112203": {
+    "R13": {
+      "prefix_ready": false,
+      "prefix_refusal": 15,
+      "head_count": 20,
+      "record_count": 20,
+      "geometry": null,
+      "movements": [],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": null,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": []
+    },
+    "R15": {
+      "prefix_ready": false,
+      "prefix_refusal": 15,
+      "head_count": 20,
+      "record_count": 20,
+      "geometry": null,
+      "movements": [],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": null,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": []
+    },
+    "pair": {
+      "prefix_matches": 20,
+      "gate": false,
+      "matching_issued_prefix_length": 20
+    }
+  },
+  "2026112204": {
+    "R13": {
+      "prefix_ready": false,
+      "prefix_refusal": 15,
+      "head_count": 20,
+      "record_count": 20,
+      "geometry": null,
+      "movements": [],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": null,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": []
+    },
+    "R15": {
+      "prefix_ready": false,
+      "prefix_refusal": 15,
+      "head_count": 20,
+      "record_count": 20,
+      "geometry": null,
+      "movements": [],
+      "first_release": [],
+      "stable": false,
+      "complete": false,
+      "first_invalid": null,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "attempts": []
+    },
+    "pair": {
+      "prefix_matches": 20,
+      "gate": false,
+      "matching_issued_prefix_length": 20
+    }
+  }
+}

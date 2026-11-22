@@ -1,0 +1,626 @@
+{
+  "anchor-2026111701-46": {
+    "requests": 121,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 76,
+    "closest_in_zone": {
+      "i": 116,
+      "origin": "model",
+      "start": {
+        "xy_mm": 0.8682838386736129,
+        "gap_mm": 78.94565169350243
+      },
+      "forecast": {
+        "xy_mm": 8.995062459789738,
+        "gap_mm": -0.9970416829510054
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 8.192309954820466,
+        "gap_mm": 0.006565288058535401
+      }
+    },
+    "arrival": {
+      "event": 117,
+      "step": 17142,
+      "before": {
+        "xy_mm": 0.8682838386736129,
+        "gap_mm": 78.94565169350243
+      },
+      "actual": {
+        "xy_mm": 8.192309954820466,
+        "gap_mm": 0.006565288058535401
+      },
+      "correction_mm": 70.75811387397682,
+      "model_event": 116,
+      "training_scene": "layout-e6b4182604ea5f7d8646f331",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 46,
+      "setup": "public training curriculum"
+    }
+  },
+  "anchor-2026111707-46": {
+    "requests": 47,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 4,
+    "closest_in_zone": {
+      "i": 42,
+      "origin": "model",
+      "start": {
+        "xy_mm": 41.62181213345663,
+        "gap_mm": 68.49655936763155
+      },
+      "forecast": {
+        "xy_mm": 19.457734795698013,
+        "gap_mm": 0.076967171762643
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 20.072879131706,
+        "gap_mm": 0.27293400140482316
+      }
+    },
+    "arrival": {
+      "event": 43,
+      "step": 8971,
+      "before": {
+        "xy_mm": 41.62181213345663,
+        "gap_mm": 68.49655936763155
+      },
+      "actual": {
+        "xy_mm": 20.072879131706,
+        "gap_mm": 0.27293400140482316
+      },
+      "correction_mm": 60.07608504084783,
+      "model_event": 42,
+      "training_scene": "layout-29767fe6491772a90d64e0f5",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 46,
+      "setup": "public training curriculum"
+    }
+  },
+  "anchor-2026111711-46": {
+    "requests": 191,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 2,
+    "setup_moves": 146,
+    "closest_in_zone": {
+      "i": 186,
+      "origin": "model",
+      "start": {
+        "xy_mm": 0.18010731930350266,
+        "gap_mm": 78.8100582512561
+      },
+      "forecast": {
+        "xy_mm": 8.424987380934091,
+        "gap_mm": -0.1626380586823295
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 8.746097860728206,
+        "gap_mm": 0.005230216775120589
+      }
+    },
+    "arrival": {
+      "event": 187,
+      "step": 20782,
+      "before": {
+        "xy_mm": 0.18010731930350266,
+        "gap_mm": 78.8100582512561
+      },
+      "actual": {
+        "xy_mm": 8.746097860728206,
+        "gap_mm": 0.005230216775120589
+      },
+      "correction_mm": 70.06416462911528,
+      "model_event": 186,
+      "training_scene": "layout-857d2b174d5bc909fe03d66d",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 46,
+      "setup": "public training curriculum"
+    }
+  },
+  "anchor-2026111714-46": {
+    "requests": 94,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 50,
+    "closest_in_zone": {
+      "i": 89,
+      "origin": "model",
+      "start": {
+        "xy_mm": 2.5095286322425197,
+        "gap_mm": 78.04290313739327
+      },
+      "forecast": {
+        "xy_mm": 3.428247991481086,
+        "gap_mm": -0.050226277473752745
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 3.084330187320089,
+        "gap_mm": 0.0013586040585877868
+      }
+    },
+    "arrival": {
+      "event": 90,
+      "step": 12997,
+      "before": {
+        "xy_mm": 2.5095286322425197,
+        "gap_mm": 78.04290313739327
+      },
+      "actual": {
+        "xy_mm": 3.084330187320089,
+        "gap_mm": 0.0013586040585877868
+      },
+      "correction_mm": 74.99891012287704,
+      "model_event": 89,
+      "training_scene": "layout-1a0caff409d32b132d3d307d",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 46,
+      "setup": "public training curriculum"
+    }
+  },
+  "clip-0-R8-35-a": {
+    "requests": 23
+  },
+  "clip-0-R8-38-a": {
+    "requests": 24
+  },
+  "clip-16-R10-40-a": {
+    "requests": 23
+  },
+  "clip-16-R10-43-a": {
+    "requests": 23
+  },
+  "low-2026111702-47": {
+    "requests": 68,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": false,
+    "model_moves": 12,
+    "setup_moves": 16,
+    "closest_in_zone": {
+      "i": 41,
+      "origin": "model",
+      "start": {
+        "xy_mm": 48.62428642147655,
+        "gap_mm": 9.02896420098842
+      },
+      "forecast": {
+        "xy_mm": 8.138738709412465,
+        "gap_mm": -0.28336237066828307
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 6.816024931533344,
+        "gap_mm": 0.6864419579506453
+      }
+    }
+  },
+  "low-2026111712-47": {
+    "requests": 81,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": false,
+    "model_moves": 14,
+    "setup_moves": 28,
+    "closest_in_zone": {
+      "i": 44,
+      "origin": "model",
+      "start": {
+        "xy_mm": 39.34715868613355,
+        "gap_mm": 4.983845297247158
+      },
+      "forecast": {
+        "xy_mm": 17.0188091260852,
+        "gap_mm": -0.20633807998038378
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 17.17367659225251,
+        "gap_mm": 0.7646349398419128
+      }
+    }
+  },
+  "native-0-42": {
+    "requests": 39,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "native-0-43": {
+    "requests": 37,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "native-0-44": {
+    "requests": 39,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "native-0-45": {
+    "requests": 47,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "native-16-42": {
+    "requests": 43,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "native-16-43": {
+    "requests": 57,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true
+  },
+  "startup-16-42": {
+    "requests": 0
+  },
+  "startup-16-43": {
+    "requests": 0
+  },
+  "target-2026111707-49": {
+    "requests": 67,
+    "administrative_stop": {
+      "dataset_sha256": "44ea7654c2511cc89737e8d0e55dc926ce8f59b23c0552155634644a9e3d488c",
+      "reason": "Training batch sealed before this branch reached takeover"
+    },
+    "ended": true,
+    "error": [
+      "ConnectionRefusedError: [Errno 111] Connection refused"
+    ],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 28,
+    "closest_in_zone": null
+  },
+  "target-2026111711-51": {
+    "requests": 55,
+    "administrative_stop": {
+      "dataset_sha256": "44ea7654c2511cc89737e8d0e55dc926ce8f59b23c0552155634644a9e3d488c",
+      "reason": "Training batch sealed before this branch reached takeover"
+    },
+    "ended": true,
+    "error": [
+      "ConnectionError: Inference connection closed"
+    ],
+    "safety": false,
+    "timing": true,
+    "model_moves": 0,
+    "setup_moves": 16,
+    "closest_in_zone": null
+  },
+  "target-2026111714-49": {
+    "requests": 44,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 0,
+    "closest_in_zone": {
+      "i": 39,
+      "origin": "model",
+      "start": {
+        "xy_mm": 4.2199816118344655,
+        "gap_mm": 59.903813982382424
+      },
+      "forecast": {
+        "xy_mm": 16.964633550895694,
+        "gap_mm": -0.7171948352072688
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 15.809121627035607,
+        "gap_mm": 0.0020658387802630074
+      }
+    },
+    "arrival": {
+      "event": 40,
+      "step": 8436,
+      "before": {
+        "xy_mm": 4.2199816118344655,
+        "gap_mm": 59.903813982382424
+      },
+      "actual": {
+        "xy_mm": 15.809121627035607,
+        "gap_mm": 0.0020658387802630074
+      },
+      "correction_mm": 44.24314859007542,
+      "model_event": 39,
+      "training_scene": "layout-1a0caff409d32b132d3d307d",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 49,
+      "setup": "public training curriculum"
+    }
+  },
+  "target-2026111714-51": {
+    "requests": 55,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 1,
+    "setup_moves": 11,
+    "closest_in_zone": {
+      "i": 50,
+      "origin": "model",
+      "start": {
+        "xy_mm": 2.2881331733917314,
+        "gap_mm": 77.97983680153264
+      },
+      "forecast": {
+        "xy_mm": 14.354975455409564,
+        "gap_mm": 0.08371400160522846
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 13.82896573847935,
+        "gap_mm": 0.12343869544562125
+      }
+    },
+    "arrival": {
+      "event": 51,
+      "step": 9517,
+      "before": {
+        "xy_mm": 2.2881331733917314,
+        "gap_mm": 77.97983680153264
+      },
+      "actual": {
+        "xy_mm": 13.82896573847935,
+        "gap_mm": 0.12343869544562125
+      },
+      "correction_mm": 64.18388285616211,
+      "model_event": 50,
+      "training_scene": "layout-1a0caff409d32b132d3d307d",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 51,
+      "setup": "public training curriculum"
+    }
+  },
+  "warm-2026111701-42": {
+    "requests": 200,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": false,
+    "model_moves": 70,
+    "setup_moves": 90,
+    "closest_in_zone": {
+      "i": 192,
+      "origin": "model",
+      "start": {
+        "xy_mm": 24.724935076726858,
+        "gap_mm": 20.474857728695504
+      },
+      "forecast": {
+        "xy_mm": 23.34868838269064,
+        "gap_mm": -0.5162247231832451
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 23.02376855742846,
+        "gap_mm": -0.00013005104848584637
+      }
+    }
+  },
+  "warm-2026111701-44": {
+    "requests": 151,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 40,
+    "setup_moves": 67,
+    "closest_in_zone": {
+      "i": 146,
+      "origin": "model",
+      "start": {
+        "xy_mm": 21.078715908045996,
+        "gap_mm": 31.754095487995126
+      },
+      "forecast": {
+        "xy_mm": 2.916861018802851,
+        "gap_mm": 0.4094648797928757
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 3.265740092951011,
+        "gap_mm": -1.5770947325854934e-05
+      }
+    },
+    "arrival": {
+      "event": 147,
+      "step": 24667,
+      "before": {
+        "xy_mm": 21.078715908045996,
+        "gap_mm": 31.754095487995126
+      },
+      "actual": {
+        "xy_mm": 3.265740092951011,
+        "gap_mm": -1.5770947325854934e-05
+      },
+      "correction_mm": 34.84770693815369,
+      "model_event": 146,
+      "training_scene": "layout-e6b4182604ea5f7d8646f331",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 44,
+      "setup": "public training curriculum"
+    }
+  },
+  "warm-2026111707-42": {
+    "requests": 142,
+    "ended": true,
+    "error": [],
+    "safety": false,
+    "timing": true,
+    "model_moves": 44,
+    "setup_moves": 56,
+    "closest_in_zone": {
+      "i": 137,
+      "origin": "model",
+      "start": {
+        "xy_mm": 13.986368026088124,
+        "gap_mm": 18.680255478248032
+      },
+      "forecast": {
+        "xy_mm": 7.916058160979171,
+        "gap_mm": -0.9470048363117156
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 7.87732810625286,
+        "gap_mm": 0.005262664635630188
+      }
+    },
+    "arrival": {
+      "event": 138,
+      "step": 23851,
+      "before": {
+        "xy_mm": 13.986368026088124,
+        "gap_mm": 18.680255478248032
+      },
+      "actual": {
+        "xy_mm": 7.87732810625286,
+        "gap_mm": 0.005262664635630188
+      },
+      "correction_mm": 15.458703116888241,
+      "model_event": 137,
+      "training_scene": "layout-29767fe6491772a90d64e0f5",
+      "weights": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+      "rng": 42,
+      "setup": "public training curriculum"
+    }
+  },
+  "warm-2026111711-42": {
+    "requests": 119,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": false,
+    "model_moves": 31,
+    "setup_moves": 49,
+    "closest_in_zone": {
+      "i": 71,
+      "origin": "model",
+      "start": {
+        "xy_mm": 16.72990987657298,
+        "gap_mm": 46.709332792088446
+      },
+      "forecast": {
+        "xy_mm": 14.474955171277765,
+        "gap_mm": -0.2222170492180986
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 13.918681822939957,
+        "gap_mm": 1.2009159452281981
+      }
+    }
+  },
+  "warm-2026111714-42": {
+    "requests": 80,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": false,
+    "model_moves": 18,
+    "setup_moves": 23,
+    "closest_in_zone": {
+      "i": 39,
+      "origin": "model",
+      "start": {
+        "xy_mm": 4.798492188893962,
+        "gap_mm": 60.396432285197086
+      },
+      "forecast": {
+        "xy_mm": 16.883079197143964,
+        "gap_mm": 0.6575948354666794
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 15.764183807148756,
+        "gap_mm": 0.754163940437147
+      }
+    }
+  },
+  "warm-2026111714-44": {
+    "requests": 118,
+    "ended": true,
+    "error": [
+      "ValueError: Safety stop"
+    ],
+    "safety": true,
+    "timing": true,
+    "model_moves": 39,
+    "setup_moves": 40,
+    "closest_in_zone": {
+      "i": 39,
+      "origin": "model",
+      "start": {
+        "xy_mm": 4.798492188893962,
+        "gap_mm": 60.396432285197086
+      },
+      "forecast": {
+        "xy_mm": 16.87457680183393,
+        "gap_mm": 0.6315765659640205
+      },
+      "accepted": true,
+      "actual": {
+        "xy_mm": 15.74690408246886,
+        "gap_mm": 0.7279996434226277
+      }
+    }
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "anchor-2026111701-46": {
+    "in_training": true,
+    "cut": 117,
+    "geometry": {
+      "xy_mm": 8.192309954820466,
+      "gap_mm": 0.006565288058535401
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "anchor-2026111707-46": {
+    "in_training": true,
+    "cut": 43,
+    "geometry": {
+      "xy_mm": 20.072879131706,
+      "gap_mm": 0.27293400140482316
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "anchor-2026111711-46": {
+    "in_training": false,
+    "cut": 187,
+    "geometry": {
+      "xy_mm": 8.746097860728206,
+      "gap_mm": 0.005230216775120589
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "R15": {
+          "kind": "move_ee",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "anchor-2026111714-46": {
+    "in_training": true,
+    "cut": 90,
+    "geometry": {
+      "xy_mm": 3.084330187320089,
+      "gap_mm": 0.0013586040585877868
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "target-2026111714-49": {
+    "in_training": true,
+    "cut": 40,
+    "geometry": {
+      "xy_mm": 15.809121627035607,
+      "gap_mm": 0.0020658387802630074
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "target-2026111714-51": {
+    "in_training": false,
+    "cut": 51,
+    "geometry": {
+      "xy_mm": 13.82896573847935,
+      "gap_mm": 0.12343869544562125
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "warm-2026111701-44": {
+    "in_training": true,
+    "cut": 147,
+    "geometry": {
+      "xy_mm": 3.265740092951011,
+      "gap_mm": -1.5770947325854934e-05
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "warm-2026111707-42": {
+    "in_training": true,
+    "cut": 138,
+    "geometry": {
+      "xy_mm": 7.87732810625286,
+      "gap_mm": 0.005262664635630188
+    },
+    "decisions": {
+      "-1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "0": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "begin_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "1": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "2": {
+        "R13": {
+          "kind": "move_qpos",
+          "members": [
+            false,
+            true,
+            true
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "R15": {
+          "kind": "continue_release",
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  }
+}
