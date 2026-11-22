@@ -1,0 +1,260 @@
+{
+  "0": {
+    "start": {
+      "gap_mm": 45.0166411866667,
+      "xy_error_mm": [
+        3.9067715406417864,
+        12.79499560594556
+      ]
+    },
+    "issued": {
+      "gap_mm": -1.6756676864481124,
+      "xy_error_mm": [
+        5.59256941578448,
+        -13.207139345862387
+      ]
+    },
+    "nearest_teacher_delta": {
+      "gap_mm": 22.641071408050827,
+      "xy_error_mm": [
+        6.592937296508326,
+        12.343679150072992
+      ]
+    },
+    "issued_without_J1_increment": {
+      "gap_mm": -1.6756676864481124,
+      "xy_error_mm": [
+        11.915580682489079,
+        61.106828006064696
+      ]
+    },
+    "issued_with_teacher_J1_increment": {
+      "gap_mm": -1.6756676864481124,
+      "xy_error_mm": [
+        11.953573317976218,
+        62.4884418228426
+      ]
+    },
+    "issued_without_J2_increment": {
+      "gap_mm": 72.88728097932207,
+      "xy_error_mm": [
+        36.94925924775991,
+        -18.87027364067255
+      ]
+    },
+    "issued_with_teacher_J2_increment": {
+      "gap_mm": 39.76475040402572,
+      "xy_error_mm": [
+        24.125587368504945,
+        -16.554271014297754
+      ]
+    },
+    "issued_without_J3_increment": {
+      "gap_mm": -2.9656673930659183,
+      "xy_error_mm": [
+        -4.2947002751569485,
+        -67.13933976996879
+      ]
+    },
+    "issued_with_teacher_J3_increment": {
+      "gap_mm": -2.9629748499059305,
+      "xy_error_mm": [
+        -4.433488093919955,
+        -67.79297786757172
+      ]
+    },
+    "issued_without_J4_increment": {
+      "gap_mm": -27.101272247906707,
+      "xy_error_mm": [
+        -26.060462424662838,
+        -7.695700606737993
+      ]
+    },
+    "issued_with_teacher_J4_increment": {
+      "gap_mm": -20.416738249972923,
+      "xy_error_mm": [
+        -17.3141552353023,
+        -9.20950863954982
+      ]
+    },
+    "issued_without_J5_increment": {
+      "gap_mm": -2.7837790091623793,
+      "xy_error_mm": [
+        6.440676089838031,
+        -8.038939118345024
+      ]
+    },
+    "issued_with_teacher_J5_increment": {
+      "gap_mm": -2.748530317249087,
+      "xy_error_mm": [
+        6.402807347497647,
+        -8.223550237440701
+      ]
+    },
+    "issued_without_J6_increment": {
+      "gap_mm": -5.629284184520134,
+      "xy_error_mm": [
+        -2.003485276165631,
+        -12.274462806635341
+      ]
+    },
+    "issued_with_teacher_J6_increment": {
+      "gap_mm": -1.0697010607731983,
+      "xy_error_mm": [
+        6.69852375069554,
+        -13.343077990510336
+      ]
+    },
+    "issued_without_J7_increment": {
+      "gap_mm": -1.6699771479211645,
+      "xy_error_mm": [
+        5.588226643497212,
+        -13.198498727630556
+      ]
+    },
+    "issued_with_teacher_J7_increment": {
+      "gap_mm": -1.670134680923363,
+      "xy_error_mm": [
+        5.588347960147436,
+        -13.19872547845731
+      ]
+    },
+    "rejected_sample": {
+      "gap_mm": -1.0271175653773224,
+      "xy_error_mm": [
+        5.591358310884139,
+        -12.857926332259629
+      ]
+    },
+    "sampling_crosscheck_error_mm": 0.000812749608947172
+  },
+  "16": {
+    "start": {
+      "gap_mm": 22.300271700951168,
+      "xy_error_mm": [
+        4.0358841012630995,
+        9.554596854005199
+      ]
+    },
+    "issued": {
+      "gap_mm": -6.811065093046076,
+      "xy_error_mm": [
+        -11.460406750925197,
+        11.943836747326353
+      ]
+    },
+    "nearest_teacher_delta": {
+      "gap_mm": 3.1198523951072588,
+      "xy_error_mm": [
+        3.3864689394535974,
+        12.739340101660959
+      ]
+    },
+    "issued_without_J1_increment": {
+      "gap_mm": -6.811065093045854,
+      "xy_error_mm": [
+        -10.773796610705737,
+        17.902731345189174
+      ]
+    },
+    "issued_with_teacher_J1_increment": {
+      "gap_mm": -6.811065093045854,
+      "xy_error_mm": [
+        -10.466782347135426,
+        20.73673525014151
+      ]
+    },
+    "issued_without_J2_increment": {
+      "gap_mm": 21.237812343904537,
+      "xy_error_mm": [
+        1.2774376683051858,
+        10.468902643761464
+      ]
+    },
+    "issued_with_teacher_J2_increment": {
+      "gap_mm": -4.492976037339336,
+      "xy_error_mm": [
+        -10.354852634319021,
+        11.815822978572019
+      ]
+    },
+    "issued_without_J3_increment": {
+      "gap_mm": -7.00755260244057,
+      "xy_error_mm": [
+        -12.590161596483354,
+        2.7774722793351136
+      ]
+    },
+    "issued_with_teacher_J3_increment": {
+      "gap_mm": -7.011233246935866,
+      "xy_error_mm": [
+        -12.619333842749747,
+        2.549785284223241
+      ]
+    },
+    "issued_without_J4_increment": {
+      "gap_mm": -8.536000291839208,
+      "xy_error_mm": [
+        -13.61887635861744,
+        12.194322427447654
+      ]
+    },
+    "issued_with_teacher_J4_increment": {
+      "gap_mm": -4.889086904188322,
+      "xy_error_mm": [
+        -9.078955825076267,
+        11.667496543847633
+      ]
+    },
+    "issued_without_J5_increment": {
+      "gap_mm": -6.899494668011985,
+      "xy_error_mm": [
+        -11.161984575851408,
+        14.541350930999425
+      ]
+    },
+    "issued_with_teacher_J5_increment": {
+      "gap_mm": -7.023439978133039,
+      "xy_error_mm": [
+        -11.069643371593466,
+        15.224795783147865
+      ]
+    },
+    "issued_without_J6_increment": {
+      "gap_mm": -4.581022618674213,
+      "xy_error_mm": [
+        -6.4754835232960515,
+        11.473046333236883
+      ]
+    },
+    "issued_with_teacher_J6_increment": {
+      "gap_mm": -1.6366553700009057,
+      "xy_error_mm": [
+        -0.35018353241535877,
+        10.897038586524854
+      ]
+    },
+    "issued_without_J7_increment": {
+      "gap_mm": -6.757593170685694,
+      "xy_error_mm": [
+        -11.459011112423502,
+        11.948217282368306
+      ]
+    },
+    "issued_with_teacher_J7_increment": {
+      "gap_mm": -6.749565275251834,
+      "xy_error_mm": [
+        -11.458819011912619,
+        11.948864152652671
+      ]
+    },
+    "rejected_sample": {
+      "gap_mm": -1.2965044199796383,
+      "xy_error_mm": [
+        -8.398411534993729,
+        11.487263891332852
+      ]
+    },
+    "sampling_crosscheck_error_mm": 0.0008229723450492443
+  }
+}

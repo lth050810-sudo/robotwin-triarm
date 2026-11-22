@@ -1,0 +1,149 @@
+{
+  "weights": {
+    "../panda-history-20261120-R2/candidate/qpos.pt": "6cc681f33cd8150631b68831cbea10e121cf189aa123e6a0faa375b7e93ff807",
+    "../panda-blue-correction-R10/trained.pt": "1063a17a3f3a9382e79a71a506332e5cee2958acd6fc1a1cbb1d1ee51cdc9113",
+    "../panda-immediate-R8/history.npz": "687b22abd0a9b6a1329bfc8d3c2457a4a4691f6c78ef21028e82dacd9b912535"
+  },
+  "layouts": {
+    "0": {
+      "matched_requests": 37,
+      "step": 8457,
+      "event": 36,
+      "preflight": {
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "waypoints": 169,
+        "samples_required": 303,
+        "samples_checked": 288,
+        "input_sha256": "2852b7d37664c41c6c76c0814f7922b34a39e7bc9ba7f5c93a18e31bcb839d1e"
+      },
+      "sample": {
+        "pair": [
+          "stack_screen_cube_0_55",
+          "table_5"
+        ],
+        "held_key": "stack_screen_cube_0_55",
+        "waypoint_coordinate": 154.0,
+        "sample_ordinal": 289,
+        "required": 303,
+        "sampled_q": [
+          -0.17709368467330933,
+          0.8041834831237793,
+          0.03767319396138191,
+          -1.7199440002441406,
+          -0.03752414509654045,
+          2.5212173461914062,
+          0.6634114384651184,
+          0.023104403167963028,
+          0.023104403167963028,
+          -0.19895876944065094,
+          0.10557436943054199,
+          -0.05783640593290329,
+          -2.660881996154785,
+          0.02345052734017372,
+          2.7467989921569824,
+          0.5019166469573975,
+          0.023102840408682823,
+          0.023102840408682823,
+          0.03768788278102875,
+          0.09932741522789001,
+          -0.01362522691488266,
+          -2.613481283187866,
+          -0.013297991827130318,
+          2.697035312652588,
+          0.8027403950691223,
+          0.023104486986994743,
+          0.023104486986994743
+        ],
+        "event": 36,
+        "bottom_m": 0.7389720696850137,
+        "plane_m": 0.74,
+        "allowance_m": 0.001,
+        "kind": "placement"
+      },
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "validation_passed": true,
+      "source_unchanged": true,
+      "stop": "ValueError: Safety stop"
+    },
+    "16": {
+      "matched_requests": 45,
+      "step": 9995,
+      "event": 44,
+      "preflight": {
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration",
+        "stage": "preflight",
+        "waypoints": 102,
+        "samples_required": 102,
+        "samples_checked": 70,
+        "input_sha256": "cc8bc7566b75fba8c5a609c7f77202b818785068ad26dbb361c9e53c174e6bf6"
+      },
+      "sample": {
+        "pair": [
+          "stack_screen_cube_0_55",
+          "table_5"
+        ],
+        "held_key": "stack_screen_cube_0_55",
+        "waypoint_coordinate": 70.0,
+        "sample_ordinal": 71,
+        "required": 102,
+        "sampled_q": [
+          -0.11350442469120026,
+          0.7978118658065796,
+          -0.004291901830583811,
+          -1.7139962911605835,
+          -0.014036769978702068,
+          2.4574830532073975,
+          0.66684889793396,
+          0.02310342714190483,
+          0.02310342714190483,
+          -0.21554000675678253,
+          0.0931599885225296,
+          -0.061889998614788055,
+          -2.6177399158477783,
+          0.03491999953985214,
+          2.6768999099731445,
+          0.5137699842453003,
+          0.02310330420732498,
+          0.02310330420732498,
+          -0.07578946650028229,
+          0.11822092533111572,
+          0.09581400454044342,
+          -2.6276373863220215,
+          -0.061841271817684174,
+          2.7281546592712402,
+          0.8361605405807495,
+          0.023102913051843643,
+          0.023102913051843643
+        ],
+        "event": 44,
+        "bottom_m": 0.7387026726076753,
+        "plane_m": 0.74,
+        "allowance_m": 0.001,
+        "kind": "placement"
+      },
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "validation_passed": true,
+      "source_unchanged": true,
+      "stop": "ValueError: Safety stop"
+    }
+  }
+}
