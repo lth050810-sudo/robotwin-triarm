@@ -1,0 +1,602 @@
+{
+  "original": {
+    "first_attempt": {
+      "n": 20,
+      "release_predictions": 0,
+      "positive": 0,
+      "median_gap_mm": 0.9173979365732499,
+      "median_margin": -18.024744987487793
+    },
+    "first_accepted": {
+      "n": 20,
+      "release_predictions": 19,
+      "positive": 20,
+      "median_gap_mm": 0.11187348514796192,
+      "median_margin": 1.423830270767212
+    },
+    "preceding_move": {
+      "n": 20,
+      "release_predictions": 3,
+      "positive": 20,
+      "median_gap_mm": 0.11269419570453243,
+      "median_margin": -7.291702508926392
+    },
+    "window_pattern_count": 20,
+    "swaps": {
+      "policy_to_teacher": {
+        "cameras": {
+          "release": 15,
+          "median_margin": 1.1312261819839478
+        },
+        "joints": {
+          "release": 0,
+          "median_margin": -18.566736221313477
+        },
+        "ee": {
+          "release": 0,
+          "median_margin": -18.28225040435791
+        },
+        "goal_contact": {
+          "release": 0,
+          "median_margin": -19.329846382141113
+        },
+        "accepted_abort_gap": {
+          "release": 0,
+          "median_margin": -18.98932456970215
+        },
+        "executed_steps": {
+          "release": 0,
+          "median_margin": -18.92003631591797
+        },
+        "sim_time": {
+          "release": 0,
+          "median_margin": -18.96809482574463
+        },
+        "low": {
+          "release": 0,
+          "median_margin": -18.173219680786133
+        },
+        "head_camera": {
+          "release": 4,
+          "median_margin": -9.291971683502197
+        },
+        "left_camera": {
+          "release": 0,
+          "median_margin": -18.989272117614746
+        },
+        "right_camera": {
+          "release": 0,
+          "median_margin": -37.97183799743652
+        },
+        "third_camera": {
+          "release": 0,
+          "median_margin": -18.99008560180664
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -19.56677532196045
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -23.623489379882812
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -9.126761436462402
+        }
+      },
+      "teacher_to_policy": {
+        "cameras": {
+          "release": 0,
+          "median_margin": -18.173219680786133
+        },
+        "joints": {
+          "release": 17,
+          "median_margin": 1.2490547895431519
+        },
+        "ee": {
+          "release": 16,
+          "median_margin": 0.9908082485198975
+        },
+        "goal_contact": {
+          "release": 19,
+          "median_margin": 1.5698823928833008
+        },
+        "accepted_abort_gap": {
+          "release": 19,
+          "median_margin": 1.423830270767212
+        },
+        "executed_steps": {
+          "release": 16,
+          "median_margin": 1.282120704650879
+        },
+        "sim_time": {
+          "release": 19,
+          "median_margin": 1.407381296157837
+        },
+        "low": {
+          "release": 15,
+          "median_margin": 1.1312261819839478
+        },
+        "head_camera": {
+          "release": 0,
+          "median_margin": -36.46510124206543
+        },
+        "left_camera": {
+          "release": 19,
+          "median_margin": 1.4236578941345215
+        },
+        "right_camera": {
+          "release": 5,
+          "median_margin": -8.2567777633667
+        },
+        "third_camera": {
+          "release": 18,
+          "median_margin": 1.41343355178833
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -22.731411933898926
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -18.69295310974121
+        },
+        "repeat_own_current_images": {
+          "release": 4,
+          "median_margin": -1.1527113914489746
+        }
+      }
+    }
+  },
+  "R10_corrections": {
+    "first_attempt": {
+      "n": 5,
+      "release_predictions": 0,
+      "positive": 0,
+      "median_gap_mm": 0.7077430514619287,
+      "median_margin": -14.237299919128418
+    },
+    "first_accepted": {
+      "n": 5,
+      "release_predictions": 2,
+      "positive": 5,
+      "median_gap_mm": 0.1221587148029224,
+      "median_margin": -0.7337989807128906
+    },
+    "preceding_move": {
+      "n": 5,
+      "release_predictions": 0,
+      "positive": 5,
+      "median_gap_mm": 0.12626831536177718,
+      "median_margin": -5.551392555236816
+    },
+    "window_pattern_count": 5,
+    "swaps": {
+      "policy_to_teacher": {
+        "cameras": {
+          "release": 1,
+          "median_margin": -1.06333589553833
+        },
+        "joints": {
+          "release": 0,
+          "median_margin": -18.448589324951172
+        },
+        "ee": {
+          "release": 0,
+          "median_margin": -18.25357437133789
+        },
+        "goal_contact": {
+          "release": 0,
+          "median_margin": -18.999189376831055
+        },
+        "accepted_abort_gap": {
+          "release": 0,
+          "median_margin": -18.98932456970215
+        },
+        "executed_steps": {
+          "release": 0,
+          "median_margin": -18.920284271240234
+        },
+        "sim_time": {
+          "release": 0,
+          "median_margin": -18.960033416748047
+        },
+        "low": {
+          "release": 0,
+          "median_margin": -17.602367401123047
+        },
+        "head_camera": {
+          "release": 0,
+          "median_margin": -15.867379188537598
+        },
+        "left_camera": {
+          "release": 0,
+          "median_margin": -18.992185592651367
+        },
+        "right_camera": {
+          "release": 0,
+          "median_margin": -37.978824615478516
+        },
+        "third_camera": {
+          "release": 0,
+          "median_margin": -18.993194580078125
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -10.164429664611816
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -21.804183959960938
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -9.126761436462402
+        }
+      },
+      "teacher_to_policy": {
+        "cameras": {
+          "release": 0,
+          "median_margin": -17.602367401123047
+        },
+        "joints": {
+          "release": 1,
+          "median_margin": -0.8531651496887207
+        },
+        "ee": {
+          "release": 1,
+          "median_margin": -0.8067741394042969
+        },
+        "goal_contact": {
+          "release": 2,
+          "median_margin": -0.4459962844848633
+        },
+        "accepted_abort_gap": {
+          "release": 2,
+          "median_margin": -0.7337989807128906
+        },
+        "executed_steps": {
+          "release": 2,
+          "median_margin": -0.8173151016235352
+        },
+        "sim_time": {
+          "release": 2,
+          "median_margin": -0.7432656288146973
+        },
+        "low": {
+          "release": 1,
+          "median_margin": -1.06333589553833
+        },
+        "head_camera": {
+          "release": 0,
+          "median_margin": -36.085105895996094
+        },
+        "left_camera": {
+          "release": 2,
+          "median_margin": -0.7318587303161621
+        },
+        "right_camera": {
+          "release": 1,
+          "median_margin": -14.660423278808594
+        },
+        "third_camera": {
+          "release": 2,
+          "median_margin": -0.7483220100402832
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -21.049938201904297
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -7.935338020324707
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -2.0878148078918457
+        }
+      }
+    }
+  },
+  "R13_takeovers": {
+    "first_attempt": {
+      "n": 3,
+      "release_predictions": 0,
+      "positive": 0,
+      "median_gap_mm": 1.6935754241421686,
+      "median_margin": -30.099681854248047
+    },
+    "first_accepted": {
+      "n": 3,
+      "release_predictions": 1,
+      "positive": 3,
+      "median_gap_mm": 0.11250145267693856,
+      "median_margin": -3.9855332374572754
+    },
+    "preceding_move": {
+      "n": 3,
+      "release_predictions": 0,
+      "positive": 3,
+      "median_gap_mm": 0.11630045133648181,
+      "median_margin": -10.630091667175293
+    },
+    "window_pattern_count": 3,
+    "swaps": {
+      "policy_to_teacher": {
+        "cameras": {
+          "release": 1,
+          "median_margin": -4.613849639892578
+        },
+        "joints": {
+          "release": 0,
+          "median_margin": -17.90949058532715
+        },
+        "ee": {
+          "release": 0,
+          "median_margin": -18.6065731048584
+        },
+        "goal_contact": {
+          "release": 0,
+          "median_margin": -19.688051223754883
+        },
+        "accepted_abort_gap": {
+          "release": 0,
+          "median_margin": -18.98932456970215
+        },
+        "executed_steps": {
+          "release": 0,
+          "median_margin": -18.919910430908203
+        },
+        "sim_time": {
+          "release": 0,
+          "median_margin": -18.83484649658203
+        },
+        "low": {
+          "release": 0,
+          "median_margin": -18.054868698120117
+        },
+        "head_camera": {
+          "release": 1,
+          "median_margin": -4.603935241699219
+        },
+        "left_camera": {
+          "release": 0,
+          "median_margin": -18.992158889770508
+        },
+        "right_camera": {
+          "release": 0,
+          "median_margin": -18.987873077392578
+        },
+        "third_camera": {
+          "release": 0,
+          "median_margin": -18.55329132080078
+        },
+        "past_images": {
+          "release": 1,
+          "median_margin": -7.892012119293213
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -17.79110336303711
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -9.126761436462402
+        }
+      },
+      "teacher_to_policy": {
+        "cameras": {
+          "release": 0,
+          "median_margin": -18.054868698120117
+        },
+        "joints": {
+          "release": 1,
+          "median_margin": -4.91409969329834
+        },
+        "ee": {
+          "release": 1,
+          "median_margin": -4.065104961395264
+        },
+        "goal_contact": {
+          "release": 1,
+          "median_margin": -3.4348573684692383
+        },
+        "accepted_abort_gap": {
+          "release": 1,
+          "median_margin": -3.9855332374572754
+        },
+        "executed_steps": {
+          "release": 1,
+          "median_margin": -4.02815580368042
+        },
+        "sim_time": {
+          "release": 1,
+          "median_margin": -4.08603572845459
+        },
+        "low": {
+          "release": 1,
+          "median_margin": -4.613849639892578
+        },
+        "head_camera": {
+          "release": 0,
+          "median_margin": -17.6460018157959
+        },
+        "left_camera": {
+          "release": 1,
+          "median_margin": -3.9803194999694824
+        },
+        "right_camera": {
+          "release": 1,
+          "median_margin": -3.988518238067627
+        },
+        "third_camera": {
+          "release": 1,
+          "median_margin": -4.026845932006836
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -17.052982330322266
+        },
+        "current_images": {
+          "release": 1,
+          "median_margin": -7.2248077392578125
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -6.336088180541992
+        }
+      }
+    }
+  },
+  "all": {
+    "first_attempt": {
+      "n": 28,
+      "release_predictions": 0,
+      "positive": 0,
+      "median_gap_mm": 0.9108593012205901,
+      "median_margin": -15.495011329650879
+    },
+    "first_accepted": {
+      "n": 28,
+      "release_predictions": 22,
+      "positive": 28,
+      "median_gap_mm": 0.11265305744018184,
+      "median_margin": 1.2212626934051514
+    },
+    "preceding_move": {
+      "n": 28,
+      "release_predictions": 3,
+      "positive": 28,
+      "median_gap_mm": 0.11358249117621178,
+      "median_margin": -7.388270378112793
+    },
+    "window_pattern_count": 28,
+    "swaps": {
+      "policy_to_teacher": {
+        "cameras": {
+          "release": 17,
+          "median_margin": 0.6132242679595947
+        },
+        "joints": {
+          "release": 0,
+          "median_margin": -18.544272422790527
+        },
+        "ee": {
+          "release": 0,
+          "median_margin": -18.322336196899414
+        },
+        "goal_contact": {
+          "release": 0,
+          "median_margin": -19.329846382141113
+        },
+        "accepted_abort_gap": {
+          "release": 0,
+          "median_margin": -18.98932456970215
+        },
+        "executed_steps": {
+          "release": 0,
+          "median_margin": -18.92003631591797
+        },
+        "sim_time": {
+          "release": 0,
+          "median_margin": -18.965556144714355
+        },
+        "low": {
+          "release": 0,
+          "median_margin": -18.06531810760498
+        },
+        "head_camera": {
+          "release": 5,
+          "median_margin": -8.645401000976562
+        },
+        "left_camera": {
+          "release": 0,
+          "median_margin": -18.99001121520996
+        },
+        "right_camera": {
+          "release": 0,
+          "median_margin": -37.96563529968262
+        },
+        "third_camera": {
+          "release": 0,
+          "median_margin": -18.990368843078613
+        },
+        "past_images": {
+          "release": 1,
+          "median_margin": -18.34367561340332
+        },
+        "current_images": {
+          "release": 0,
+          "median_margin": -22.489102363586426
+        },
+        "repeat_own_current_images": {
+          "release": 0,
+          "median_margin": -9.126761436462402
+        }
+      },
+      "teacher_to_policy": {
+        "cameras": {
+          "release": 0,
+          "median_margin": -18.06531810760498
+        },
+        "joints": {
+          "release": 19,
+          "median_margin": 0.8968164920806885
+        },
+        "ee": {
+          "release": 18,
+          "median_margin": 0.8174962997436523
+        },
+        "goal_contact": {
+          "release": 22,
+          "median_margin": 1.2725367546081543
+        },
+        "accepted_abort_gap": {
+          "release": 22,
+          "median_margin": 1.2212626934051514
+        },
+        "executed_steps": {
+          "release": 19,
+          "median_margin": 1.176526665687561
+        },
+        "sim_time": {
+          "release": 22,
+          "median_margin": 1.2093385457992554
+        },
+        "low": {
+          "release": 17,
+          "median_margin": 0.6132242679595947
+        },
+        "head_camera": {
+          "release": 0,
+          "median_margin": -36.073984146118164
+        },
+        "left_camera": {
+          "release": 22,
+          "median_margin": 1.2204163074493408
+        },
+        "right_camera": {
+          "release": 7,
+          "median_margin": -7.419553756713867
+        },
+        "third_camera": {
+          "release": 21,
+          "median_margin": 1.1752828359603882
+        },
+        "past_images": {
+          "release": 0,
+          "median_margin": -21.64264678955078
+        },
+        "current_images": {
+          "release": 1,
+          "median_margin": -16.86387825012207
+        },
+        "repeat_own_current_images": {
+          "release": 4,
+          "median_margin": -1.2175830602645874
+        }
+      }
+    }
+  }
+}

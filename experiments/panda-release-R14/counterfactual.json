@@ -1,0 +1,105 @@
+{
+  "seed": 2026112202,
+  "event": 38,
+  "step": 8871,
+  "history_requests_matched": 38,
+  "public_observations_matched": 39,
+  "public_sha256": "b5f1b4a8714c67b80f18345223718cadec49cccbe9ac5e50e9ff64bd4f9f893b",
+  "physics_sha256": "95cfe0d1dfbcb3d728136c4b16c2e35081bc691b4a27591bb399c7d3ffcd316e",
+  "history_vector_matches_archive": true,
+  "control": {
+    "payload": {
+      "kind": "move",
+      "action_type": "qpos",
+      "action": [
+        -0.024441363289952278,
+        0.6228203177452087,
+        -0.05068086087703705,
+        -2.005364179611206,
+        0.04624256491661072,
+        2.6507489681243896,
+        0.6889493465423584,
+        0.5776100791990757,
+        -0.19895876944065094,
+        0.10557436943054199,
+        -0.05783640593290329,
+        -2.660881996154785,
+        0.02345052734017372,
+        2.7467989921569824,
+        0.5019166469573975,
+        0.5775710102170706,
+        0.03768788278102875,
+        0.09932741522789001,
+        -0.01362522691488266,
+        -2.613481283187866,
+        -0.013297991827130318,
+        2.697035312652588,
+        0.8027403950691223,
+        0.5776121746748686
+      ],
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ]
+    },
+    "accepted": true,
+    "end_step": 9115
+  },
+  "branch": {
+    "payload": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "op": "begin_release",
+          "support": "table"
+        }
+      ]
+    },
+    "accepted": true,
+    "executed_steps": 100,
+    "end_step": 8971,
+    "reason": null,
+    "stage": null,
+    "detail": null,
+    "pending": {
+      "kind": "release",
+      "cursor": 100,
+      "budget": 300,
+      "arms": [
+        "arm_0"
+      ]
+    },
+    "states": {
+      "arm_0": "FREE",
+      "arm_1": "HELD",
+      "arm_2": "HELD"
+    },
+    "blue_gap_mm": -0.00022839037905342252,
+    "blue_xy_mm": 1.7559972520446347,
+    "safety_abort": false
+  },
+  "timing": {
+    "passed": true,
+    "failures": [],
+    "counts": {
+      "collision_rejected": 0,
+      "internal_query_timeout": 0,
+      "outer_query_overrun": 0
+    }
+  },
+  "source_unchanged": true
+}

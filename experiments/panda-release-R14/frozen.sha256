@@ -1,0 +1,5 @@
+c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa  ../panda-onpolicy-R13/trained.pt
+687b22abd0a9b6a1329bfc8d3c2457a4a4691f6c78ef21028e82dacd9b912535  ../panda-immediate-R8/history.npz
+7eecd0ef57c2bc06dba3a1376a76a0d251ed9b223a3d23005f3949de5c5e1a8b  ../panda-onpolicy-R13/layouts.json
+3229899946f8156a671363a44c798685218e779569da57b0697f7365c2fa649b  ../panda-onpolicy-R13/R13-2026112202/heads.jsonl
+90bc70494dd60f78c39f0b5b3bb964b391d54a44af3be5107d29955185fcda29  ../panda-onpolicy-R13/R13-2026112202/retest/decisions/manifest.json
