@@ -1,0 +1,50 @@
+[
+  {
+    "name": "horizontal-1-a",
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "family": "horizontal",
+    "blue_stable_steps": 279
+  },
+  {
+    "name": "horizontal-12-a",
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "family": "horizontal",
+    "blue_stable_steps": 279
+  },
+  {
+    "name": "horizontal-4-b",
+    "layout": "layout-32794b712f347934753bce44",
+    "family": "horizontal",
+    "blue_stable_steps": 278
+  },
+  {
+    "name": "horizontal-7-b",
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "family": "horizontal",
+    "blue_stable_steps": 280
+  },
+  {
+    "name": "ee-1-a",
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "family": "ee",
+    "blue_stable_steps": 282
+  },
+  {
+    "name": "ee-12-a",
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "family": "ee",
+    "blue_stable_steps": 284
+  },
+  {
+    "name": "ee-4-a",
+    "layout": "layout-32794b712f347934753bce44",
+    "family": "ee",
+    "blue_stable_steps": 283
+  },
+  {
+    "name": "ee-7-a",
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "family": "ee",
+    "blue_stable_steps": 283
+  }
+]

@@ -1,0 +1,372 @@
+{
+  "recipe": {
+    "seed": 42,
+    "steps": 800,
+    "lr": 0.00025,
+    "margin": 2,
+    "anchor": 0.04,
+    "replay": [
+      12,
+      5,
+      5,
+      5,
+      8
+    ],
+    "parent_sha": "e0982151a347cf73eee24be3d7712e5c815a06b31df8541ab34eb0968c3d3333",
+    "negative_sha": "be6e3d112d92ec87930ce5e6c704f8ada0402d8272e42ae5f811ba6692a760eb",
+    "first_autonomous": 33,
+    "readiness": {
+      "xy_mm_lt": 25,
+      "gap_mm_interval": [
+        -1,
+        0.3
+      ]
+    },
+    "single_arm": "arm_0",
+    "support": "table",
+    "heldout": "four original cases and two frozen R18 validation records; no model selection"
+  },
+  "before": {
+    "positive_kind": 35,
+    "positive_complete": 34,
+    "by_pool": [
+      {
+        "n": 28,
+        "kind": 28,
+        "complete": 27
+      },
+      {
+        "n": 6,
+        "kind": 6,
+        "complete": 6
+      },
+      {
+        "n": 4,
+        "kind": 0,
+        "complete": 0
+      },
+      {
+        "n": 4,
+        "kind": 1,
+        "complete": 1
+      }
+    ],
+    "negative_kind": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "after": {
+    "positive_kind": 41,
+    "positive_complete": 39,
+    "by_pool": [
+      {
+        "n": 28,
+        "kind": 27,
+        "complete": 25
+      },
+      {
+        "n": 6,
+        "kind": 6,
+        "complete": 6
+      },
+      {
+        "n": 4,
+        "kind": 4,
+        "complete": 4
+      },
+      {
+        "n": 4,
+        "kind": 4,
+        "complete": 4
+      }
+    ],
+    "negative_kind": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "positive_sources": [
+    {
+      "group": 0,
+      "episode": "teacher-v3-0",
+      "index": 55,
+      "sha": "70cf8a78986c27357236c6f3443b86f661819e4188a14af0448c90f74f874f24"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261114",
+      "index": 51,
+      "sha": "2346c8639bf8fead403775ae60eda09afa04ad0b12f3578990e474e3223c4b77"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261115",
+      "index": 51,
+      "sha": "d6039438810a029354d393e3db5c5d9d09d0d29c15bdc9e8ec12df905b4565a0"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261116",
+      "index": 52,
+      "sha": "838387996f969627564de551608b05089c7114e8e43cc82bcc37a4063635d837"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111701-v1",
+      "index": 47,
+      "sha": "64bc5d114cddae865dd0e8f4d9d14621a33eddd0a7e18d7d9170fad4a0a0481a"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111702-v2",
+      "index": 51,
+      "sha": "6a08bf9d71796227526dfc63347434be8971d8284e08d1e385c579f7888720df"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111703-v2",
+      "index": 51,
+      "sha": "ce6ac0b27917d8a3636dac17f2cc92b305bffbf0938e535ee6680418a64e113d"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111704-v2",
+      "index": 48,
+      "sha": "2467ebd9206c1376d49c3fde7d7804c6d90de848d2f757852260ef308fd11ded"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111705-v2",
+      "index": 55,
+      "sha": "9dd60518b0461a76f447b3bd75c18b46bde1f54f081920a64be7e6fb2ac0b76b"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111706-v2",
+      "index": 51,
+      "sha": "dccf836a566e8a47adb25e9a712041feeb49edb86314770566adbb73dc2ba309"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111707-v2",
+      "index": 51,
+      "sha": "75295abed0a52d9dc12821a894ed662b9160781275abc46264f99bcd5f8a936f"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111708-v2",
+      "index": 48,
+      "sha": "43e6c6d38b9bc6936b507c005139ed46b92dc89c4cf46e31a20d4f557d05f127"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111709-v2",
+      "index": 51,
+      "sha": "c261555945a84facf07f2ea297622c1d3d4fa3fa38f4a2600af80ae1668c1381"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111710-v7",
+      "index": 59,
+      "sha": "70bcc8b18eacc28f971050fe86c3b46452ee56036b2e8175ce6df4b62cbe185b"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111711-v3",
+      "index": 51,
+      "sha": "bfc51c3553418b89020aa3cfb47d6482a2183020de650ae97124ed115a27536e"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111712-v2",
+      "index": 47,
+      "sha": "c1817d175e5cd2978f5244673c4337c402f90cf6d4246104ae38477ed2ef1546"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111713-v3",
+      "index": 51,
+      "sha": "33fb20bfd208ca74d1d077214c7e773d5ef6654c63246e755ec4cc1f88ba9caf"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111714-v3",
+      "index": 59,
+      "sha": "e56602a264313a79db379d4387fd13a17232cdcd3e30f8953d57eeac3b7ec6fa"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111715-v2",
+      "index": 56,
+      "sha": "5382f6cbc13b8e6ce235274148b608d4bbaf0f472e5f9cc46eabdf32cf87b29d"
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111716-v3",
+      "index": 51,
+      "sha": "ba56e41ca32e9516827b937d77e40d28bd952f4eb2cd1203467702f1d2945643"
+    },
+    {
+      "group": 1,
+      "episode": "branch-11-retry",
+      "index": 13,
+      "sha": "2911ab61ce490d6f9c30be45ce5a6b517041b6a5251f634c0ecaf7efea97491a"
+    },
+    {
+      "group": 1,
+      "episode": "branch-12",
+      "index": 9,
+      "sha": "aa2b267191d3530124347ed1d0d803998e3f2642398e1e5c0894ab8b13b0bc36"
+    },
+    {
+      "group": 1,
+      "episode": "branch-13",
+      "index": 13,
+      "sha": "35069088f90814f1d2a7a609b6e7b92520aae92e8c50fe3b2017a079bf2acd5d"
+    },
+    {
+      "group": 1,
+      "episode": "branch-4",
+      "index": 9,
+      "sha": "e562d34d478f989cb20f34af1e488b07418533b07dd1a23a383916865b75e516"
+    },
+    {
+      "group": 1,
+      "episode": "branch-7",
+      "index": 9,
+      "sha": "234a72e4cfc45edfe761f38d822eb5daa6d7f4b001689832cbedce769bfbab03"
+    },
+    {
+      "group": 2,
+      "episode": "teach-0-36-v2",
+      "index": 18,
+      "sha": "4d0c84d72a6848766710af493cc7af3c38539d2f55295ff1b27df82fd9873fa4"
+    },
+    {
+      "group": 2,
+      "episode": "teach-16-43-v2",
+      "index": 22,
+      "sha": "76d1653b2a3034239c0c12f1283638aed6a113ec61fee3d8643216dbafc06027"
+    },
+    {
+      "group": 2,
+      "episode": "teach-16-44-v2",
+      "index": 20,
+      "sha": "6aa96c5e4059302985c7d2ea42c464ac9403317de1cd3f42a4d409efd05464df"
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111701-46",
+      "index": 3,
+      "sha": "1b0625bad5fc31e5522bf46f3b59b5e670c1551fa69e6c265cbf84d2fb344a84"
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111707-46",
+      "index": 3,
+      "sha": "3932d529d118f63c3e4ea5583b9d7f1c52e3367fec0c92e96a1fc3271ea65261"
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111714-46",
+      "index": 3,
+      "sha": "a475fbbab15b937d6bf3362862e16b41f4f992b7f597df4e503efd786cbdfc7d"
+    },
+    {
+      "group": 3,
+      "episode": "target-2026111714-49",
+      "index": 3,
+      "sha": "f09e8de25f3f51cc4ce876c32549f1b540af042c995b0f9d06b42ed35dd867ce"
+    },
+    {
+      "group": 3,
+      "episode": "warm-2026111701-44",
+      "index": 3,
+      "sha": "3298697b153ed052e4a5e2c659445f7cd757ebf4be4d6483fc39c65c6b4fe84e"
+    },
+    {
+      "group": 3,
+      "episode": "warm-2026111707-42",
+      "index": 3,
+      "sha": "2b93838d36f4d0793420a2d3c52e34c3c5e858c5b824f0a40fd835051d9d9c49"
+    },
+    {
+      "group": 4,
+      "episode": "horizontal-1-a",
+      "index": 3,
+      "sha": "99aebd7ebf17a8e42a73b83ad93605cf66adbd1c1b623b9850c55d1368011431"
+    },
+    {
+      "group": 4,
+      "episode": "horizontal-12-a",
+      "index": 3,
+      "sha": "9cb3cf13628293fb952e9fe84031f86bc1b7574df032cbb29d8bb6b19c8d269e"
+    },
+    {
+      "group": 4,
+      "episode": "horizontal-4-b",
+      "index": 3,
+      "sha": "470f0358c0ba81f14b7a53d755fb2acf7fe011cc9b62163cbb85bcae6847b012"
+    },
+    {
+      "group": 4,
+      "episode": "horizontal-7-b",
+      "index": 3,
+      "sha": "f31ed38084bab3a3e543005bdadda706d692b1a79f3e2372d7cdc7561c9b9d1f"
+    },
+    {
+      "group": 4,
+      "episode": "ee-1-a",
+      "index": 3,
+      "sha": "2d4c71b5bddf83c0860163610e561064aec3426ab2780b9f83ea118f38121886"
+    },
+    {
+      "group": 4,
+      "episode": "ee-12-a",
+      "index": 3,
+      "sha": "b7e910d65f82cf06a9e159fb760458756ccfd661133caee20746deb85403969b"
+    },
+    {
+      "group": 4,
+      "episode": "ee-4-a",
+      "index": 3,
+      "sha": "355dd12695f2c968421a4777267333dffe8c215cafd5890f7f170c40faba6d79"
+    },
+    {
+      "group": 4,
+      "episode": "ee-7-a",
+      "index": 3,
+      "sha": "4c3c48b75af4358efecfafcead2bce01fab9f5b47529eb5deeeda6a24a233bd9"
+    }
+  ],
+  "negative_ids": [
+    "sample-0000",
+    "sample-0001",
+    "sample-0002",
+    "sample-0003",
+    "sample-0004"
+  ],
+  "unique_pairs": 210,
+  "replay_sizes": [
+    2270,
+    66,
+    52,
+    18,
+    32
+  ],
+  "data_sha": {
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-teacher20-20261117-9qr3up_n/data20/manifest.json": "04cf35ebb5ebf39dd35abff67fa16908ee605b95c4ab359a402f4571f93e2960",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-blue-correction-R10/dataset.json": "6af36255b92169fa7271a8590cca231a16f26436f97595bd115b66911f096690",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-onpolicy-R13/dataset.json": "3b3c53c6376e766c469efc2c333f4c1b99014fb32ca445b175db6d599f522831",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-arrival-R15/dataset.json": "44ea7654c2511cc89737e8d0e55dc926ce8f59b23c0552155634644a9e3d488c",
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-teacher-release-R19/dataset.json": "6ff2fe782423d174a859ee53cbade89e55337bb81ff1085dc47da8d44299aa9a"
+  },
+  "weights": "64a513c14090aad3b5de6f67af2605225c0b6a34ac81fe8e7de9f9a1ec46b2f9"
+}
