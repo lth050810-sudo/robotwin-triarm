@@ -17,7 +17,8 @@ from policy.robofactory_dp_panda.request_history import History, fields
 
 case, idx = sys.argv[1:3]
 i = int(idx)
-folder = H / case / "retest"
+retry = case.startswith(("warm-", "low-", "anchor-"))
+folder = (J if retry else H) / case / "retest"
 d = folder / "decisions"
 
 
@@ -83,18 +84,43 @@ def main():
         and s["holding"][0].get("support") == "table"
     )
     step = data["sim_step"]
-    f = next(stream(folder, step, step))
     fk = hand_fk(read(folder / "binding.json")["configuration"])
-    q = np.array(f["arm_feedback"][0]["tracking"]["measured"])
-    rel = np.linalg.inv(fk(q)) @ f["poses"][0]
-    start = geom(fk(q) @ rel, scene)
+    if retry:
+        # Calibrate the forecast against the measured endpoint of this exact request.
+        trial = next(x for x in read(folder.parent / "trials.json") if x["i"] == i)
+        assert trial["accepted"] and trial["origin"] == "model"
+        cfg = read(folder / "binding.json")
+        seed = cfg["arguments"]["seed"]
+        parents = list((B / "panda-teacher20-20261117-9qr3up_n/runs").glob(f"teacher-{seed}-v*"))
+        parent = next(
+            p for p in parents if (p / "result.json").exists() and read(p / "result.json")["passed"]
+        )
+        ref = rows(parent)[37]["observation_step"]
+        f = next(stream(parent, ref, ref))
+        assert f["states"] == ["HELD"] * 3
+        rel = np.linalg.inv(fk(np.array(f["arm_feedback"][0]["tracking"]["measured"]))) @ f["poses"][0]
+        q = np.asarray(data["state"]).reshape(3, 8)[0, :7]
+        command = np.array(records[i]["payload"]["action"][:7])
+        reference = geom(fk(command) @ rel, scene)
+        shift = {k: trial["actual"][k] - reference[k] for k in reference}
+        start = trial["start"]
+    else:
+        f = next(stream(folder, step, step))
+        q = np.array(f["arm_feedback"][0]["tracking"]["measured"])
+        rel = np.linalg.inv(fk(q)) @ f["poses"][0]
+        start = geom(fk(q) @ rel, scene)
+        shift = {"xy_mm": 0, "gap_mm": 0}
 
     def endpoint(v):
-        return geom(fk(v) @ rel, scene)
+        g = geom(fk(v) @ rel, scene)
+        return {k: g[k] + shift[k] for k in shift}
 
     print("start", start, flush=True)
 
     def eligible(g):
+        if retry:
+            predicted_guard = g["gap_mm"] - trial["actual"]["gap_mm"] + trial["forecast"]["gap_mm"]
+            return g["xy_mm"] < 24.5 and -0.45 < g["gap_mm"] < 0.20 and predicted_guard >= -0.985
         return g["xy_mm"] < min(24.5, start["xy_mm"] - 15.15) and -0.96 < g["gap_mm"] < 0.32
 
     base = int(sys.argv[3]) if len(sys.argv) > 3 else 0
@@ -112,7 +138,7 @@ def main():
         targets = (x * net.action_scale + net.action_center)[:, 2, :7].cpu().numpy()
         for seed, v in zip(seeds, targets):
             g = endpoint(v)
-            if g["xy_mm"] < min(25, start["xy_mm"] - 15):
+            if retry or g["xy_mm"] < min(25, start["xy_mm"] - 15):
                 best = min(best, abs(g["gap_mm"]))
             if eligible(g):
                 candidates.append((abs(g["gap_mm"] + 0.32), seed))
@@ -125,7 +151,10 @@ def main():
                 g = endpoint(v)
                 if not eligible(g):
                     continue
-                if min(endpoint(q + (v - q) * t)["gap_mm"] for t in np.linspace(0, 1, 25)) < -0.97:
+                if (
+                    not retry
+                    and min(endpoint(q + (v - q) * t)["gap_mm"] for t in np.linspace(0, 1, 25)) < -0.97
+                ):
                     continue
                 path = next(
                     (

@@ -9,6 +9,7 @@
 - `survey.py` 在训练档案的真实三帧观测上执行冻结 R13，利用持物变换估算关节目标的落点。估算结果用于选择采集起点。
 - `roll.py` 在训练布局 0 和 2026111716 上执行对应的 R8 前缀，接着运行 R13。
 - `warm.py` 从既有训练教师的公开准备动作开始。采集端可以用公开关节动作布置纠偏起点。每次发给执行器的模型纠偏动作都保留原始预测，选择器历史依据实际已提交的请求重建。`trials.json` 区分准备动作和模型动作。
+- 训练准备有三种可选方式。`PANDA_TRAIN_ANCHORS=1` 重访同布局教师的三个真实关节路点，并微调最后一个准备路点。`PANDA_TRAIN_LOW=1` 准备距目标中心 26–50 mm、离桌 4–24 mm 的低位偏移状态。`PANDA_TRAIN_TARGET=1` 用训练侧历次落点预测选择下一次准备路点的偏移。`PANDA_TRAIN_INITIAL_SCALE` 指定首次准备偏移沿固定方向的倍数。这些开关只决定训练场景准备。到位前的最终动作必须与冻结 R13 在当时公开输入上的实际预测逐项相同，训练清单会逐帧标出动作来源。
 - `collect.py` 与 `draw.py` 是初筛时使用的固定档案分支，仅当实际执行通过时才可能获得教师示范。
 - `admit.py` 核对 R13 原始预测与实际移动完全相同，再核对紧接着的蓝块首次释放和两个持续释放均获准。准入要求包括纠偏幅度至少 15 mm、蓝块在目标区内连续放稳至少 100 个物理步、另两臂持物、无未完成接触且时间验收通过。纠偏幅度按蓝块水平偏差与正向离桌间隙组成的距离计算。
 
@@ -24,6 +25,7 @@ sha256sum -c frozen-before.sha256
 # Examples of independent training runs in a fresh output directory
 python -B roll.py run 0 42 4
 python -B warm.py run teacher-2026111701-v1 42 0
+PANDA_TRAIN_ANCHORS=1 python -B warm.py run teacher-2026111707-v2 46 3
 # After collection
 "$D" -B admit.py
 "$D" -B package.py

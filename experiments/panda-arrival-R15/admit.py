@@ -71,6 +71,13 @@ def verify(run):
     )
     manifest = res["manifest"]["artifacts"]
     records = []
+    if (run / "trials.json").exists():
+        origins = {trial["i"]: trial["origin"] for trial in read(run / "trials.json")}
+        prefix_source = "training_teacher_setup"
+    else:
+        model_start = 33 if run.name.startswith("native-0-") else 40
+        origins = {j: "model" for j in range(model_start, cut)}
+        prefix_source = "R8_prefix"
     for row in rs[cut - 3 : end + 1]:
         j = row["index"]
         tag = f"decision-{j:06}"
@@ -88,6 +95,7 @@ def verify(run):
         records.append(
             dict(
                 source_event=j,
+                action_source="release_teacher" if j >= cut else origins.get(j, prefix_source),
                 observation=obs,
                 observation_file=str(p),
                 observation_sha256=sha(p),
@@ -101,6 +109,7 @@ def verify(run):
         stable_steps=measure["stable_steps"],
         first_stable=measure["first_100_step"],
         prior_steps=[r["observation_step"] for r in rs[cut - 3 : cut]],
+        prior_action_sources=[r["action_source"] for r in records[:3]],
         model_prediction_sha256=sha(folder / f"prediction-{cut - 1:06}.json"),
     )
 

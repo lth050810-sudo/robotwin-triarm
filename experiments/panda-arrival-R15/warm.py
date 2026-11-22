@@ -17,11 +17,18 @@ cfg = read(folder / "binding.json")
 seed = cfg["seed"]
 cut = {
     "teacher-2026111701-v1": 40,
+    "teacher-2026111702-v2": 40,
+    "teacher-2026111712-v2": 39,
     "teacher-2026111714-v3": 39,
     "teacher-2026111711-v3": 39,
     "teacher-2026111707-v2": 38,
 }[name]
-out = J / f"warm-{seed}-{draw}"
+anchors = os.environ.get("PANDA_TRAIN_ANCHORS") == "1"
+target_search = os.environ.get("PANDA_TRAIN_TARGET") == "1"
+anchors |= target_search
+low_approach = os.environ.get("PANDA_TRAIN_LOW") == "1"
+group = "target" if target_search else "anchor" if anchors else "low" if low_approach else "warm"
+out = J / f"{group}-{seed}-{draw}"
 sock = Path(f"/tmp/arrival15-{seed}-{draw}.sock")
 src = A / "src"
 sys.path[:0] = list(map(str, [src, src / "tests", A / "tools", A / "upstream"]))
@@ -114,11 +121,72 @@ elif stage == "sim":
     handoff = None
     done = False
     trials = []
+    anchor_phase = 0
+    waypoint_delta = np.zeros(3)
+    search_history = []
+    just_prepared = False
+
+    def proposed_offset():
+        # Local linear interpolation over measured, train-only setup trials.
+        # The predicted action itself is never modified.
+        pool = rng.uniform(-12.0, 12.0, (512, 3))
+        if len(search_history) < 5:
+            return pool[0] * 0.001
+        recent = search_history[-18:]
+        observed = np.asarray([x[0] for x in recent])
+        outcomes = np.asarray([x[1] for x in recent])
+        best = np.argmin(abs(outcomes[:, 0] + 0.55) + np.maximum(outcomes[:, 1] - 22, 0))
+        near = observed[best] + rng.normal(0, 3.2, (512, 3))
+        pool = np.r_[pool, near.clip(-16, 16)]
+        distances = np.linalg.norm(pool[:, None, :] - observed[None, :, :], axis=2)
+        weight = np.exp(-((distances / 9) ** 2))
+        guesses = []
+        for point, ws in zip(pool, weight):
+            design = np.c_[np.ones(len(observed)), observed - point]
+            fit = np.linalg.solve(
+                design.T @ (ws[:, None] * design) + np.diag([0.0001, 0.3, 0.3, 0.3]),
+                design.T @ (ws[:, None] * outcomes),
+            )
+            guesses.append(fit[0])
+        estimates = np.array(guesses)
+        score = (
+            abs(estimates[:, 0] + 0.55)
+            + np.maximum(estimates[:, 1] - 22, 0)
+            + np.maximum(2 - distances.min(1), 0) * 0.8
+        )
+        return pool[np.argmin(score)] * 0.001
+
+    def offset_target(q, delta):
+        start = fk(q)
+        target = start[:3, 3] + delta
+
+        def residual(v):
+            t = fk(v)
+            return np.r_[
+                t[:3, 3] - target,
+                0.22 * Rotation.from_matrix(start[:3, :3].T @ t[:3, :3]).as_rotvec(),
+                0.001 * (v - q),
+            ]
+
+        fitted = least_squares(residual, q, bounds=(q - 0.45, q + 0.45))
+        assert fitted.success
+        return fitted.x
 
     def choose(i, obs, task, prediction):
-        global last, handoff, done
+        global last, handoff, done, anchor_phase, waypoint_delta, just_prepared
         if i < cut:
-            return teacher.choose(obs)
+            payload = teacher.choose(obs)
+            if anchors and i == cut - 1:
+                assert payload["action_type"] == "qpos"
+                waypoint_delta = rng.uniform(-0.0025, 0.0025, 3)
+                if "PANDA_TRAIN_INITIAL_SCALE" in os.environ:
+                    direction = np.random.default_rng(46).uniform(-0.0025, 0.0025, 3)
+                    waypoint_delta = direction * float(os.environ["PANDA_TRAIN_INITIAL_SCALE"])
+                payload["action"][:7] = offset_target(
+                    np.asarray(payload["action"][:7]), waypoint_delta
+                ).tolist()
+                just_prepared = True
+            return payload
         frame = task.factory_trace[-1]
         m = np.asarray(frame["poses"][0])
         g = geom(m, scene)
@@ -177,6 +245,10 @@ elif stage == "sim":
             end = None
             if payload and len(payload["holding"]) == 3 and payload["holding"][0].get("support") == "table":
                 end = geom(fk(np.asarray(payload["action"][:7])) @ relative, scene)
+            if just_prepared and target_search and end:
+                search_history.append([(waypoint_delta * 1000).tolist(), [end["gap_mm"], end["xy_mm"]]])
+                save(out / "setup-search.json", search_history)
+            just_prepared = False
             # Occasional genuine model moves broaden pre-arrival histories.
             plausible = (
                 end and end["xy_mm"] < 24.8 and -1.05 <= end["gap_mm"] <= 1.2 and red(g) - red(end) >= 14
@@ -188,7 +260,7 @@ elif stage == "sim":
                 and i % 3 != 2
                 and np.linalg.norm(np.asarray(payload["action"][:7]) - q) > 0.04
             )
-            if plausible or explore:
+            if plausible or (explore and not anchors):
                 last = dict(i=i, origin="model", start=g, forecast=end)
                 trials.append(last)
                 save(out / "trials.json", trials)
@@ -196,22 +268,27 @@ elif stage == "sim":
             last = dict(i=i, origin="setup", start=g, forecast=end)
             trials.append(last)
             save(out / "trials.json", trials)
+            if anchors:
+                # Revisit real training waypoints with small public setup offsets.
+                # The final correction is still selected and issued verbatim by R13.
+                ref = read(d / f"decision-{cut - 3 + anchor_phase:06}.json")["payload"]
+                assert ref["action_type"] == "qpos"
+                if anchor_phase == 2:
+                    waypoint_delta = proposed_offset() if target_search else rng.uniform(-0.010, 0.010, 3)
+                    ref["action"][:7] = offset_target(
+                        np.asarray(ref["action"][:7]), waypoint_delta
+                    ).tolist()
+                    just_prepared = True
+                anchor_phase = (anchor_phase + 1) % 3
+                return ref
             xy = rng.uniform(-0.032, 0.032, 2)
             gap = rng.uniform(0.016, 0.052)
+            if low_approach:
+                angle = rng.uniform(-np.pi, np.pi)
+                xy = rng.uniform(0.026, 0.050) * np.array([np.cos(angle), np.sin(angle)])
+                gap = rng.uniform(0.004, 0.024)
             delta = np.r_[np.asarray(scene["stack_xy"]) + xy - m[:2, 3], gap - g["gap_mm"] * 0.001]
-            target = start[:3, 3] + delta
-
-            def residual(v):
-                t = fk(v)
-                return np.r_[
-                    t[:3, 3] - target,
-                    0.22 * Rotation.from_matrix(start[:3, :3].T @ t[:3, :3]).as_rotvec(),
-                    0.001 * (v - q),
-                ]
-
-            fitted = least_squares(residual, q, bounds=(q - 0.45, q + 0.45))
-            assert fitted.success
-            arr[0, :7] = fitted.x
+            arr[0, :7] = offset_target(q, delta)
         holding = [
             dict(arm=f"arm_{j}", object=f"block_{j}") for j in range(3) if frame["states"][j] == "HELD"
         ]
