@@ -1,0 +1,1411 @@
+{
+  "positive_count_by_source": {
+    "0": 20,
+    "1": 5,
+    "2": 3,
+    "3": 6
+  },
+  "positives": [
+    {
+      "group": 0,
+      "episode": "teacher-v3-0",
+      "index": 55,
+      "sha": "70cf8a78986c27357236c6f3443b86f661819e4188a14af0448c90f74f874f24",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 27.083669662475586
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 27.11095428466797
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261114",
+      "index": 51,
+      "sha": "2346c8639bf8fead403775ae60eda09afa04ad0b12f3578990e474e3223c4b77",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 8.610486030578613
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.871858596801758
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261115",
+      "index": 51,
+      "sha": "d6039438810a029354d393e3db5c5d9d09d0d29c15bdc9e8ec12df905b4565a0",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.6598165035247803
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.5166380405426025
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-v3-20261116",
+      "index": 52,
+      "sha": "838387996f969627564de551608b05089c7114e8e43cc82bcc37a4063635d837",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.6593403816223145
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.680229663848877
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111701-v1",
+      "index": 47,
+      "sha": "64bc5d114cddae865dd0e8f4d9d14621a33eddd0a7e18d7d9170fad4a0a0481a",
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -0.2370619773864746
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.552793502807617
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111702-v2",
+      "index": 51,
+      "sha": "6a08bf9d71796227526dfc63347434be8971d8284e08d1e385c579f7888720df",
+      "R15": {
+        "kind": 7,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 6.780084609985352
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 8.120972633361816
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111703-v2",
+      "index": 51,
+      "sha": "ce6ac0b27917d8a3636dac17f2cc92b305bffbf0938e535ee6680418a64e113d",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 8.738973617553711
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 8.998355865478516
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111704-v2",
+      "index": 48,
+      "sha": "2467ebd9206c1376d49c3fde7d7804c6d90de848d2f757852260ef308fd11ded",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 12.33095932006836
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 8.314556121826172
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111705-v2",
+      "index": 55,
+      "sha": "9dd60518b0461a76f447b3bd75c18b46bde1f54f081920a64be7e6fb2ac0b76b",
+      "R15": {
+        "kind": 7,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.635892629623413
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.207616090774536
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111706-v2",
+      "index": 51,
+      "sha": "dccf836a566e8a47adb25e9a712041feeb49edb86314770566adbb73dc2ba309",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.515359878540039
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 7.13694953918457
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111707-v2",
+      "index": 51,
+      "sha": "75295abed0a52d9dc12821a894ed662b9160781275abc46264f99bcd5f8a936f",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.247682571411133
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 6.85288667678833
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111708-v2",
+      "index": 48,
+      "sha": "43e6c6d38b9bc6936b507c005139ed46b92dc89c4cf46e31a20d4f557d05f127",
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -1.0653915405273438
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.7126991748809814
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111709-v2",
+      "index": 51,
+      "sha": "c261555945a84facf07f2ea297622c1d3d4fa3fa38f4a2600af80ae1668c1381",
+      "R15": {
+        "kind": 7,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 4.6605706214904785
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.8306858539581299
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111710-v7",
+      "index": 59,
+      "sha": "70bcc8b18eacc28f971050fe86c3b46452ee56036b2e8175ce6df4b62cbe185b",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.852384567260742
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.454076766967773
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111711-v3",
+      "index": 51,
+      "sha": "bfc51c3553418b89020aa3cfb47d6482a2183020de650ae97124ed115a27536e",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.2711329460144043
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 4.060943126678467
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111712-v2",
+      "index": 47,
+      "sha": "c1817d175e5cd2978f5244673c4337c402f90cf6d4246104ae38477ed2ef1546",
+      "R15": {
+        "kind": 7,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -3.708385944366455
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.072554588317871
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111713-v3",
+      "index": 51,
+      "sha": "33fb20bfd208ca74d1d077214c7e773d5ef6654c63246e755ec4cc1f88ba9caf",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 0.8130803108215332
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.121833324432373
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111714-v3",
+      "index": 59,
+      "sha": "e56602a264313a79db379d4387fd13a17232cdcd3e30f8953d57eeac3b7ec6fa",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 0.4637570381164551
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.406036376953125
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111715-v2",
+      "index": 56,
+      "sha": "5382f6cbc13b8e6ce235274148b608d4bbaf0f472e5f9cc46eabdf32cf87b29d",
+      "R15": {
+        "kind": 7,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -2.5988197326660156
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 4.57226037979126
+      }
+    },
+    {
+      "group": 0,
+      "episode": "teacher-2026111716-v3",
+      "index": 51,
+      "sha": "ba56e41ca32e9516827b937d77e40d28bd952f4eb2cd1203467702f1d2945643",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 4.887138366699219
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.415430545806885
+      }
+    },
+    {
+      "group": 1,
+      "episode": "branch-11-retry",
+      "index": 13,
+      "sha": "2911ab61ce490d6f9c30be45ce5a6b517041b6a5251f634c0ecaf7efea97491a",
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -0.7238879203796387
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.7652921676635742
+      }
+    },
+    {
+      "group": 1,
+      "episode": "branch-12",
+      "index": 9,
+      "sha": "aa2b267191d3530124347ed1d0d803998e3f2642398e1e5c0894ab8b13b0bc36",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 0.7988653182983398
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.6557965278625488
+      }
+    },
+    {
+      "group": 1,
+      "episode": "branch-13",
+      "index": 13,
+      "sha": "35069088f90814f1d2a7a609b6e7b92520aae92e8c50fe3b2017a079bf2acd5d",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.8721537590026855
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.8697733879089355
+      }
+    },
+    {
+      "group": 1,
+      "episode": "branch-4",
+      "index": 9,
+      "sha": "e562d34d478f989cb20f34af1e488b07418533b07dd1a23a383916865b75e516",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 7.7916035652160645
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.450069427490234
+      }
+    },
+    {
+      "group": 1,
+      "episode": "branch-7",
+      "index": 9,
+      "sha": "234a72e4cfc45edfe761f38d822eb5daa6d7f4b001689832cbedce769bfbab03",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.7032976150512695
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.17711067199707
+      }
+    },
+    {
+      "group": 2,
+      "episode": "teach-0-36-v2",
+      "index": 18,
+      "sha": "4d0c84d72a6848766710af493cc7af3c38539d2f55295ff1b27df82fd9873fa4",
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -3.012209415435791
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 0.16085600852966309
+      }
+    },
+    {
+      "group": 2,
+      "episode": "teach-16-43-v2",
+      "index": 22,
+      "sha": "76d1653b2a3034239c0c12f1283638aed6a113ec61fee3d8643216dbafc06027",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 0.32317590713500977
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.4980106353759766
+      }
+    },
+    {
+      "group": 2,
+      "episode": "teach-16-44-v2",
+      "index": 20,
+      "sha": "6aa96c5e4059302985c7d2ea42c464ac9403317de1cd3f42a4d409efd05464df",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 7.876826763153076
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 9.082002639770508
+      }
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111701-46",
+      "index": 3,
+      "sha": "1b0625bad5fc31e5522bf46f3b59b5e670c1551fa69e6c265cbf84d2fb344a84",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "begin_minus_move": 3.3228883743286133
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 4.335740089416504
+      }
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111707-46",
+      "index": 3,
+      "sha": "3932d529d118f63c3e4ea5583b9d7f1c52e3367fec0c92e96a1fc3271ea65261",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "begin_minus_move": 3.8660478591918945
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.14170503616333
+      }
+    },
+    {
+      "group": 3,
+      "episode": "anchor-2026111714-46",
+      "index": 3,
+      "sha": "a475fbbab15b937d6bf3362862e16b41f4f992b7f597df4e503efd786cbdfc7d",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.9088764190673828
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 2.1384410858154297
+      }
+    },
+    {
+      "group": 3,
+      "episode": "target-2026111714-49",
+      "index": 3,
+      "sha": "f09e8de25f3f51cc4ce876c32549f1b540af042c995b0f9d06b42ed35dd867ce",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.302460193634033
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 5.499287128448486
+      }
+    },
+    {
+      "group": 3,
+      "episode": "warm-2026111701-44",
+      "index": 3,
+      "sha": "3298697b153ed052e4a5e2c659445f7cd757ebf4be4d6483fc39c65c6b4fe84e",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.164935827255249
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.1817619800567627
+      }
+    },
+    {
+      "group": 3,
+      "episode": "warm-2026111707-42",
+      "index": 3,
+      "sha": "2b93838d36f4d0793420a2d3c52e34c3c5e858c5b824f0a40fd835051d9d9c49",
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 1.8735239505767822
+      },
+      "R17": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 3.1247050762176514
+      }
+    }
+  ],
+  "negatives": [
+    {
+      "id": "sample-0000",
+      "executor_refused": false,
+      "gap_mm": 38.5017134621739,
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -26.94580841064453
+      },
+      "R17": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -18.31658172607422
+      }
+    },
+    {
+      "id": "sample-0001",
+      "executor_refused": false,
+      "gap_mm": 35.83032525144514,
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -7.788355827331543
+      },
+      "R17": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -6.962455749511719
+      }
+    },
+    {
+      "id": "sample-0002",
+      "executor_refused": false,
+      "gap_mm": 54.74745656480084,
+      "R15": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -2.326472282409668
+      },
+      "R17": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -7.497170448303223
+      }
+    },
+    {
+      "id": "sample-0003",
+      "executor_refused": false,
+      "gap_mm": 34.782187957316694,
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "begin_minus_move": 6.5222392082214355
+      },
+      "R17": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -9.147232055664062
+      }
+    },
+    {
+      "id": "sample-0004",
+      "executor_refused": true,
+      "gap_mm": 6.717976305080864,
+      "R15": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": 9.064752578735352
+      },
+      "R17": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "begin_minus_move": -4.535325050354004
+      }
+    }
+  ]
+}

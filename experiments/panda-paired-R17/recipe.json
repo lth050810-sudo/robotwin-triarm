@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "steps": 800,
+  "lr": 0.00025,
+  "margin": 2,
+  "anchor": 0.04,
+  "replay": [
+    12,
+    5,
+    5,
+    5
+  ],
+  "parent_sha": "6b82954684c173e3f1a11ab3d8713c6779d84f0f93cc92a8dc55ad5b5ba96114",
+  "negative_sha": "be6e3d112d92ec87930ce5e6c704f8ada0402d8272e42ae5f811ba6692a760eb",
+  "first_autonomous": 33,
+  "readiness": {
+    "xy_mm_lt": 25,
+    "gap_mm_interval": [
+      -1,
+      0.3
+    ]
+  },
+  "single_arm": "arm_0",
+  "support": "table",
+  "heldout": "R13 fixed four layouts, archived R15 control, R8 prefix, seed 42; no model selection"
+}
