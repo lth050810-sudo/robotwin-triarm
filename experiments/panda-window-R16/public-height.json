@@ -1,0 +1,18 @@
+{
+  "all": {
+    "n": 315,
+    "median_absolute_error_mm": 0.36937708902260624,
+    "p90_absolute_error_mm": 1.0349948810733736
+  },
+  "near_table_in_zone": {
+    "n": 28,
+    "median_absolute_error_mm": 0.6436233210456699,
+    "p90_absolute_error_mm": 1.3339774005709368
+  },
+  "within_zone": {
+    "n": 249,
+    "true_ready": 10,
+    "true_positive": 5,
+    "false_positive": 4
+  }
+}

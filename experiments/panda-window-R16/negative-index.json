@@ -1,0 +1,97 @@
+[
+  {
+    "id": "sample-0000",
+    "source": "panda-arrival-R15/native-16-43/retest",
+    "event": 45,
+    "layout": "layout-5092991ccdce74794ed7d9b7",
+    "can_begin_blue_release": false,
+    "executor_refused": false,
+    "audit": {
+      "before": {
+        "xy_mm": 111.7850720535672,
+        "gap_mm": 63.82477552630006
+      },
+      "after": {
+        "xy_mm": 10.417132004725637,
+        "gap_mm": 38.5017134621739
+      },
+      "horizontal_gain_mm": 101.36794004884158
+    }
+  },
+  {
+    "id": "sample-0001",
+    "source": "panda-arrival-R15/warm-2026111701-44/retest",
+    "event": 52,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "can_begin_blue_release": false,
+    "executor_refused": false,
+    "audit": {
+      "before": {
+        "xy_mm": 38.56209257982534,
+        "gap_mm": 43.008928224444354
+      },
+      "after": {
+        "xy_mm": 2.3851541393970384,
+        "gap_mm": 35.83032525144514
+      },
+      "horizontal_gain_mm": 36.1769384404283
+    }
+  },
+  {
+    "id": "sample-0002",
+    "source": "panda-arrival-R15/warm-2026111701-44/retest",
+    "event": 139,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "can_begin_blue_release": false,
+    "executor_refused": false,
+    "audit": {
+      "before": {
+        "xy_mm": 36.45503456617449,
+        "gap_mm": 23.353498489596003
+      },
+      "after": {
+        "xy_mm": 5.642716948270463,
+        "gap_mm": 54.74745656480084
+      },
+      "horizontal_gain_mm": 30.81231761790403
+    }
+  },
+  {
+    "id": "sample-0003",
+    "source": "panda-arrival-R15/warm-2026111707-42/retest",
+    "event": 122,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "can_begin_blue_release": false,
+    "executor_refused": false,
+    "audit": {
+      "before": {
+        "xy_mm": 57.619020417691075,
+        "gap_mm": 43.49099531769751
+      },
+      "after": {
+        "xy_mm": 10.276211063771271,
+        "gap_mm": 34.782187957316694
+      },
+      "horizontal_gain_mm": 47.342809353919804
+    }
+  },
+  {
+    "id": "sample-0004",
+    "source": "panda-window-R16/train-2026111707-42/retest",
+    "event": 41,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "can_begin_blue_release": false,
+    "executor_refused": true,
+    "audit": {
+      "before": {
+        "xy_mm": 12.358772053989755,
+        "gap_mm": 32.27917035343131
+      },
+      "after": {
+        "xy_mm": 21.056678568298867,
+        "gap_mm": 6.717976305080864
+      },
+      "horizontal_gain_mm": -8.697906514309112
+    }
+  }
+]

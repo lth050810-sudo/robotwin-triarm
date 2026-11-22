@@ -1,0 +1,249 @@
+{
+  "train-2026111701-42": {
+    "requests": 42,
+    "submitted_model": 1,
+    "last_prediction": {
+      "event": 41,
+      "submitted": true,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ]
+    },
+    "accepted_model": 0,
+    "admitted": false,
+    "model_release": [],
+    "refused": [
+      {
+        "event": 41,
+        "reason": "Support penetration",
+        "op": "qpos"
+      }
+    ],
+    "real_windows": [],
+    "terminal": [
+      "ValueError: Safety stop"
+    ],
+    "timing": {
+      "passed": true,
+      "failures": [],
+      "counts": {
+        "collision_rejected": 0,
+        "internal_query_timeout": 0,
+        "outer_query_overrun": 0
+      }
+    },
+    "validation": true
+  },
+  "train-2026111702-42": {
+    "requests": 43,
+    "submitted_model": 2,
+    "last_prediction": {
+      "event": 43,
+      "submitted": false,
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ]
+    },
+    "accepted_model": 2,
+    "admitted": false,
+    "model_release": [],
+    "refused": [],
+    "real_windows": [
+      {
+        "folder": "panda-window-R16/train-2026111702-42/retest",
+        "event": 42,
+        "layout": "layout-1043a1092d00e6c477a0feb2",
+        "before": {
+          "xy_mm": 41.75651922434588,
+          "gap_mm": 22.96372085344045
+        },
+        "after": {
+          "xy_mm": 13.277173445820415,
+          "gap_mm": 27.049897764809483
+        },
+        "horizontal_gain": 28.479345778525463,
+        "issued_by_model3": false,
+        "model3": false,
+        "in_zone": true,
+        "ready": false,
+        "timing_passed": true
+      }
+    ],
+    "terminal": [
+      "ValueError: Release requires explicit support"
+    ],
+    "timing": {
+      "passed": true,
+      "failures": [],
+      "counts": {
+        "collision_rejected": 0,
+        "internal_query_timeout": 0,
+        "outer_query_overrun": 0
+      }
+    },
+    "validation": true
+  },
+  "train-2026111707-42": {
+    "requests": 42,
+    "submitted_model": 3,
+    "last_prediction": {
+      "event": 42,
+      "submitted": false,
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ]
+    },
+    "accepted_model": 2,
+    "admitted": false,
+    "model_release": [
+      41
+    ],
+    "refused": [
+      {
+        "event": 41,
+        "reason": "Release needs client approach: gap_m=0.006717976305080864",
+        "op": "begin_release"
+      }
+    ],
+    "real_windows": [
+      {
+        "folder": "panda-window-R16/train-2026111707-42/retest",
+        "event": 40,
+        "layout": "layout-29767fe6491772a90d64e0f5",
+        "before": {
+          "xy_mm": 41.27277144565609,
+          "gap_mm": 23.24474816792643
+        },
+        "after": {
+          "xy_mm": 12.358772053989755,
+          "gap_mm": 32.27917035343131
+        },
+        "horizontal_gain": 28.913999391666337,
+        "issued_by_model3": false,
+        "model3": false,
+        "in_zone": true,
+        "ready": false,
+        "timing_passed": true
+      },
+      {
+        "folder": "panda-window-R16/train-2026111707-42/retest",
+        "event": 41,
+        "layout": "layout-29767fe6491772a90d64e0f5",
+        "before": {
+          "xy_mm": 12.358772053989755,
+          "gap_mm": 32.27917035343131
+        },
+        "after": {
+          "xy_mm": 21.056678568298867,
+          "gap_mm": 6.717976305080864
+        },
+        "horizontal_gain": -8.697906514309112,
+        "issued_by_model3": false,
+        "model3": false,
+        "in_zone": true,
+        "ready": false,
+        "timing_passed": true
+      }
+    ],
+    "terminal": [
+      "ValueError: Release requires explicit support"
+    ],
+    "timing": {
+      "passed": true,
+      "failures": [],
+      "counts": {
+        "collision_rejected": 0,
+        "internal_query_timeout": 0,
+        "outer_query_overrun": 0
+      }
+    },
+    "validation": true
+  },
+  "train-2026111712-42": {
+    "requests": 43,
+    "submitted_model": 3,
+    "last_prediction": {
+      "event": 43,
+      "submitted": false,
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ]
+    },
+    "accepted_model": 2,
+    "admitted": false,
+    "model_release": [],
+    "refused": [
+      {
+        "event": 41,
+        "reason": "Move must identify every held object",
+        "op": "qpos"
+      }
+    ],
+    "real_windows": [
+      {
+        "folder": "panda-window-R16/train-2026111712-42/retest",
+        "event": 41,
+        "layout": "layout-711246e2dc8d86fef0811b43",
+        "before": {
+          "xy_mm": 41.943822651525785,
+          "gap_mm": 23.316622306592816
+        },
+        "after": {
+          "xy_mm": 18.9103371296587,
+          "gap_mm": 19.193790945573717
+        },
+        "horizontal_gain": 23.033485521867085,
+        "issued_by_model3": false,
+        "model3": false,
+        "in_zone": true,
+        "ready": false,
+        "timing_passed": true
+      }
+    ],
+    "terminal": [
+      "ValueError: Release requires explicit support"
+    ],
+    "timing": {
+      "passed": true,
+      "failures": [],
+      "counts": {
+        "collision_rejected": 0,
+        "internal_query_timeout": 0,
+        "outer_query_overrun": 0
+      }
+    },
+    "validation": true
+  }
+}

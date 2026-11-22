@@ -1,0 +1,4469 @@
+{
+  "control": {
+    "kind": "move_qpos",
+    "margin": -13.573234558105469,
+    "arms": [
+      true,
+      true,
+      true
+    ],
+    "support": [
+      true,
+      false,
+      false
+    ],
+    "ticks": 100
+  },
+  "donors": {
+    "anchor-2026111701-46": {
+      "training": true,
+      "event": 117,
+      "real": {
+        "kind": "begin_release",
+        "margin": 3.3229379653930664,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -16.29756736755371,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -15.141758918762207,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -16.96762466430664,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -15.231943130493164,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.475337982177734,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -13.460688591003418,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -25.110546112060547,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -28.760929107666016,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.572859764099121,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571273803710938,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.454337120056152,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.499117851257324,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.574715614318848,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571483612060547,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -15.141758918762207,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -16.29756736755371,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -15.152700424194336,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -15.896621704101562,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 3.236212730407715,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 2.678656578063965,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -4.353054046630859,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -13.881450653076172,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.324826240539551,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.322538375854492,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -28.23396873474121,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -0.6546201705932617,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.3189735412597656,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.3135433197021484,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      }
+    },
+    "anchor-2026111707-46": {
+      "training": true,
+      "event": 43,
+      "real": {
+        "kind": "begin_release",
+        "margin": 3.867234945297241,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -8.73409652709961,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -2.4821414947509766,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -9.516666412353516,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -2.365232467651367,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.865201950073242,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -13.718274116516113,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -14.111143112182617,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -11.621710777282715,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571527481079102,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.572813987731934,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.451404571533203,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.496803283691406,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.57971477508545,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.572190284729004,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -2.4821414947509766,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -8.73409652709961,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -1.469198226928711,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -8.66026496887207,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 2.9341509342193604,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 3.8536412715911865,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -1.2486553192138672,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -6.604305744171143,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.865584135055542,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.8669261932373047,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_right_camera": {
+          "kind": "begin_release",
+          "margin": 2.338045120239258,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_right_camera": {
+          "kind": "move_ee",
+          "margin": -0.3420267105102539,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.858764171600342,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.8559610843658447,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        }
+      }
+    },
+    "anchor-2026111711-46": {
+      "training": false,
+      "event": 187,
+      "real": {
+        "kind": "begin_release",
+        "margin": 0.35408973693847656,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "begin_release",
+          "margin": 1.1630783081054688,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -15.15506362915039,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -0.5043106079101562,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -15.08643913269043,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.556381225585938,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -13.415197372436523,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -3.8111705780029297,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -13.40312671661377,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.576553344726562,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.577006340026855,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -13.061773300170898,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -11.86953067779541,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.580389022827148,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.570830345153809,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -15.15506362915039,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "begin_release",
+          "margin": 1.1630783081054688,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -14.723401069641113,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "begin_release",
+          "margin": 1.363093376159668,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -0.23227787017822266,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 0.5997705459594727,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -15.733344078063965,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -3.996936321258545,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 0.35375308990478516,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 0.3577117919921875,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -14.115755081176758,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "begin_release",
+          "margin": 1.7334747314453125,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 0.3582754135131836,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 0.33774471282958984,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    },
+    "anchor-2026111714-46": {
+      "training": true,
+      "event": 90,
+      "real": {
+        "kind": "begin_release",
+        "margin": 1.911834716796875,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -11.69413948059082,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -13.56879997253418,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -12.354883193969727,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -14.25674819946289,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.451720237731934,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -12.497642517089844,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -8.529733657836914,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -24.735612869262695,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.576985359191895,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.58082389831543,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.447684288024902,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.490418434143066,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.578457832336426,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571683883666992,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -13.56879997253418,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -11.69413948059082,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -12.983006477355957,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -11.308135032653809,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 1.7262296676635742,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 1.6713261604309082,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -1.1062853336334229,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -9.404175758361816,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 1.9160232543945312,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 1.9176077842712402,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -4.3355278968811035,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -0.17208194732666016,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 1.907008171081543,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 1.9075427055358887,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    },
+    "target-2026111714-49": {
+      "training": true,
+      "event": 40,
+      "real": {
+        "kind": "begin_release",
+        "margin": 5.303884506225586,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -8.468137741088867,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current": {
+          "kind": "move_ee",
+          "margin": -2.923412799835205,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -8.938213348388672,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_rgb": {
+          "kind": "move_ee",
+          "margin": -3.4808292388916016,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.550167083740234,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -12.860306739807129,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -11.031423568725586,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            true
+          ],
+          "ticks": 200
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -10.62373161315918,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.57720947265625,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.579838752746582,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.44717788696289,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.49305534362793,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.577413558959961,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571494102478027,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_ee",
+          "margin": -2.923412799835205,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -8.468137741088867,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_rgb": {
+          "kind": "move_ee",
+          "margin": -2.0572104454040527,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -8.191428184509277,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 4.572954177856445,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 4.9207024574279785,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -5.681351661682129,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -5.026016712188721,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 5.309439182281494,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 5.308506965637207,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -2.3888378143310547,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_right_camera": {
+          "kind": "begin_release",
+          "margin": 1.3693079948425293,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 5.30724573135376,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 5.298678874969482,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    },
+    "target-2026111714-51": {
+      "training": false,
+      "event": 51,
+      "real": {
+        "kind": "begin_release",
+        "margin": 0.31459641456604004,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -16.19214630126953,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "begin_release",
+          "margin": 0.9917917251586914,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -16.756107330322266,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "begin_release",
+          "margin": 0.7081174850463867,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -12.556694030761719,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -13.347221374511719,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -17.65163230895996,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -10.803181648254395,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.577108383178711,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.58405590057373,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.448192596435547,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.4966840744018555,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.577692031860352,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571517944335938,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "begin_release",
+          "margin": 0.9917917251586914,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -16.19214630126953,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "begin_release",
+          "margin": 2.0242109298706055,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -16.055458068847656,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -0.23373007774353027,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 0.129103422164917,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -0.3223583698272705,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -16.238170623779297,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 0.32274699211120605,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 0.3227248191833496,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "begin_release",
+          "margin": 3.317906379699707,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "current_right_camera": {
+          "kind": "move_ee",
+          "margin": -4.500417709350586,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 200
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 0.3119029998779297,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 0.30666542053222656,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    },
+    "warm-2026111701-44": {
+      "training": true,
+      "event": 147,
+      "real": {
+        "kind": "begin_release",
+        "margin": 3.163972854614258,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -3.9147419929504395,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -3.293379783630371,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -4.556975364685059,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -3.2350311279296875,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -11.870471954345703,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -13.425558090209961,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -10.009146690368652,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -11.931280136108398,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.578801155090332,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.580062866210938,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.460830688476562,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.499963283538818,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.574170112609863,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.571718215942383,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -3.293379783630371,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -3.9147419929504395,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -2.6609039306640625,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -3.886173725128174,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 2.502937078475952,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 3.2012643814086914,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -8.833578109741211,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -1.1549687385559082,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.1657063961029053,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 3.168060064315796,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_ee",
+          "margin": 1.6386260986328125,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "continue_release",
+          "margin": -2.017779588699341,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.1631391048431396,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 3.1575629711151123,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    },
+    "warm-2026111707-42": {
+      "training": true,
+      "event": 138,
+      "real": {
+        "kind": "begin_release",
+        "margin": 1.8718092441558838,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "only_eight_request_history": {
+        "kind": "move_qpos",
+        "margin": -13.573234558105469,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      },
+      "heldout_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -2.000166416168213,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -4.568486213684082,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -3.4709134101867676,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_ee",
+          "margin": -5.035107612609863,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "move_qpos",
+          "margin": -11.215024948120117,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "move_qpos",
+          "margin": -12.791247367858887,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "move_qpos",
+          "margin": -6.147948265075684,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -19.832866668701172,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.575654983520508,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "move_qpos",
+          "margin": -13.574662208557129,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "move_qpos",
+          "margin": -15.452119827270508,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "move_qpos",
+          "margin": -6.497641563415527,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.57817268371582,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "move_qpos",
+          "margin": -13.572604179382324,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      },
+      "teacher_receives": {
+        "past": {
+          "kind": "move_qpos",
+          "margin": -4.568486213684082,
+          "arms": [
+            false,
+            false,
+            false
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current": {
+          "kind": "move_qpos",
+          "margin": -2.000166416168213,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_rgb": {
+          "kind": "move_qpos",
+          "margin": -3.7153406143188477,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_rgb": {
+          "kind": "move_qpos",
+          "margin": -1.5533243417739868,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_low": {
+          "kind": "begin_release",
+          "margin": 0.11124753952026367,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_low": {
+          "kind": "begin_release",
+          "margin": 1.4418964385986328,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_head_camera": {
+          "kind": "begin_release",
+          "margin": 4.333189964294434,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_head_camera": {
+          "kind": "move_qpos",
+          "margin": -5.2779340744018555,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_left_camera": {
+          "kind": "begin_release",
+          "margin": 1.872528314590454,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_left_camera": {
+          "kind": "begin_release",
+          "margin": 1.8724992275238037,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_right_camera": {
+          "kind": "begin_release",
+          "margin": 1.7971105575561523,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_right_camera": {
+          "kind": "begin_release",
+          "margin": 5.001565933227539,
+          "arms": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "past_third_camera": {
+          "kind": "begin_release",
+          "margin": 1.8715550899505615,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        },
+        "current_third_camera": {
+          "kind": "begin_release",
+          "margin": 1.8614320755004883,
+          "arms": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100
+        }
+      }
+    }
+  },
+  "large_in_zone": [
+    {
+      "folder": "panda-arrival-R15/low-2026111702-47/retest",
+      "event": 42,
+      "layout": "layout-1043a1092d00e6c477a0feb2",
+      "before": {
+        "xy_mm": 48.62428642147655,
+        "gap_mm": 9.02896420098842
+      },
+      "after": {
+        "xy_mm": 6.816024931533344,
+        "gap_mm": 0.6864419579506453
+      },
+      "horizontal_gain": 41.808261489943206,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 6.879737854003906,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/low-2026111702-47/retest",
+      "event": 49,
+      "layout": "layout-1043a1092d00e6c477a0feb2",
+      "before": {
+        "xy_mm": 50.32237362850118,
+        "gap_mm": 19.946451758150907
+      },
+      "after": {
+        "xy_mm": 11.401618818074025,
+        "gap_mm": 25.185349097009755
+      },
+      "horizontal_gain": 38.920754810427155,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 1.8485164642333984,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/low-2026111702-47/retest",
+      "event": 61,
+      "layout": "layout-1043a1092d00e6c477a0feb2",
+      "before": {
+        "xy_mm": 47.073308266741904,
+        "gap_mm": 6.046177623793447
+      },
+      "after": {
+        "xy_mm": 16.927254613897542,
+        "gap_mm": 50.11861248873173
+      },
+      "horizontal_gain": 30.146053652844362,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -11.562679290771484,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/low-2026111702-47/retest",
+      "event": 64,
+      "layout": "layout-1043a1092d00e6c477a0feb2",
+      "before": {
+        "xy_mm": 35.93619183333461,
+        "gap_mm": 5.515213569160515
+      },
+      "after": {
+        "xy_mm": 5.620061524770061,
+        "gap_mm": 25.348076901864246
+      },
+      "horizontal_gain": 30.31613030856455,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -12.244221687316895,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/low-2026111702-47/retest",
+      "event": 67,
+      "layout": "layout-1043a1092d00e6c477a0feb2",
+      "before": {
+        "xy_mm": 40.45161748565764,
+        "gap_mm": 20.107800597324974
+      },
+      "after": {
+        "xy_mm": 0.3877904420957561,
+        "gap_mm": 31.241923887282642
+      },
+      "horizontal_gain": 40.063827043561886,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "move_ee",
+        "margin": -4.603343963623047,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/low-2026111712-47/retest",
+      "event": 41,
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "before": {
+        "xy_mm": 47.815630756967124,
+        "gap_mm": 11.720405172090942
+      },
+      "after": {
+        "xy_mm": 10.364933818643902,
+        "gap_mm": 3.46206700429319
+      },
+      "horizontal_gain": 37.45069693832322,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -9.253507614135742,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/native-16-43/retest",
+      "event": 45,
+      "layout": "layout-5092991ccdce74794ed7d9b7",
+      "before": {
+        "xy_mm": 111.7850720535672,
+        "gap_mm": 63.82477552630006
+      },
+      "after": {
+        "xy_mm": 10.417132004725637,
+        "gap_mm": 38.5017134621739
+      },
+      "horizontal_gain": 101.36794004884158,
+      "issued_by_model3": true,
+      "model3": true,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": true,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -26.947429656982422,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-42/retest",
+      "event": 149,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 42.28297625634345,
+        "gap_mm": 26.534761281218344
+      },
+      "after": {
+        "xy_mm": 4.235757093657353,
+        "gap_mm": 27.593551776371903
+      },
+      "horizontal_gain": 38.0472191626861,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "continue_release",
+        "margin": 1.8159034252166748,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-42/retest",
+      "event": 153,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 52.78056916079247,
+        "gap_mm": 38.0029551591724
+      },
+      "after": {
+        "xy_mm": 9.994114563170813,
+        "gap_mm": 1.2287299623130465
+      },
+      "horizontal_gain": 42.786454597621656,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "continue_release",
+        "margin": 3.9266180992126465,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-44/retest",
+      "event": 52,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 38.56209257982534,
+        "gap_mm": 43.008928224444354
+      },
+      "after": {
+        "xy_mm": 2.3851541393970384,
+        "gap_mm": 35.83032525144514
+      },
+      "horizontal_gain": 36.1769384404283,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": true,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -7.78786563873291,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-44/retest",
+      "event": 139,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 36.45503456617449,
+        "gap_mm": 23.353498489596003
+      },
+      "after": {
+        "xy_mm": 5.642716948270463,
+        "gap_mm": 54.74745656480084
+      },
+      "horizontal_gain": 30.81231761790403,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": true,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -2.3262739181518555,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111707-42/retest",
+      "event": 122,
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "before": {
+        "xy_mm": 57.619020417691075,
+        "gap_mm": 43.49099531769751
+      },
+      "after": {
+        "xy_mm": 10.276211063771271,
+        "gap_mm": 34.782187957316694
+      },
+      "horizontal_gain": 47.342809353919804,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 6.523636341094971,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111711-42/retest",
+      "event": 59,
+      "layout": "layout-857d2b174d5bc909fe03d66d",
+      "before": {
+        "xy_mm": 38.892575807052985,
+        "gap_mm": 17.243604736868257
+      },
+      "after": {
+        "xy_mm": 2.9738618731891266,
+        "gap_mm": 38.80039915908129
+      },
+      "horizontal_gain": 35.918713933863856,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": false,
+      "timing_passed": false,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 12.569422721862793,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    }
+  ],
+  "geometric_ready": [
+    {
+      "folder": "panda-arrival-R15/anchor-2026111701-46/retest",
+      "event": 117,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 0.8682838386736129,
+        "gap_mm": 78.94565169350243
+      },
+      "after": {
+        "xy_mm": 8.192309954820466,
+        "gap_mm": 0.006565288058535401
+      },
+      "horizontal_gain": -7.324026116146853,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 3.3229379653930664,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/anchor-2026111707-46/retest",
+      "event": 43,
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "before": {
+        "xy_mm": 41.62181213345663,
+        "gap_mm": 68.49655936763155
+      },
+      "after": {
+        "xy_mm": 20.072879131706,
+        "gap_mm": 0.27293400140482316
+      },
+      "horizontal_gain": 21.54893300175063,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 3.867234945297241,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/anchor-2026111711-46/retest",
+      "event": 187,
+      "layout": "layout-857d2b174d5bc909fe03d66d",
+      "before": {
+        "xy_mm": 0.18010731930350266,
+        "gap_mm": 78.8100582512561
+      },
+      "after": {
+        "xy_mm": 8.746097860728206,
+        "gap_mm": 0.005230216775120589
+      },
+      "horizontal_gain": -8.565990541424704,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 0.35408973693847656,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/anchor-2026111714-46/retest",
+      "event": 90,
+      "layout": "layout-1a0caff409d32b132d3d307d",
+      "before": {
+        "xy_mm": 2.5095286322425197,
+        "gap_mm": 78.04290313739327
+      },
+      "after": {
+        "xy_mm": 3.084330187320089,
+        "gap_mm": 0.0013586040585877868
+      },
+      "horizontal_gain": -0.5748015550775691,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 1.911834716796875,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/native-0-45/retest",
+      "event": 42,
+      "layout": "layout-e9edc3db09e0a282bd637f08",
+      "before": {
+        "xy_mm": 1.9683827658426118,
+        "gap_mm": 0.6784039048943757
+      },
+      "after": {
+        "xy_mm": 2.2316315745039983,
+        "gap_mm": 0.2001992508303685
+      },
+      "horizontal_gain": -0.26324880866138645,
+      "issued_by_model3": true,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -8.524730682373047,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/target-2026111714-49/retest",
+      "event": 40,
+      "layout": "layout-1a0caff409d32b132d3d307d",
+      "before": {
+        "xy_mm": 4.2199816118344655,
+        "gap_mm": 59.903813982382424
+      },
+      "after": {
+        "xy_mm": 15.809121627035607,
+        "gap_mm": 0.0020658387802630074
+      },
+      "horizontal_gain": -11.589140015201142,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 5.303884506225586,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/target-2026111714-51/retest",
+      "event": 51,
+      "layout": "layout-1a0caff409d32b132d3d307d",
+      "before": {
+        "xy_mm": 2.2881331733917314,
+        "gap_mm": 77.97983680153264
+      },
+      "after": {
+        "xy_mm": 13.82896573847935,
+        "gap_mm": 0.12343869544562125
+      },
+      "horizontal_gain": -11.54083256508762,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 0.31459641456604004,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-42/retest",
+      "event": 193,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 24.724935076726858,
+        "gap_mm": 20.474857728695504
+      },
+      "after": {
+        "xy_mm": 23.02376855742846,
+        "gap_mm": -0.00013005104848584637
+      },
+      "horizontal_gain": 1.701166519298397,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": false,
+      "readout": {
+        "kind": "move_qpos",
+        "margin": -1.0345544815063477,
+        "arms": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111701-44/retest",
+      "event": 147,
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "before": {
+        "xy_mm": 21.078715908045996,
+        "gap_mm": 31.754095487995126
+      },
+      "after": {
+        "xy_mm": 3.265740092951011,
+        "gap_mm": -1.5770947325854934e-05
+      },
+      "horizontal_gain": 17.812975815094987,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 3.163972854614258,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    },
+    {
+      "folder": "panda-arrival-R15/warm-2026111707-42/retest",
+      "event": 138,
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "before": {
+        "xy_mm": 13.986368026088124,
+        "gap_mm": 18.680255478248032
+      },
+      "after": {
+        "xy_mm": 7.87732810625286,
+        "gap_mm": 0.005262664635630188
+      },
+      "horizontal_gain": 6.109039919835264,
+      "issued_by_model3": false,
+      "model3": false,
+      "in_zone": true,
+      "ready": true,
+      "timing_passed": true,
+      "readout": {
+        "kind": "begin_release",
+        "margin": 1.8718092441558838,
+        "arms": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100
+      }
+    }
+  ]
+}
