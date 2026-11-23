@@ -1,0 +1,546 @@
+{
+  "counts": {
+    "early": 12,
+    "move": 13,
+    "release": 23,
+    "same_as_archived": 28,
+    "pair": 11
+  },
+  "window_occurrences_with_gap": 0,
+  "lag_occurrences_with_gap": 0,
+  "injected_frame_checks": 224,
+  "results": [
+    {
+      "name": "panda-arrival-R15/anchor-2026111701-46",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-arrival-R15/anchor-2026111707-46",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-arrival-R15/anchor-2026111714-46",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 0,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": false,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-arrival-R15/target-2026111714-49",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": false,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-arrival-R15/warm-2026111701-44",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-arrival-R15/warm-2026111707-42",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": false,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-1-a",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-12-a",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-4-b",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-7-b",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-1-a",
+      "decisions": [
+        {
+          "kind": 1,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-12-a",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-4-a",
+      "decisions": [
+        {
+          "kind": 1,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-7-a",
+      "decisions": [
+        {
+          "kind": 1,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-1-a",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-1-b",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-12-a",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-12-b",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-4-a",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-4-b",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-7-a",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-direction-R21/horizontal-7-b",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/high-0",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 7,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": false,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/high-7",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/high-12",
+      "decisions": [
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 0,
+          "members": 7,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": false,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/native-1",
+      "decisions": [
+        {
+          "kind": 1,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/native-7",
+      "decisions": [
+        {
+          "kind": 1,
+          "members": 7,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": false,
+      "move": true,
+      "release": true,
+      "same_as_archived": true
+    },
+    {
+      "name": "panda-takeover-R26/native-10-archive",
+      "decisions": [
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        },
+        {
+          "kind": 6,
+          "members": 1,
+          "max_feature_change": 0.0
+        }
+      ],
+      "early": true,
+      "move": false,
+      "release": true,
+      "same_as_archived": true
+    }
+  ]
+}

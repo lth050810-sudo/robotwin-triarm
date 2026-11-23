@@ -1,0 +1,6290 @@
+{
+  "z_reference_world_mm": 739.9494857431204,
+  "calibration_pixels": 12855,
+  "runs": {
+    "high-0-a": {
+      "alignment_errors": [],
+      "frames": {
+        "41": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6326,
+                "median": 0.003180542570646594,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04932170294171101,
+                "p95": 0.049363514889302,
+                "maximum": 0.049393231379781355
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 56,
+              "median": 0.04883584096526761,
+              "p95": 0.04971643502223344,
+              "maximum": 0.05167151773787282
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "42": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6327,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04916982191434727,
+                "p95": 0.04921144986291211,
+                "maximum": 0.049238733676020274
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 57,
+              "median": 0.04869959889362008,
+              "p95": 0.049625928510533865,
+              "maximum": 0.051515005418309556
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "43": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6329,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04915064908573186,
+                "p95": 0.049192192271385694,
+                "maximum": 0.04922116232899043
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 55,
+              "median": 0.04868025412247334,
+              "p95": 0.04942730596787896,
+              "maximum": 0.04972960649513425
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "44": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12588,
+              "visible_table_z_error": {
+                "n": 6329,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04893750552798792,
+                "p95": 0.04897860171143975,
+                "maximum": 0.049006424586877984
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 55,
+              "median": 0.048469185650390045,
+              "p95": 0.04921556753604932,
+              "maximum": 0.049517732222625455
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        }
+      },
+      "audit": [
+        {
+          "event": 0,
+          "step": 2801,
+          "original_step": 2801,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 1,
+          "step": 2851,
+          "original_step": 2851,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 2,
+          "step": 2901,
+          "original_step": 2901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 3,
+          "step": 2951,
+          "original_step": 2951,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 4,
+          "step": 3001,
+          "original_step": 3001,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 254,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 5,
+          "step": 3255,
+          "original_step": 3255,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 233,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 6,
+          "step": 3488,
+          "original_step": 3488,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 105,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 7,
+          "step": 3593,
+          "original_step": 3593,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 255,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 8,
+          "step": 3848,
+          "original_step": 3848,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 232,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 9,
+          "step": 4080,
+          "original_step": 4080,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 106,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 10,
+          "step": 4186,
+          "original_step": 4186,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 373,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 11,
+          "step": 4559,
+          "original_step": 4559,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 206,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 12,
+          "step": 4765,
+          "original_step": 4765,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 168,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 13,
+          "step": 4933,
+          "original_step": 4933,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 14,
+          "step": 4983,
+          "original_step": 4983,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 15,
+          "step": 5033,
+          "original_step": 5033,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 16,
+          "step": 5133,
+          "original_step": 5133,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 17,
+          "step": 5233,
+          "original_step": 5233,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 18,
+          "step": 5333,
+          "original_step": 5333,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 131,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 19,
+          "step": 5464,
+          "original_step": 5464,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 134,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 20,
+          "step": 5598,
+          "original_step": 5598,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 103,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 21,
+          "step": 5701,
+          "original_step": 5701,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 200,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 22,
+          "step": 5901,
+          "original_step": 5901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 218,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 23,
+          "step": 6119,
+          "original_step": 6119,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 158,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 24,
+          "step": 6277,
+          "original_step": 6277,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 277,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 25,
+          "step": 6554,
+          "original_step": 6554,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 237,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 26,
+          "step": 6791,
+          "original_step": 6791,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 185,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 27,
+          "step": 6976,
+          "original_step": 6976,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 159,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 28,
+          "step": 7135,
+          "original_step": 7135,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 140,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 29,
+          "step": 7275,
+          "original_step": 7275,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 272,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 30,
+          "step": 7547,
+          "original_step": 7547,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 149,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 31,
+          "step": 7696,
+          "original_step": 7696,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 122,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 32,
+          "step": 7818,
+          "original_step": 7818,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 353,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 33,
+          "step": 8171,
+          "original_step": 8171,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 93,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 34,
+          "step": 8264,
+          "original_step": 8264,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 149,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 35,
+          "step": 8413,
+          "original_step": 8413,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 140,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 36,
+          "step": 8553,
+          "original_step": 8553,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 129,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 37,
+          "step": 8682,
+          "original_step": 8682,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 99,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 38,
+          "step": 8781,
+          "original_step": 8781,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 81,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 39,
+          "step": 8862,
+          "original_step": 8862,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 40,
+          "step": 8912,
+          "original_step": 8912,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 41,
+          "step": 8962,
+          "original_step": 8962,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 42,
+          "step": 9012,
+          "original_step": 9012,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 43,
+          "step": 9062,
+          "original_step": 9062,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 44,
+          "step": 9112,
+          "original_step": 9112,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        }
+      ]
+    },
+    "high-0-b": {
+      "alignment_errors": [],
+      "frames": {
+        "41": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6326,
+                "median": 0.003180542570646594,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04932170294171101,
+                "p95": 0.049363514889302,
+                "maximum": 0.049393231379781355
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 56,
+              "median": 0.04883584096526761,
+              "p95": 0.04971643502223344,
+              "maximum": 0.05167151773787282
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "42": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6327,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04916982191434727,
+                "p95": 0.04921144986291211,
+                "maximum": 0.049238733676020274
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 57,
+              "median": 0.04869959889362008,
+              "p95": 0.049625928510533865,
+              "maximum": 0.051515005418309556
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "43": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12587,
+              "visible_table_z_error": {
+                "n": 6329,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04915064908573186,
+                "p95": 0.049192192271385694,
+                "maximum": 0.04922116232899043
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 55,
+              "median": 0.04868025412247334,
+              "p95": 0.04942730596787896,
+              "maximum": 0.04972960649513425
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "44": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12588,
+              "visible_table_z_error": {
+                "n": 6329,
+                "median": 0.003189832396287784,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              },
+              "empty_table_z_error": {
+                "n": 12855,
+                "median": 0.00253132635214115,
+                "p95": 0.005262443745664314,
+                "maximum": 0.0059525378479747815
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04893750552798792,
+                "p95": 0.04897860171143975,
+                "maximum": 0.049006424586877984
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 55,
+              "median": 0.048469185650390045,
+              "p95": 0.04921556753604932,
+              "maximum": 0.049517732222625455
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        }
+      },
+      "audit": [
+        {
+          "event": 0,
+          "step": 2801,
+          "original_step": 2801,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 1,
+          "step": 2851,
+          "original_step": 2851,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 2,
+          "step": 2901,
+          "original_step": 2901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 3,
+          "step": 2951,
+          "original_step": 2951,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 4,
+          "step": 3001,
+          "original_step": 3001,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 254,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 5,
+          "step": 3255,
+          "original_step": 3255,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 233,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 6,
+          "step": 3488,
+          "original_step": 3488,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 105,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 7,
+          "step": 3593,
+          "original_step": 3593,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 255,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 8,
+          "step": 3848,
+          "original_step": 3848,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 232,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 9,
+          "step": 4080,
+          "original_step": 4080,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 106,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 10,
+          "step": 4186,
+          "original_step": 4186,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 373,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 11,
+          "step": 4559,
+          "original_step": 4559,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 206,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 12,
+          "step": 4765,
+          "original_step": 4765,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 168,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 13,
+          "step": 4933,
+          "original_step": 4933,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 14,
+          "step": 4983,
+          "original_step": 4983,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 15,
+          "step": 5033,
+          "original_step": 5033,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 16,
+          "step": 5133,
+          "original_step": 5133,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 17,
+          "step": 5233,
+          "original_step": 5233,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 18,
+          "step": 5333,
+          "original_step": 5333,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 131,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 19,
+          "step": 5464,
+          "original_step": 5464,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 134,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 20,
+          "step": 5598,
+          "original_step": 5598,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 103,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 21,
+          "step": 5701,
+          "original_step": 5701,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 200,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 22,
+          "step": 5901,
+          "original_step": 5901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 218,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 23,
+          "step": 6119,
+          "original_step": 6119,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 158,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 24,
+          "step": 6277,
+          "original_step": 6277,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 277,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 25,
+          "step": 6554,
+          "original_step": 6554,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 237,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 26,
+          "step": 6791,
+          "original_step": 6791,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 185,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 27,
+          "step": 6976,
+          "original_step": 6976,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 159,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 28,
+          "step": 7135,
+          "original_step": 7135,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 140,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 29,
+          "step": 7275,
+          "original_step": 7275,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 272,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 30,
+          "step": 7547,
+          "original_step": 7547,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 149,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 31,
+          "step": 7696,
+          "original_step": 7696,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 122,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 32,
+          "step": 7818,
+          "original_step": 7818,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 353,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 33,
+          "step": 8171,
+          "original_step": 8171,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 93,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 34,
+          "step": 8264,
+          "original_step": 8264,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 149,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 35,
+          "step": 8413,
+          "original_step": 8413,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 140,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 36,
+          "step": 8553,
+          "original_step": 8553,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 129,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 37,
+          "step": 8682,
+          "original_step": 8682,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 99,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 38,
+          "step": 8781,
+          "original_step": 8781,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 81,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 39,
+          "step": 8862,
+          "original_step": 8862,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 40,
+          "step": 8912,
+          "original_step": 8912,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 41,
+          "step": 8962,
+          "original_step": 8962,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 42,
+          "step": 9012,
+          "original_step": 9012,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 43,
+          "step": 9062,
+          "original_step": 9062,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 44,
+          "step": 9112,
+          "original_step": 9112,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            0.0,
+            -0.08
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        }
+      ]
+    },
+    "native-1-a": {
+      "alignment_errors": [
+        43,
+        44
+      ],
+      "frames": {
+        "41": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "42": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "43": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "44": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12357,
+              "visible_table_z_error": {
+                "n": 6293,
+                "median": 0.0032280965341442425,
+                "p95": 0.005102775080899846,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.050428593405570155,
+                "p95": 0.050471487200348976,
+                "maximum": 0.05049479609704122
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 68,
+              "median": 0.04965033332547364,
+              "p95": 0.05197330163118465,
+              "maximum": 0.052740961422045984
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        }
+      },
+      "audit": [
+        {
+          "event": 0,
+          "step": 2801,
+          "original_step": 2801,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 1,
+          "step": 2851,
+          "original_step": 2851,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 2,
+          "step": 2901,
+          "original_step": 2901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 3,
+          "step": 2951,
+          "original_step": 2951,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 4,
+          "step": 3001,
+          "original_step": 3001,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 251,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 5,
+          "step": 3252,
+          "original_step": 3252,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 234,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 6,
+          "step": 3486,
+          "original_step": 3486,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 107,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 7,
+          "step": 3593,
+          "original_step": 3593,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 252,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 8,
+          "step": 3845,
+          "original_step": 3845,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 235,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 9,
+          "step": 4080,
+          "original_step": 4080,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 101,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 10,
+          "step": 4181,
+          "original_step": 4181,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 365,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 11,
+          "step": 4546,
+          "original_step": 4546,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 223,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 12,
+          "step": 4769,
+          "original_step": 4769,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 174,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 13,
+          "step": 4943,
+          "original_step": 4943,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 14,
+          "step": 4993,
+          "original_step": 4993,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 15,
+          "step": 5043,
+          "original_step": 5043,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 16,
+          "step": 5143,
+          "original_step": 5143,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 17,
+          "step": 5243,
+          "original_step": 5243,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 18,
+          "step": 5343,
+          "original_step": 5343,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 76,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 19,
+          "step": 5419,
+          "original_step": 5419,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 63,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 20,
+          "step": 5482,
+          "original_step": 5482,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 59,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 21,
+          "step": 5541,
+          "original_step": 5541,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 22,
+          "step": 5591,
+          "original_step": 5591,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 23,
+          "step": 5641,
+          "original_step": 5641,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 200,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 24,
+          "step": 5841,
+          "original_step": 5841,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 95,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 25,
+          "step": 5936,
+          "original_step": 5936,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 155,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 26,
+          "step": 6091,
+          "original_step": 6091,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 164,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 27,
+          "step": 6255,
+          "original_step": 6255,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 125,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 28,
+          "step": 6380,
+          "original_step": 6380,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 29,
+          "step": 6430,
+          "original_step": 6430,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 380,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 30,
+          "step": 6810,
+          "original_step": 6810,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 193,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 31,
+          "step": 7003,
+          "original_step": 7003,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 102,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 32,
+          "step": 7105,
+          "original_step": 7105,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 184,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 33,
+          "step": 7289,
+          "original_step": 7289,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 218,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 34,
+          "step": 7507,
+          "original_step": 7507,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 228,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 35,
+          "step": 7735,
+          "original_step": 7735,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 214,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 36,
+          "step": 7949,
+          "original_step": 7949,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 166,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 37,
+          "step": 8115,
+          "original_step": 8115,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 38,
+          "step": 8165,
+          "original_step": 8165,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 83,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 39,
+          "step": 8248,
+          "original_step": 8248,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 110,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 40,
+          "step": 8358,
+          "original_step": 8358,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 137,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 41,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 0,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "detail": null
+        },
+        {
+          "event": 42,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 0,
+          "accepted": false,
+          "reason": "Release needs client approach: gap_m=0.023725095384870665",
+          "detail": null
+        },
+        {
+          "event": 43,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": false,
+          "end_equal": false,
+          "executed_steps": 107,
+          "accepted": false,
+          "reason": "WORLD_UNVERIFIED",
+          "detail": "Support approach too fast"
+        },
+        {
+          "event": 44,
+          "step": 8602,
+          "original_step": 8606,
+          "pre_equal": false,
+          "max_diff": {
+            "head_camera": 175.0,
+            "left_camera": 191.0,
+            "right_camera": 58.0,
+            "third_camera": 49.0,
+            "state": 0.0010826587677001953,
+            "control_target": 0.0018362998962402344,
+            "ee": 0.001040201899562887
+          },
+          "public_equal": false,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": false,
+          "end_equal": false,
+          "executed_steps": null,
+          "accepted": null,
+          "reason": null,
+          "detail": null
+        }
+      ]
+    },
+    "native-1-b": {
+      "alignment_errors": [
+        43,
+        44
+      ],
+      "frames": {
+        "41": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "42": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "43": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12658,
+              "visible_table_z_error": {
+                "n": 6375,
+                "median": 0.0032467782957610325,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": {
+                "n": 8464,
+                "median": 0.04998202156178877,
+                "p95": 0.05004810000143607,
+                "maximum": 0.05009532652081816
+              },
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.04998087345040858,
+                "p95": 0.050039615195117904,
+                "maximum": 0.05009532652081816
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": {
+              "n": 5,
+              "median": 0.054362945002480956,
+              "p95": 0.05470438510188842,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 167,
+              "median": 0.051589245995614874,
+              "p95": 0.05354264706853655,
+              "maximum": 0.054713765911401424
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        },
+        "44": {
+          "views": {
+            "head_camera": {
+              "roi_points": 12341,
+              "visible_table_z_error": {
+                "n": 6279,
+                "median": 0.0032280965341442425,
+                "p95": 0.005069377680570142,
+                "maximum": 0.005832681092783787
+              },
+              "empty_table_z_error": {
+                "n": 12881,
+                "median": 0.0025480126906813894,
+                "p95": 0.005117644196843685,
+                "maximum": 0.005832681092783787
+              }
+            },
+            "left_camera": {
+              "roi_points": 76800,
+              "visible_table_z_error": null,
+              "empty_table_z_error": {
+                "n": 76800,
+                "median": 0.050401393894617286,
+                "p95": 0.0504423265077321,
+                "maximum": 0.05046513325612523
+              }
+            },
+            "right_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            },
+            "third_camera": {
+              "roi_points": 0,
+              "visible_table_z_error": null,
+              "empty_table_z_error": null
+            }
+          },
+          "overlaps": {
+            "head_camera+left_camera": null,
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          },
+          "full_roi_overlaps": {
+            "head_camera+left_camera": {
+              "n": 66,
+              "median": 0.049620267210144675,
+              "p95": 0.05175777745618859,
+              "maximum": 0.05252312228998335
+            },
+            "head_camera+right_camera": null,
+            "head_camera+third_camera": null,
+            "left_camera+right_camera": null,
+            "left_camera+third_camera": null,
+            "right_camera+third_camera": null
+          }
+        }
+      },
+      "audit": [
+        {
+          "event": 0,
+          "step": 2801,
+          "original_step": 2801,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 1,
+          "step": 2851,
+          "original_step": 2851,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 2,
+          "step": 2901,
+          "original_step": 2901,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 3,
+          "step": 2951,
+          "original_step": 2951,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 4,
+          "step": 3001,
+          "original_step": 3001,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 251,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 5,
+          "step": 3252,
+          "original_step": 3252,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 234,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 6,
+          "step": 3486,
+          "original_step": 3486,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 107,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 7,
+          "step": 3593,
+          "original_step": 3593,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 252,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 8,
+          "step": 3845,
+          "original_step": 3845,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 235,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 9,
+          "step": 4080,
+          "original_step": 4080,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 101,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 10,
+          "step": 4181,
+          "original_step": 4181,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 365,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 11,
+          "step": 4546,
+          "original_step": 4546,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 223,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 12,
+          "step": 4769,
+          "original_step": 4769,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 174,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 13,
+          "step": 4943,
+          "original_step": 4943,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 14,
+          "step": 4993,
+          "original_step": 4993,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 15,
+          "step": 5043,
+          "original_step": 5043,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 16,
+          "step": 5143,
+          "original_step": 5143,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 17,
+          "step": 5243,
+          "original_step": 5243,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 18,
+          "step": 5343,
+          "original_step": 5343,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 76,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 19,
+          "step": 5419,
+          "original_step": 5419,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 63,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 20,
+          "step": 5482,
+          "original_step": 5482,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 59,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 21,
+          "step": 5541,
+          "original_step": 5541,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 22,
+          "step": 5591,
+          "original_step": 5591,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 23,
+          "step": 5641,
+          "original_step": 5641,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 200,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 24,
+          "step": 5841,
+          "original_step": 5841,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 95,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 25,
+          "step": 5936,
+          "original_step": 5936,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 155,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 26,
+          "step": 6091,
+          "original_step": 6091,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 164,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 27,
+          "step": 6255,
+          "original_step": 6255,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 125,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 28,
+          "step": 6380,
+          "original_step": 6380,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 29,
+          "step": 6430,
+          "original_step": 6430,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 380,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 30,
+          "step": 6810,
+          "original_step": 6810,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 193,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 31,
+          "step": 7003,
+          "original_step": 7003,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 102,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 32,
+          "step": 7105,
+          "original_step": 7105,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 184,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 33,
+          "step": 7289,
+          "original_step": 7289,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 218,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 34,
+          "step": 7507,
+          "original_step": 7507,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 228,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 35,
+          "step": 7735,
+          "original_step": 7735,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 214,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 36,
+          "step": 7949,
+          "original_step": 7949,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 166,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 37,
+          "step": 8115,
+          "original_step": 8115,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 50,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 38,
+          "step": 8165,
+          "original_step": 8165,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 83,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 39,
+          "step": 8248,
+          "original_step": 8248,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 110,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 40,
+          "step": 8358,
+          "original_step": 8358,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 137,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 41,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 0,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "detail": null
+        },
+        {
+          "event": 42,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": true,
+          "end_equal": true,
+          "executed_steps": 0,
+          "accepted": false,
+          "reason": "Release needs client approach: gap_m=0.023725095384870665",
+          "detail": null
+        },
+        {
+          "event": 43,
+          "step": 8495,
+          "original_step": 8495,
+          "pre_equal": true,
+          "max_diff": {
+            "head_camera": 0.0,
+            "left_camera": 0.0,
+            "right_camera": 0.0,
+            "third_camera": 0.0,
+            "state": 0.0,
+            "control_target": 0.0,
+            "ee": 0.0
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": false,
+          "end_equal": true,
+          "executed_steps": 111,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        },
+        {
+          "event": 44,
+          "step": 8606,
+          "original_step": 8606,
+          "pre_equal": false,
+          "max_diff": {
+            "head_camera": 21.0,
+            "left_camera": 4.0,
+            "right_camera": 7.0,
+            "third_camera": 8.0,
+            "state": 9.5367431640625e-06,
+            "control_target": 0.0,
+            "ee": 2.471278400362209e-06
+          },
+          "public_equal": true,
+          "goal": [
+            -0.001146947989,
+            -0.082059363207
+          ],
+          "request_equal": true,
+          "receipt_equal": false,
+          "end_equal": true,
+          "executed_steps": 100,
+          "accepted": true,
+          "reason": null,
+          "detail": null
+        }
+      ]
+    }
+  },
+  "depth_repeat": {
+    "high-0-41": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "high-0-42": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "high-0-43": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "high-0-44": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "native-1-41": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "native-1-42": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "native-1-43": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "depth_array_equal": true,
+        "calibration_equal": true
+      }
+    },
+    "native-1-44": {
+      "head_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0,
+          "p95": 1.251190185546875,
+          "maximum": 1732.7640380859375
+        },
+        "depth_array_equal": false,
+        "calibration_equal": true
+      },
+      "left_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 1.1331405639648438,
+          "p95": 1.1951217651367188,
+          "maximum": 30.921619415283203
+        },
+        "depth_array_equal": false,
+        "calibration_equal": false
+      },
+      "right_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.000244140625,
+          "p95": 0.00030517578125,
+          "maximum": 0.00041961669921875
+        },
+        "depth_array_equal": false,
+        "calibration_equal": false
+      },
+      "third_camera": {
+        "mask_mismatches": 0,
+        "depth_abs_mm": {
+          "n": 76800,
+          "median": 0.0105133056640625,
+          "p95": 0.012908935546875,
+          "maximum": 0.013275146484375
+        },
+        "depth_array_equal": false,
+        "calibration_equal": false
+      }
+    }
+  }
+}
