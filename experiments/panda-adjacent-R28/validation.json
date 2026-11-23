@@ -1,0 +1,775 @@
+{
+  "before": {
+    "move": 13,
+    "release": 23,
+    "pair": 11
+  },
+  "after": {
+    "move": 14,
+    "release": 13,
+    "pair": 7
+  },
+  "pass_gate": false,
+  "baseline": [
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        0
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        0
+      ],
+      "members": [
+        1,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    }
+  ],
+  "out_of_fold": [
+    {
+      "kind": [
+        1,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        0
+      ],
+      "members": [
+        1,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        0
+      ],
+      "members": [
+        1,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        0
+      ],
+      "members": [
+        1,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        0,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        6,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": false,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        6,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    },
+    {
+      "kind": [
+        0,
+        0
+      ],
+      "members": [
+        7,
+        7
+      ],
+      "move": true,
+      "release": false,
+      "pair": false
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        7,
+        1
+      ],
+      "move": true,
+      "release": true,
+      "pair": true
+    },
+    {
+      "kind": [
+        1,
+        6
+      ],
+      "members": [
+        1,
+        1
+      ],
+      "move": false,
+      "release": true,
+      "pair": false
+    }
+  ],
+  "layouts": [
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-1a0caff409d32b132d3d307d",
+    "layout-1a0caff409d32b132d3d307d",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-32794b712f347934753bce44",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-32794b712f347934753bce44",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-32794b712f347934753bce44",
+    "layout-32794b712f347934753bce44",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-e9edc3db09e0a282bd637f08",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-c2e9801aee6cb8f0c1e67942"
+  ]
+}
