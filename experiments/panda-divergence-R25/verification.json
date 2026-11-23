@@ -1,0 +1,1530 @@
+{
+  "native_log_max_abs_error": 0,
+  "verified_input_files": 158,
+  "teacher_comparisons": 96,
+  "R24_prediction_counts": {
+    "2201-R24-37": {
+      "-3": {
+        "original": {
+          "6/7": 8
+        },
+        "history": {
+          "6/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 7,
+          "1/7": 1
+        },
+        "rgb-current": {
+          "6/1": 3,
+          "1/1": 5
+        },
+        "low-all": {
+          "6/7": 6,
+          "6/1": 2
+        },
+        "low-previous": {
+          "6/7": 8
+        },
+        "low-current": {
+          "6/7": 8
+        },
+        "joints-all": {
+          "6/7": 6,
+          "1/7": 2
+        },
+        "joints-previous": {
+          "6/7": 8
+        },
+        "joints-current": {
+          "6/7": 8
+        },
+        "ee-all": {
+          "6/7": 8
+        },
+        "ee-previous": {
+          "6/7": 8
+        },
+        "ee-current": {
+          "6/7": 8
+        },
+        "goal_contact-all": {
+          "6/7": 8
+        },
+        "goal_contact-previous": {
+          "6/7": 8
+        },
+        "goal_contact-current": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "6/7": 8
+        },
+        "executed_steps-all": {
+          "6/7": 8
+        },
+        "executed_steps-previous": {
+          "6/7": 8
+        },
+        "executed_steps-current": {
+          "6/7": 8
+        },
+        "sim_time-all": {
+          "6/7": 8
+        },
+        "sim_time-previous": {
+          "6/7": 8
+        },
+        "sim_time-current": {
+          "6/7": 8
+        },
+        "head_camera-all": {
+          "6/7": 2,
+          "0/7": 6
+        },
+        "head_camera-previous": {
+          "6/7": 3,
+          "0/7": 5
+        },
+        "head_camera-current": {
+          "6/1": 2,
+          "0/7": 6
+        },
+        "left_camera-all": {
+          "6/7": 8
+        },
+        "left_camera-previous": {
+          "6/7": 8
+        },
+        "left_camera-current": {
+          "6/7": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/1": 8
+        },
+        "third_camera-all": {
+          "6/7": 8
+        },
+        "third_camera-previous": {
+          "6/7": 8
+        },
+        "third_camera-current": {
+          "6/7": 8
+        }
+      },
+      "-2": {
+        "original": {
+          "6/7": 8
+        },
+        "history": {
+          "6/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "1/1": 6,
+          "6/1": 2
+        },
+        "low-all": {
+          "6/7": 6,
+          "1/7": 1,
+          "6/1": 1
+        },
+        "low-previous": {
+          "6/7": 8
+        },
+        "low-current": {
+          "6/7": 8
+        },
+        "joints-all": {
+          "6/7": 8
+        },
+        "joints-previous": {
+          "6/7": 8
+        },
+        "joints-current": {
+          "6/7": 8
+        },
+        "ee-all": {
+          "6/7": 8
+        },
+        "ee-previous": {
+          "6/7": 8
+        },
+        "ee-current": {
+          "6/7": 8
+        },
+        "goal_contact-all": {
+          "6/7": 8
+        },
+        "goal_contact-previous": {
+          "6/7": 8
+        },
+        "goal_contact-current": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "6/7": 8
+        },
+        "executed_steps-all": {
+          "6/7": 8
+        },
+        "executed_steps-previous": {
+          "6/7": 8
+        },
+        "executed_steps-current": {
+          "6/7": 8
+        },
+        "sim_time-all": {
+          "6/7": 8
+        },
+        "sim_time-previous": {
+          "6/7": 8
+        },
+        "sim_time-current": {
+          "6/7": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "6/7": 3,
+          "7/7": 1,
+          "6/1": 1,
+          "0/7": 3
+        },
+        "head_camera-current": {
+          "0/7": 6,
+          "6/1": 1,
+          "6/7": 1
+        },
+        "left_camera-all": {
+          "6/7": 8
+        },
+        "left_camera-previous": {
+          "6/7": 8
+        },
+        "left_camera-current": {
+          "6/7": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/1": 8
+        },
+        "third_camera-all": {
+          "6/7": 8
+        },
+        "third_camera-previous": {
+          "6/7": 8
+        },
+        "third_camera-current": {
+          "6/7": 8
+        }
+      },
+      "-1": {
+        "original": {
+          "6/7": 8
+        },
+        "history": {
+          "6/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "rgb-current": {
+          "1/1": 5,
+          "6/1": 3
+        },
+        "low-all": {
+          "6/7": 8
+        },
+        "low-previous": {
+          "6/7": 4,
+          "6/1": 4
+        },
+        "low-current": {
+          "6/7": 8
+        },
+        "joints-all": {
+          "6/7": 6,
+          "1/7": 2
+        },
+        "joints-previous": {
+          "6/7": 8
+        },
+        "joints-current": {
+          "6/7": 8
+        },
+        "ee-all": {
+          "6/7": 8
+        },
+        "ee-previous": {
+          "6/7": 8
+        },
+        "ee-current": {
+          "6/7": 8
+        },
+        "goal_contact-all": {
+          "6/7": 8
+        },
+        "goal_contact-previous": {
+          "6/7": 8
+        },
+        "goal_contact-current": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "6/7": 8
+        },
+        "executed_steps-all": {
+          "6/7": 8
+        },
+        "executed_steps-previous": {
+          "6/7": 8
+        },
+        "executed_steps-current": {
+          "6/7": 8
+        },
+        "sim_time-all": {
+          "6/7": 8
+        },
+        "sim_time-previous": {
+          "6/7": 8
+        },
+        "sim_time-current": {
+          "6/7": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "0/7": 4,
+          "6/7": 3,
+          "1/7": 1
+        },
+        "head_camera-current": {
+          "0/1": 3,
+          "0/7": 5
+        },
+        "left_camera-all": {
+          "6/7": 8
+        },
+        "left_camera-previous": {
+          "6/7": 8
+        },
+        "left_camera-current": {
+          "6/7": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/1": 8
+        },
+        "third_camera-all": {
+          "6/7": 8
+        },
+        "third_camera-previous": {
+          "6/7": 8
+        },
+        "third_camera-current": {
+          "6/7": 8
+        }
+      },
+      "0": {
+        "original": {
+          "6/7": 8
+        },
+        "history": {
+          "6/7": 8
+        },
+        "entire_donor": {
+          "6/1": 8
+        },
+        "rgb-all": {
+          "6/1": 8
+        },
+        "rgb-previous": {
+          "0/7": 7,
+          "1/7": 1
+        },
+        "rgb-current": {
+          "6/1": 6,
+          "1/1": 2
+        },
+        "low-all": {
+          "6/7": 5,
+          "6/1": 3
+        },
+        "low-previous": {
+          "6/7": 8
+        },
+        "low-current": {
+          "6/7": 8
+        },
+        "joints-all": {
+          "6/7": 6,
+          "1/7": 2
+        },
+        "joints-previous": {
+          "6/7": 8
+        },
+        "joints-current": {
+          "6/7": 8
+        },
+        "ee-all": {
+          "6/7": 8
+        },
+        "ee-previous": {
+          "6/7": 8
+        },
+        "ee-current": {
+          "6/7": 8
+        },
+        "goal_contact-all": {
+          "6/7": 8
+        },
+        "goal_contact-previous": {
+          "6/7": 8
+        },
+        "goal_contact-current": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "6/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "6/7": 8
+        },
+        "executed_steps-all": {
+          "6/7": 8
+        },
+        "executed_steps-previous": {
+          "6/7": 8
+        },
+        "executed_steps-current": {
+          "6/7": 8
+        },
+        "sim_time-all": {
+          "6/7": 8
+        },
+        "sim_time-previous": {
+          "6/7": 8
+        },
+        "sim_time-current": {
+          "6/7": 8
+        },
+        "head_camera-all": {
+          "6/7": 3,
+          "0/7": 5
+        },
+        "head_camera-previous": {
+          "6/7": 5,
+          "0/7": 3
+        },
+        "head_camera-current": {
+          "6/1": 2,
+          "0/7": 5,
+          "6/7": 1
+        },
+        "left_camera-all": {
+          "6/7": 8
+        },
+        "left_camera-previous": {
+          "6/7": 8
+        },
+        "left_camera-current": {
+          "6/7": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/1": 8
+        },
+        "third_camera-all": {
+          "6/7": 8
+        },
+        "third_camera-previous": {
+          "6/7": 8
+        },
+        "third_camera-current": {
+          "6/7": 8
+        }
+      }
+    },
+    "2202-R24-35": {
+      "-3": {
+        "original": {
+          "0/1": 8
+        },
+        "history": {
+          "0/1": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "6/1": 2,
+          "1/1": 6
+        },
+        "low-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "low-previous": {
+          "0/1": 8
+        },
+        "low-current": {
+          "0/1": 8
+        },
+        "joints-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "joints-previous": {
+          "0/1": 7,
+          "0/7": 1
+        },
+        "joints-current": {
+          "0/1": 8
+        },
+        "ee-all": {
+          "0/1": 8
+        },
+        "ee-previous": {
+          "0/1": 8
+        },
+        "ee-current": {
+          "0/1": 8
+        },
+        "goal_contact-all": {
+          "0/1": 8
+        },
+        "goal_contact-previous": {
+          "0/1": 8
+        },
+        "goal_contact-current": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/1": 8
+        },
+        "executed_steps-all": {
+          "0/1": 8
+        },
+        "executed_steps-previous": {
+          "0/1": 8
+        },
+        "executed_steps-current": {
+          "0/1": 8
+        },
+        "sim_time-all": {
+          "0/1": 8
+        },
+        "sim_time-previous": {
+          "0/1": 8
+        },
+        "sim_time-current": {
+          "0/1": 8
+        },
+        "head_camera-all": {
+          "6/7": 2,
+          "0/7": 6
+        },
+        "head_camera-previous": {
+          "0/7": 8
+        },
+        "head_camera-current": {
+          "6/7": 1,
+          "6/1": 1,
+          "0/7": 6
+        },
+        "left_camera-all": {
+          "0/1": 8
+        },
+        "left_camera-previous": {
+          "0/1": 8
+        },
+        "left_camera-current": {
+          "0/1": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "7/7": 8
+        },
+        "right_camera-current": {
+          "0/1": 8
+        },
+        "third_camera-all": {
+          "0/1": 8
+        },
+        "third_camera-previous": {
+          "0/1": 8
+        },
+        "third_camera-current": {
+          "0/1": 8
+        }
+      },
+      "-2": {
+        "original": {
+          "0/1": 8
+        },
+        "history": {
+          "0/1": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "1/1": 6,
+          "6/1": 2
+        },
+        "low-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "low-previous": {
+          "0/1": 8
+        },
+        "low-current": {
+          "0/1": 8
+        },
+        "joints-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "joints-previous": {
+          "0/1": 7,
+          "0/7": 1
+        },
+        "joints-current": {
+          "0/1": 8
+        },
+        "ee-all": {
+          "0/1": 8
+        },
+        "ee-previous": {
+          "0/1": 8
+        },
+        "ee-current": {
+          "0/1": 8
+        },
+        "goal_contact-all": {
+          "0/1": 8
+        },
+        "goal_contact-previous": {
+          "0/1": 8
+        },
+        "goal_contact-current": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/1": 8
+        },
+        "executed_steps-all": {
+          "0/1": 8
+        },
+        "executed_steps-previous": {
+          "0/1": 8
+        },
+        "executed_steps-current": {
+          "0/1": 8
+        },
+        "sim_time-all": {
+          "0/1": 8
+        },
+        "sim_time-previous": {
+          "0/1": 8
+        },
+        "sim_time-current": {
+          "0/1": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "0/7": 8
+        },
+        "head_camera-current": {
+          "0/7": 3,
+          "7/1": 1,
+          "0/1": 2,
+          "1/1": 1,
+          "6/7": 1
+        },
+        "left_camera-all": {
+          "0/1": 8
+        },
+        "left_camera-previous": {
+          "0/1": 8
+        },
+        "left_camera-current": {
+          "0/1": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "7/7": 8
+        },
+        "right_camera-current": {
+          "0/1": 8
+        },
+        "third_camera-all": {
+          "0/1": 8
+        },
+        "third_camera-previous": {
+          "0/1": 8
+        },
+        "third_camera-current": {
+          "0/1": 8
+        }
+      },
+      "-1": {
+        "original": {
+          "0/1": 8
+        },
+        "history": {
+          "0/1": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "1/1": 7,
+          "6/1": 1
+        },
+        "low-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "low-previous": {
+          "0/1": 8
+        },
+        "low-current": {
+          "0/1": 4,
+          "0/7": 4
+        },
+        "joints-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "joints-previous": {
+          "0/1": 8
+        },
+        "joints-current": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "ee-all": {
+          "0/1": 8
+        },
+        "ee-previous": {
+          "0/1": 8
+        },
+        "ee-current": {
+          "0/1": 8
+        },
+        "goal_contact-all": {
+          "0/1": 8
+        },
+        "goal_contact-previous": {
+          "0/1": 8
+        },
+        "goal_contact-current": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/1": 8
+        },
+        "executed_steps-all": {
+          "0/1": 8
+        },
+        "executed_steps-previous": {
+          "0/1": 8
+        },
+        "executed_steps-current": {
+          "0/1": 8
+        },
+        "sim_time-all": {
+          "0/1": 8
+        },
+        "sim_time-previous": {
+          "0/1": 8
+        },
+        "sim_time-current": {
+          "0/1": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "0/7": 8
+        },
+        "head_camera-current": {
+          "0/1": 2,
+          "7/1": 1,
+          "0/7": 5
+        },
+        "left_camera-all": {
+          "0/1": 8
+        },
+        "left_camera-previous": {
+          "0/1": 8
+        },
+        "left_camera-current": {
+          "0/1": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "7/7": 8
+        },
+        "right_camera-current": {
+          "0/1": 8
+        },
+        "third_camera-all": {
+          "0/1": 8
+        },
+        "third_camera-previous": {
+          "0/1": 8
+        },
+        "third_camera-current": {
+          "0/1": 8
+        }
+      },
+      "0": {
+        "original": {
+          "0/1": 8
+        },
+        "history": {
+          "0/1": 8
+        },
+        "entire_donor": {
+          "6/1": 8
+        },
+        "rgb-all": {
+          "6/1": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "6/1": 5,
+          "1/1": 3
+        },
+        "low-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "low-previous": {
+          "0/1": 8
+        },
+        "low-current": {
+          "0/1": 8
+        },
+        "joints-all": {
+          "0/1": 6,
+          "0/7": 2
+        },
+        "joints-previous": {
+          "0/1": 7,
+          "0/7": 1
+        },
+        "joints-current": {
+          "0/1": 8
+        },
+        "ee-all": {
+          "0/1": 8
+        },
+        "ee-previous": {
+          "0/1": 8
+        },
+        "ee-current": {
+          "0/1": 8
+        },
+        "goal_contact-all": {
+          "0/1": 8
+        },
+        "goal_contact-previous": {
+          "0/1": 8
+        },
+        "goal_contact-current": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/1": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/1": 8
+        },
+        "executed_steps-all": {
+          "0/1": 8
+        },
+        "executed_steps-previous": {
+          "0/1": 8
+        },
+        "executed_steps-current": {
+          "0/1": 8
+        },
+        "sim_time-all": {
+          "0/1": 8
+        },
+        "sim_time-previous": {
+          "0/1": 8
+        },
+        "sim_time-current": {
+          "0/1": 8
+        },
+        "head_camera-all": {
+          "6/7": 4,
+          "0/7": 4
+        },
+        "head_camera-previous": {
+          "0/7": 8
+        },
+        "head_camera-current": {
+          "6/1": 1,
+          "6/7": 1,
+          "0/7": 6
+        },
+        "left_camera-all": {
+          "0/1": 8
+        },
+        "left_camera-previous": {
+          "0/1": 8
+        },
+        "left_camera-current": {
+          "0/1": 8
+        },
+        "right_camera-all": {
+          "6/1": 8
+        },
+        "right_camera-previous": {
+          "7/7": 8
+        },
+        "right_camera-current": {
+          "0/1": 8
+        },
+        "third_camera-all": {
+          "0/1": 8
+        },
+        "third_camera-previous": {
+          "0/1": 8
+        },
+        "third_camera-current": {
+          "0/1": 8
+        }
+      }
+    },
+    "2202-R24-37": {
+      "-3": {
+        "original": {
+          "0/7": 8
+        },
+        "history": {
+          "0/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "6/1": 2,
+          "0/7": 2,
+          "1/7": 1,
+          "6/7": 3
+        },
+        "low-all": {
+          "0/7": 8
+        },
+        "low-previous": {
+          "0/7": 8
+        },
+        "low-current": {
+          "0/7": 8
+        },
+        "joints-all": {
+          "0/7": 8
+        },
+        "joints-previous": {
+          "0/7": 8
+        },
+        "joints-current": {
+          "0/7": 8
+        },
+        "ee-all": {
+          "0/7": 8
+        },
+        "ee-previous": {
+          "0/7": 8
+        },
+        "ee-current": {
+          "0/7": 8
+        },
+        "goal_contact-all": {
+          "0/7": 8
+        },
+        "goal_contact-previous": {
+          "0/7": 8
+        },
+        "goal_contact-current": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/7": 8
+        },
+        "executed_steps-all": {
+          "0/7": 8
+        },
+        "executed_steps-previous": {
+          "0/7": 8
+        },
+        "executed_steps-current": {
+          "0/7": 8
+        },
+        "sim_time-all": {
+          "0/7": 8
+        },
+        "sim_time-previous": {
+          "0/7": 8
+        },
+        "sim_time-current": {
+          "0/7": 8
+        },
+        "head_camera-all": {
+          "6/7": 2,
+          "0/7": 6
+        },
+        "head_camera-previous": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-current": {
+          "1/1": 1,
+          "6/1": 1,
+          "0/7": 6
+        },
+        "left_camera-all": {
+          "0/7": 8
+        },
+        "left_camera-previous": {
+          "0/7": 8
+        },
+        "left_camera-current": {
+          "0/7": 8
+        },
+        "right_camera-all": {
+          "0/7": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/7": 8
+        },
+        "third_camera-all": {
+          "0/7": 8
+        },
+        "third_camera-previous": {
+          "0/7": 8
+        },
+        "third_camera-current": {
+          "0/7": 8
+        }
+      },
+      "-2": {
+        "original": {
+          "0/7": 8
+        },
+        "history": {
+          "0/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "1/7": 2,
+          "6/1": 4,
+          "1/1": 2
+        },
+        "low-all": {
+          "0/7": 8
+        },
+        "low-previous": {
+          "0/7": 8
+        },
+        "low-current": {
+          "0/7": 8
+        },
+        "joints-all": {
+          "0/7": 8
+        },
+        "joints-previous": {
+          "0/7": 8
+        },
+        "joints-current": {
+          "0/7": 8
+        },
+        "ee-all": {
+          "0/7": 8
+        },
+        "ee-previous": {
+          "0/7": 8
+        },
+        "ee-current": {
+          "0/7": 8
+        },
+        "goal_contact-all": {
+          "0/7": 8
+        },
+        "goal_contact-previous": {
+          "0/7": 8
+        },
+        "goal_contact-current": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/7": 8
+        },
+        "executed_steps-all": {
+          "0/7": 8
+        },
+        "executed_steps-previous": {
+          "0/7": 8
+        },
+        "executed_steps-current": {
+          "0/7": 8
+        },
+        "sim_time-all": {
+          "0/7": 8
+        },
+        "sim_time-previous": {
+          "0/7": 8
+        },
+        "sim_time-current": {
+          "0/7": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "0/7": 7,
+          "6/1": 1
+        },
+        "head_camera-current": {
+          "0/7": 6,
+          "6/7": 1,
+          "6/1": 1
+        },
+        "left_camera-all": {
+          "0/7": 8
+        },
+        "left_camera-previous": {
+          "0/7": 8
+        },
+        "left_camera-current": {
+          "0/7": 8
+        },
+        "right_camera-all": {
+          "0/7": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/7": 8
+        },
+        "third_camera-all": {
+          "0/7": 8
+        },
+        "third_camera-previous": {
+          "0/7": 8
+        },
+        "third_camera-current": {
+          "0/7": 8
+        }
+      },
+      "-1": {
+        "original": {
+          "0/7": 8
+        },
+        "history": {
+          "0/7": 8
+        },
+        "entire_donor": {
+          "0/7": 8
+        },
+        "rgb-all": {
+          "0/7": 6,
+          "6/7": 1,
+          "6/1": 1
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "1/1": 2,
+          "6/1": 2,
+          "6/7": 3,
+          "1/7": 1
+        },
+        "low-all": {
+          "0/7": 8
+        },
+        "low-previous": {
+          "0/7": 8
+        },
+        "low-current": {
+          "0/7": 8
+        },
+        "joints-all": {
+          "0/7": 8
+        },
+        "joints-previous": {
+          "0/7": 8
+        },
+        "joints-current": {
+          "0/7": 8
+        },
+        "ee-all": {
+          "0/7": 8
+        },
+        "ee-previous": {
+          "0/7": 8
+        },
+        "ee-current": {
+          "0/7": 8
+        },
+        "goal_contact-all": {
+          "0/7": 8
+        },
+        "goal_contact-previous": {
+          "0/7": 8
+        },
+        "goal_contact-current": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/7": 8
+        },
+        "executed_steps-all": {
+          "0/7": 8
+        },
+        "executed_steps-previous": {
+          "0/7": 8
+        },
+        "executed_steps-current": {
+          "0/7": 8
+        },
+        "sim_time-all": {
+          "0/7": 8
+        },
+        "sim_time-previous": {
+          "0/7": 8
+        },
+        "sim_time-current": {
+          "0/7": 8
+        },
+        "head_camera-all": {
+          "0/7": 7,
+          "6/7": 1
+        },
+        "head_camera-previous": {
+          "0/7": 5,
+          "6/7": 3
+        },
+        "head_camera-current": {
+          "0/7": 8
+        },
+        "left_camera-all": {
+          "0/7": 8
+        },
+        "left_camera-previous": {
+          "0/7": 8
+        },
+        "left_camera-current": {
+          "0/7": 8
+        },
+        "right_camera-all": {
+          "0/7": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/7": 8
+        },
+        "third_camera-all": {
+          "0/7": 8
+        },
+        "third_camera-previous": {
+          "0/7": 8
+        },
+        "third_camera-current": {
+          "0/7": 8
+        }
+      },
+      "0": {
+        "original": {
+          "0/7": 8
+        },
+        "history": {
+          "0/7": 8
+        },
+        "entire_donor": {
+          "6/1": 8
+        },
+        "rgb-all": {
+          "6/1": 8
+        },
+        "rgb-previous": {
+          "0/7": 8
+        },
+        "rgb-current": {
+          "6/1": 2,
+          "6/7": 6
+        },
+        "low-all": {
+          "0/7": 8
+        },
+        "low-previous": {
+          "0/7": 8
+        },
+        "low-current": {
+          "0/7": 8
+        },
+        "joints-all": {
+          "0/7": 8
+        },
+        "joints-previous": {
+          "0/7": 8
+        },
+        "joints-current": {
+          "0/7": 8
+        },
+        "ee-all": {
+          "0/7": 8
+        },
+        "ee-previous": {
+          "0/7": 8
+        },
+        "ee-current": {
+          "0/7": 8
+        },
+        "goal_contact-all": {
+          "0/7": 8
+        },
+        "goal_contact-previous": {
+          "0/7": 8
+        },
+        "goal_contact-current": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-all": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-previous": {
+          "0/7": 8
+        },
+        "accepted_abort_gap-current": {
+          "0/7": 8
+        },
+        "executed_steps-all": {
+          "0/7": 8
+        },
+        "executed_steps-previous": {
+          "0/7": 8
+        },
+        "executed_steps-current": {
+          "0/7": 8
+        },
+        "sim_time-all": {
+          "0/7": 8
+        },
+        "sim_time-previous": {
+          "0/7": 8
+        },
+        "sim_time-current": {
+          "0/7": 8
+        },
+        "head_camera-all": {
+          "6/7": 2,
+          "0/7": 6
+        },
+        "head_camera-previous": {
+          "0/7": 6,
+          "6/7": 1,
+          "6/1": 1
+        },
+        "head_camera-current": {
+          "6/1": 1,
+          "1/1": 1,
+          "0/7": 6
+        },
+        "left_camera-all": {
+          "0/7": 8
+        },
+        "left_camera-previous": {
+          "0/7": 8
+        },
+        "left_camera-current": {
+          "0/7": 8
+        },
+        "right_camera-all": {
+          "0/7": 8
+        },
+        "right_camera-previous": {
+          "0/7": 8
+        },
+        "right_camera-current": {
+          "6/7": 8
+        },
+        "third_camera-all": {
+          "0/7": 8
+        },
+        "third_camera-previous": {
+          "0/7": 8
+        },
+        "third_camera-current": {
+          "0/7": 8
+        }
+      }
+    }
+  }
+}

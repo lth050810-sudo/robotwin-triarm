@@ -1,0 +1,32 @@
+{
+  "prefix": {
+    "2201": {
+      "same_issued_prefix": 37,
+      "same_public_before": 37,
+      "step": 8601,
+      "physics_sha": "4c6183e9eb9fbd97ef7fdd70d72b9c812a7d62dc7d3bd736566ed5b4842e7a06",
+      "R24_target_observation_archived": false
+    },
+    "2202": {
+      "same_issued_prefix": 35,
+      "same_public_before": 35,
+      "step": 8419,
+      "physics_sha": "5c925c972ef5cf039c410fad0f9351cc6bda3ae341a98b470ee56290fc39339f",
+      "R24_target_observation_archived": true
+    }
+  },
+  "changed": [
+    "discrete.weight",
+    "discrete.bias"
+  ],
+  "teachers": {
+    "horizontal-1-a": 47,
+    "horizontal-1-b": 47,
+    "horizontal-12-a": 46,
+    "horizontal-12-b": 46,
+    "horizontal-4-a": 47,
+    "horizontal-4-b": 47,
+    "horizontal-7-a": 46,
+    "horizontal-7-b": 46
+  }
+}
