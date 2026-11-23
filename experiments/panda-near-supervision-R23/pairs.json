@@ -1,0 +1,3706 @@
+{
+  "horizontal-1-a": {
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "near": 44,
+    "release": 47,
+    "frames": [
+      {
+        "event": 41,
+        "step": 8469,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8469,
+          "sim_time": 33.87600160902366,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 111,
+            "sim_step": 8469,
+            "sim_time": 33.87600160902366,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000041.npz",
+        "sha": "ff738f2aa1e8191ef1862d096f41d552bafe9535d0c4287239c6c9b2442d9ef1"
+      },
+      {
+        "event": 42,
+        "step": 8519,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8519,
+          "sim_time": 34.07600161852315,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 50,
+            "sim_step": 8519,
+            "sim_time": 34.07600161852315,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000042.npz",
+        "sha": "55f771d3d90da6087c70e16a86cd988e50eaf064d1d72fbb589eb69c6a52f2f7"
+      },
+      {
+        "event": 43,
+        "step": 8664,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8664,
+          "sim_time": 34.65600164607167,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 145,
+            "sim_step": 8664,
+            "sim_time": 34.65600164607167,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000043.npz",
+        "sha": "b7d223aedafad5f4ba8a555f3d9d5c0820c43acb1e5de7982a31a987f9c9e7d8"
+      },
+      {
+        "event": 44,
+        "step": 8815,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8815,
+          "sim_time": 35.26000167476013,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 151,
+            "sim_step": 8815,
+            "sim_time": 35.26000167476013,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000044.npz",
+        "sha": "ed5a028aebf644f3b01e8d92d70d1a6ea3a8a3d7766c3161208e4169680dc04b"
+      },
+      {
+        "event": 45,
+        "step": 8919,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8919,
+          "sim_time": 35.67600169451907,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 104,
+            "sim_step": 8919,
+            "sim_time": 35.67600169451907,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000045.npz",
+        "sha": "7c68cc72d4ebdc9bf3fead85e0668cb7d8448a3a86937b7b728456da13da407c"
+      },
+      {
+        "event": 46,
+        "step": 9065,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9065,
+          "sim_time": 36.260001722257584,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 146,
+            "sim_step": 9065,
+            "sim_time": 36.260001722257584,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000046.npz",
+        "sha": "a3fff8cdd3818cd21c3044567fca30e41e1755e41bbf94f9bb7576bc30862d89"
+      },
+      {
+        "event": 47,
+        "step": 9217,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9217,
+          "sim_time": 36.868001751136035,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 152,
+            "sim_step": 9217,
+            "sim_time": 36.868001751136035,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-a/retest/decisions/decision-000047.npz",
+        "sha": "8a44f79d1a68b3e345cdcd2ca28b21e176e01dbffd8e39ea36bdbb40c8151c22"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.9895189220722878,
+      "gap_mm": 0.876030093932112
+    },
+    "release_geometry": {
+      "xy_mm": 3.002922804057722,
+      "gap_mm": 0.2198935073102204
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.22364669033844078,
+        0.7350893236660053,
+        0.09959090971647301,
+        -1.7744916515381264,
+        -0.11739113594427872,
+        2.5084493171817797,
+        0.7293219169469877,
+        0.5775963887572289,
+        -0.23731113970279694,
+        0.05119883269071579,
+        -0.0002091805508825928,
+        -2.66756534576416,
+        2.930720802396536e-05,
+        2.7194132804870605,
+        0.5478634834289551,
+        0.5776101723313332,
+        -0.18486472964286804,
+        0.0829920694231987,
+        0.1952037364244461,
+        -2.6275675296783447,
+        -0.037895672023296356,
+        2.708380699157715,
+        0.8294171690940857,
+        0.5775991827249527,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 281,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.22364669033844078,
+        0.7350893236660053,
+        0.09959090971647301,
+        -1.7744916515381264,
+        -0.11739113594427872,
+        2.5084493171817797,
+        0.7293219169469877,
+        0.5775963887572289,
+        -0.23731113970279694,
+        0.05119883269071579,
+        -0.0002091805508825928,
+        -2.66756534576416,
+        2.930720802396536e-05,
+        2.7194132804870605,
+        0.5478634834289551,
+        0.5776101723313332,
+        -0.18486472964286804,
+        0.0829920694231987,
+        0.1952037364244461,
+        -2.6275675296783447,
+        -0.037895672023296356,
+        2.708380699157715,
+        0.8294171690940857,
+        0.5775991827249527
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-1-b": {
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "near": 44,
+    "release": 47,
+    "frames": [
+      {
+        "event": 41,
+        "step": 8469,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8469,
+          "sim_time": 33.87600160902366,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 111,
+            "sim_step": 8469,
+            "sim_time": 33.87600160902366,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000041.npz",
+        "sha": "ff738f2aa1e8191ef1862d096f41d552bafe9535d0c4287239c6c9b2442d9ef1"
+      },
+      {
+        "event": 42,
+        "step": 8519,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8519,
+          "sim_time": 34.07600161852315,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 50,
+            "sim_step": 8519,
+            "sim_time": 34.07600161852315,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000042.npz",
+        "sha": "cf34db0abaa90ca90e8fe019caa5c966868fd385c7350b00075efe2527422cdb"
+      },
+      {
+        "event": 43,
+        "step": 8699,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8699,
+          "sim_time": 34.796001652721316,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 180,
+            "sim_step": 8699,
+            "sim_time": 34.796001652721316,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000043.npz",
+        "sha": "e922a32356c86fb2a20e8589e58eee3db4b92272b552ff710306f2d53ee03256"
+      },
+      {
+        "event": 44,
+        "step": 8882,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8882,
+          "sim_time": 35.52800168748945,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 8882,
+            "sim_time": 35.52800168748945,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000044.npz",
+        "sha": "368a382b4b0e32fdc914309d8584459aec5ab4cfb6a7e0fd978a50f5648aed84"
+      },
+      {
+        "event": 45,
+        "step": 8984,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8984,
+          "sim_time": 35.93600170686841,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 102,
+            "sim_step": 8984,
+            "sim_time": 35.93600170686841,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000045.npz",
+        "sha": "5a6e42df465250c1bced07d5dc982dd112af3b3b8ecf00c71496452e0146abc5"
+      },
+      {
+        "event": 46,
+        "step": 9164,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9164,
+          "sim_time": 36.656001741066575,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 180,
+            "sim_step": 9164,
+            "sim_time": 36.656001741066575,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000046.npz",
+        "sha": "aae8328afba4ae6dd927d5b95b88050df955c02eddc19f432db25f7496159ac5"
+      },
+      {
+        "event": 47,
+        "step": 9347,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9347,
+          "sim_time": 37.38800177583471,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775963887572289,
+              "arm_1": 0.5776101723313332,
+              "arm_2": 0.5775991827249527
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 9347,
+            "sim_time": 37.38800177583471,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.001146947989,
+            -0.082059363207
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-1-b/retest/decisions/decision-000047.npz",
+        "sha": "76a56513c687995414f4c810ead16dd81f5597470655ef3765e33350165892f8"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 3.019076461739058,
+      "gap_mm": 0.9160447772592617
+    },
+    "release_geometry": {
+      "xy_mm": 3.0647464752616425,
+      "gap_mm": 0.26386027398983547
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.2237578994399858,
+        0.7365658288874283,
+        0.10026946715877835,
+        -1.7727571579093866,
+        -0.11850953349848524,
+        2.5084839668045174,
+        0.7307818116453234,
+        0.5775963887572289,
+        -0.23731113970279694,
+        0.05119883269071579,
+        -0.0002091805508825928,
+        -2.66756534576416,
+        2.930720802396536e-05,
+        2.7194132804870605,
+        0.5478634834289551,
+        0.5776101723313332,
+        -0.18486472964286804,
+        0.0829920694231987,
+        0.1952037364244461,
+        -2.6275675296783447,
+        -0.037895672023296356,
+        2.708380699157715,
+        0.8294171690940857,
+        0.5775991827249527,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 281,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.2237578994399858,
+        0.7365658288874283,
+        0.10026946715877835,
+        -1.7727571579093866,
+        -0.11850953349848524,
+        2.5084839668045174,
+        0.7307818116453234,
+        0.5775963887572289,
+        -0.23731113970279694,
+        0.05119883269071579,
+        -0.0002091805508825928,
+        -2.66756534576416,
+        2.930720802396536e-05,
+        2.7194132804870605,
+        0.5478634834289551,
+        0.5776101723313332,
+        -0.18486472964286804,
+        0.0829920694231987,
+        0.1952037364244461,
+        -2.6275675296783447,
+        -0.037895672023296356,
+        2.708380699157715,
+        0.8294171690940857,
+        0.5775991827249527
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-12-a": {
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "near": 43,
+    "release": 46,
+    "frames": [
+      {
+        "event": 40,
+        "step": 8329,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8329,
+          "sim_time": 33.31600158242509,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 112,
+            "sim_step": 8329,
+            "sim_time": 33.31600158242509,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000040.npz",
+        "sha": "6ea7a3bd4f4b8c80e6573f0ffebbf3dddcadb2c84d069e9ff7e6f981e56d4f73"
+      },
+      {
+        "event": 41,
+        "step": 8417,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8417,
+          "sim_time": 33.66800159914419,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 88,
+            "sim_step": 8417,
+            "sim_time": 33.66800159914419,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000041.npz",
+        "sha": "9a8bcd2b9c657b26aa5a458e50b52e78f87c390c2c170dc0354fef5b89ab4de8"
+      },
+      {
+        "event": 42,
+        "step": 8558,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8558,
+          "sim_time": 34.23200162593275,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 141,
+            "sim_step": 8558,
+            "sim_time": 34.23200162593275,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000042.npz",
+        "sha": "c8a7948b5e1c703d9df59a4a3d3c54fb0d3b177ae22ae593cb37aab38fec095a"
+      },
+      {
+        "event": 43,
+        "step": 8708,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8708,
+          "sim_time": 34.832001654431224,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 150,
+            "sim_step": 8708,
+            "sim_time": 34.832001654431224,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000043.npz",
+        "sha": "2525c0c87ac5922897a89fd8d8b708133751dbaa2cfca7fcc3150547c03c9f7a"
+      },
+      {
+        "event": 44,
+        "step": 8814,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8814,
+          "sim_time": 35.25600167457014,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 106,
+            "sim_step": 8814,
+            "sim_time": 35.25600167457014,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000044.npz",
+        "sha": "73ebcfcd0895153ce6dcfd2167c2f7fd7088e74d8b1502c445d1069e5fd1cceb"
+      },
+      {
+        "event": 45,
+        "step": 8960,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8960,
+          "sim_time": 35.840001702308655,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 146,
+            "sim_step": 8960,
+            "sim_time": 35.840001702308655,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000045.npz",
+        "sha": "a392328f4e5d45e407bcfd07a75bbbfe62b7518695b415acc851c299462a0bf8"
+      },
+      {
+        "event": 46,
+        "step": 9111,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9111,
+          "sim_time": 36.444001730997115,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 151,
+            "sim_step": 9111,
+            "sim_time": 36.444001730997115,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-a/retest/decisions/decision-000046.npz",
+        "sha": "3c16fc5356c4bfdb7b3cd37af5a6bb6117858f413844260519b9a5526267a421"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.88948873063148,
+      "gap_mm": 0.589729545172335
+    },
+    "release_geometry": {
+      "xy_mm": 2.9308154572030167,
+      "gap_mm": 0.23225967539475256
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.1929639113349605,
+        0.717002647004904,
+        0.06403678022085255,
+        -1.8039703313565816,
+        -0.0758885831798803,
+        2.5171968767054573,
+        0.704891911704759,
+        0.5776120349764824,
+        -0.2933925986289978,
+        0.08059084415435791,
+        0.03756501525640488,
+        -2.624786376953125,
+        -0.006970740854740143,
+        2.70641827583313,
+        0.5357617139816284,
+        0.5776113830506802,
+        0.14311927556991577,
+        0.06594834476709366,
+        -0.12737004458904266,
+        -2.649333953857422,
+        0.0199836865067482,
+        2.7148895263671875,
+        0.7832885384559631,
+        0.5775947589427233,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 281,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.1929639113349605,
+        0.717002647004904,
+        0.06403678022085255,
+        -1.8039703313565816,
+        -0.0758885831798803,
+        2.5171968767054573,
+        0.704891911704759,
+        0.5776120349764824,
+        -0.2933925986289978,
+        0.08059084415435791,
+        0.03756501525640488,
+        -2.624786376953125,
+        -0.006970740854740143,
+        2.70641827583313,
+        0.5357617139816284,
+        0.5776113830506802,
+        0.14311927556991577,
+        0.06594834476709366,
+        -0.12737004458904266,
+        -2.649333953857422,
+        0.0199836865067482,
+        2.7148895263671875,
+        0.7832885384559631,
+        0.5775947589427233
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-12-b": {
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "near": 43,
+    "release": 46,
+    "frames": [
+      {
+        "event": 40,
+        "step": 8329,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8329,
+          "sim_time": 33.31600158242509,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 112,
+            "sim_step": 8329,
+            "sim_time": 33.31600158242509,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000040.npz",
+        "sha": "6ea7a3bd4f4b8c80e6573f0ffebbf3dddcadb2c84d069e9ff7e6f981e56d4f73"
+      },
+      {
+        "event": 41,
+        "step": 8419,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8419,
+          "sim_time": 33.67600159952417,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 90,
+            "sim_step": 8419,
+            "sim_time": 33.67600159952417,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000041.npz",
+        "sha": "3cb201b3988d7916851f75c82884bc6504eaea8d7cceb314d126d4b3c91753d1"
+      },
+      {
+        "event": 42,
+        "step": 8595,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8595,
+          "sim_time": 34.380001632962376,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 176,
+            "sim_step": 8595,
+            "sim_time": 34.380001632962376,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000042.npz",
+        "sha": "c970f15b341a8721798de37d461b7550d7b77fe89e5dafff50d061fa125985ce"
+      },
+      {
+        "event": 43,
+        "step": 8776,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8776,
+          "sim_time": 35.10400166735053,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 181,
+            "sim_step": 8776,
+            "sim_time": 35.10400166735053,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000043.npz",
+        "sha": "07d3f4cb6729b3ec4c478fdee5d2e36f136807336af2d96b2a367dc0133ff5fb"
+      },
+      {
+        "event": 44,
+        "step": 8879,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8879,
+          "sim_time": 35.51600168691948,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 103,
+            "sim_step": 8879,
+            "sim_time": 35.51600168691948,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000044.npz",
+        "sha": "4d79e6ae29475d371b6cf7773574d9c57680cb3ffb8ea6e537dd3fb044a5fa69"
+      },
+      {
+        "event": 45,
+        "step": 9058,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9058,
+          "sim_time": 36.232001720927656,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 179,
+            "sim_step": 9058,
+            "sim_time": 36.232001720927656,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000045.npz",
+        "sha": "6a27f0811926cd40ce0d47f228cdecd6147721c0a3938f71731b113c70a5263b"
+      },
+      {
+        "event": 46,
+        "step": 9240,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9240,
+          "sim_time": 36.9600017555058,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776120349764824,
+              "arm_1": 0.5776113830506802,
+              "arm_2": 0.5775947589427233
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 182,
+            "sim_step": 9240,
+            "sim_time": 36.9600017555058,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.00852353189,
+            -0.082490728655
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-12-b/retest/decisions/decision-000046.npz",
+        "sha": "42425d9900eceb0e2517abfb2558c1e0f792da227385bc764534a7b01cfc2779"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.9599850801438405,
+      "gap_mm": 0.9479049150832308
+    },
+    "release_geometry": {
+      "xy_mm": 2.9863726207512737,
+      "gap_mm": 0.28465530136601025
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.19266711028908864,
+        0.7187365527634052,
+        0.06429090618655207,
+        -1.8018381408139479,
+        -0.07638310671584882,
+        2.5171056416467064,
+        0.7059601359008117,
+        0.5776120349764824,
+        -0.2933925986289978,
+        0.08059084415435791,
+        0.03756501525640488,
+        -2.624786376953125,
+        -0.006970740854740143,
+        2.70641827583313,
+        0.5357617139816284,
+        0.5776113830506802,
+        0.14311927556991577,
+        0.06594834476709366,
+        -0.12737004458904266,
+        -2.649333953857422,
+        0.0199836865067482,
+        2.7148895263671875,
+        0.7832885384559631,
+        0.5775947589427233,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 281,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.19266711028908864,
+        0.7187365527634052,
+        0.06429090618655207,
+        -1.8018381408139479,
+        -0.07638310671584882,
+        2.5171056416467064,
+        0.7059601359008117,
+        0.5776120349764824,
+        -0.2933925986289978,
+        0.08059084415435791,
+        0.03756501525640488,
+        -2.624786376953125,
+        -0.006970740854740143,
+        2.70641827583313,
+        0.5357617139816284,
+        0.5776113830506802,
+        0.14311927556991577,
+        0.06594834476709366,
+        -0.12737004458904266,
+        -2.649333953857422,
+        0.0199836865067482,
+        2.7148895263671875,
+        0.7832885384559631,
+        0.5775947589427233
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-4-a": {
+    "layout": "layout-32794b712f347934753bce44",
+    "near": 44,
+    "release": 47,
+    "frames": [
+      {
+        "event": 41,
+        "step": 8404,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8404,
+          "sim_time": 33.61600159667432,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 110,
+            "sim_step": 8404,
+            "sim_time": 33.61600159667432,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000041.npz",
+        "sha": "2bd632d3c59531adff7919272bb01d54fb9e3a70ec2382e4940ddeff029980b3"
+      },
+      {
+        "event": 42,
+        "step": 8505,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8505,
+          "sim_time": 34.02000161586329,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 101,
+            "sim_step": 8505,
+            "sim_time": 34.02000161586329,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000042.npz",
+        "sha": "db3c2725457246b9ed93c1d677eeff365c10759adc9312f9fe43789ca8249ec6"
+      },
+      {
+        "event": 43,
+        "step": 8646,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8646,
+          "sim_time": 34.584001642651856,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 141,
+            "sim_step": 8646,
+            "sim_time": 34.584001642651856,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000043.npz",
+        "sha": "e75d975ba4d212f2c74ace78981c82f46095267e0f8235e04197db2e367be3f6"
+      },
+      {
+        "event": 44,
+        "step": 8797,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8797,
+          "sim_time": 35.18800167134032,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 151,
+            "sim_step": 8797,
+            "sim_time": 35.18800167134032,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000044.npz",
+        "sha": "65e202fcdac0dd8c7c6169a0580f9d2435a544a990575ad9f746c6234cee1688"
+      },
+      {
+        "event": 45,
+        "step": 8901,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8901,
+          "sim_time": 35.604001691099256,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 104,
+            "sim_step": 8901,
+            "sim_time": 35.604001691099256,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000045.npz",
+        "sha": "67c0042458662284939e05c9289e13dabb2f3a8e4de4aa97503f809b339df87b"
+      },
+      {
+        "event": 46,
+        "step": 9047,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9047,
+          "sim_time": 36.18800171883777,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 146,
+            "sim_step": 9047,
+            "sim_time": 36.18800171883777,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000046.npz",
+        "sha": "be14355a8cbe9eafbd0b3b31512b9a0ac3eb023d6e450a668fb63329f9baac4d"
+      },
+      {
+        "event": 47,
+        "step": 9199,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9199,
+          "sim_time": 36.79600174771622,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 152,
+            "sim_step": 9199,
+            "sim_time": 36.79600174771622,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-a/retest/decisions/decision-000047.npz",
+        "sha": "eaa851a2685e5e615be8b71f88cc0506a31b35f8d1e3a0b89d01c5af9801c960"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.6666412307507708,
+      "gap_mm": 0.8468767578597713
+    },
+    "release_geometry": {
+      "xy_mm": 2.685329515714345,
+      "gap_mm": 0.17962532525417352
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.06712410292210742,
+        0.7425315299593944,
+        -0.057848297874331676,
+        -1.7551624578957494,
+        0.06148051105492239,
+        2.4918979311496208,
+        0.628747918548748,
+        0.5775913596153259,
+        -0.12144239246845245,
+        0.08442065864801407,
+        -0.1265772432088852,
+        -2.6225547790527344,
+        0.025136083364486694,
+        2.7059547901153564,
+        0.5150322318077087,
+        0.5776279605925083,
+        0.15307697653770447,
+        0.08733710646629333,
+        -0.1515185385942459,
+        -2.6195244789123535,
+        0.031099118292331696,
+        2.7056400775909424,
+        0.7593664526939392,
+        0.577591685578227,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 282,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.06712410292210742,
+        0.7425315299593944,
+        -0.057848297874331676,
+        -1.7551624578957494,
+        0.06148051105492239,
+        2.4918979311496208,
+        0.628747918548748,
+        0.5775913596153259,
+        -0.12144239246845245,
+        0.08442065864801407,
+        -0.1265772432088852,
+        -2.6225547790527344,
+        0.025136083364486694,
+        2.7059547901153564,
+        0.5150322318077087,
+        0.5776279605925083,
+        0.15307697653770447,
+        0.08733710646629333,
+        -0.1515185385942459,
+        -2.6195244789123535,
+        0.031099118292331696,
+        2.7056400775909424,
+        0.7593664526939392,
+        0.577591685578227
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-4-b": {
+    "layout": "layout-32794b712f347934753bce44",
+    "near": 44,
+    "release": 47,
+    "frames": [
+      {
+        "event": 41,
+        "step": 8404,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8404,
+          "sim_time": 33.61600159667432,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 110,
+            "sim_step": 8404,
+            "sim_time": 33.61600159667432,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000041.npz",
+        "sha": "2bd632d3c59531adff7919272bb01d54fb9e3a70ec2382e4940ddeff029980b3"
+      },
+      {
+        "event": 42,
+        "step": 8507,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8507,
+          "sim_time": 34.02800161624327,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 103,
+            "sim_step": 8507,
+            "sim_time": 34.02800161624327,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000042.npz",
+        "sha": "51105afaa06acad21f5f923ef2518f4721cef1e6bf159316c93fa6b57edde030"
+      },
+      {
+        "event": 43,
+        "step": 8684,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8684,
+          "sim_time": 34.73600164987147,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 177,
+            "sim_step": 8684,
+            "sim_time": 34.73600164987147,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000043.npz",
+        "sha": "bb13907c8f2dfb693f43db70318d66c9df3dc6f359a8333fe670cadc2fd92c0f"
+      },
+      {
+        "event": 44,
+        "step": 8867,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8867,
+          "sim_time": 35.4680016846396,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 8867,
+            "sim_time": 35.4680016846396,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000044.npz",
+        "sha": "f8f9d4382611ffe5e93a638d0d2f2f54db4ccd7325f9ef4054466d6137a9a9e8"
+      },
+      {
+        "event": 45,
+        "step": 8969,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8969,
+          "sim_time": 35.87600170401856,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 102,
+            "sim_step": 8969,
+            "sim_time": 35.87600170401856,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000045.npz",
+        "sha": "646fbe6175cf566e381b435a00effa95d2c39256e74a308d7359ac2ad0ef53e6"
+      },
+      {
+        "event": 46,
+        "step": 9150,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9150,
+          "sim_time": 36.60000173840672,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 181,
+            "sim_step": 9150,
+            "sim_time": 36.60000173840672,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000046.npz",
+        "sha": "2a378cb8a3004cf68effdee318247892b4e658f8669d4b8997b0bf9fb8b7bb35"
+      },
+      {
+        "event": 47,
+        "step": 9333,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9333,
+          "sim_time": 37.33200177317485,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5775913596153259,
+              "arm_1": 0.5776279605925083,
+              "arm_2": 0.577591685578227
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 9333,
+            "sim_time": 37.33200177317485,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            0.002118043681,
+            -0.07722398488
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-4-b/retest/decisions/decision-000047.npz",
+        "sha": "b0bf085d15b8c08f4d0824d7e04fd0859eece5ded32d6ab255d8ba383e942d9d"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.7739070031647577,
+      "gap_mm": 0.9000364597886445
+    },
+    "release_geometry": {
+      "xy_mm": 2.792700662914195,
+      "gap_mm": 0.24309580854608992
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.06715517878500295,
+        0.7430439161831246,
+        -0.05736125560938846,
+        -1.7534865976367138,
+        0.060986289273425615,
+        2.49119841013835,
+        0.6296851898695008,
+        0.5775913596153259,
+        -0.12144239246845245,
+        0.08442065864801407,
+        -0.1265772432088852,
+        -2.6225547790527344,
+        0.025136083364486694,
+        2.7059547901153564,
+        0.5150322318077087,
+        0.5776279605925083,
+        0.15307697653770447,
+        0.08733710646629333,
+        -0.1515185385942459,
+        -2.6195244789123535,
+        0.031099118292331696,
+        2.7056400775909424,
+        0.7593664526939392,
+        0.577591685578227,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 282,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.06715517878500295,
+        0.7430439161831246,
+        -0.05736125560938846,
+        -1.7534865976367138,
+        0.060986289273425615,
+        2.49119841013835,
+        0.6296851898695008,
+        0.5775913596153259,
+        -0.12144239246845245,
+        0.08442065864801407,
+        -0.1265772432088852,
+        -2.6225547790527344,
+        0.025136083364486694,
+        2.7059547901153564,
+        0.5150322318077087,
+        0.5776279605925083,
+        0.15307697653770447,
+        0.08733710646629333,
+        -0.1515185385942459,
+        -2.6195244789123535,
+        0.031099118292331696,
+        2.7056400775909424,
+        0.7593664526939392,
+        0.577591685578227
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-7-a": {
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "near": 43,
+    "release": 46,
+    "frames": [
+      {
+        "event": 40,
+        "step": 8350,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8350,
+          "sim_time": 33.400001586414874,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 113,
+            "sim_step": 8350,
+            "sim_time": 33.400001586414874,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000040.npz",
+        "sha": "3444afaf5ba548ef5c224bc4bd525f71ce81dcc2d917d7b3ca0496a3a3b7ecde"
+      },
+      {
+        "event": 41,
+        "step": 8448,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8448,
+          "sim_time": 33.792001605033875,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 98,
+            "sim_step": 8448,
+            "sim_time": 33.792001605033875,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000041.npz",
+        "sha": "ea30a3ecff6cd9b41f3a82530f2ab4eeb33ad91fc0b219cc61a99debe88254fa"
+      },
+      {
+        "event": 42,
+        "step": 8590,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8590,
+          "sim_time": 34.36000163201243,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 142,
+            "sim_step": 8590,
+            "sim_time": 34.36000163201243,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000042.npz",
+        "sha": "0c5daf56adf7ebbf26b1fc0f13fb97880811d3c55daa0ee612610678cec293f1"
+      },
+      {
+        "event": 43,
+        "step": 8741,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8741,
+          "sim_time": 34.96400166070089,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 151,
+            "sim_step": 8741,
+            "sim_time": 34.96400166070089,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000043.npz",
+        "sha": "f8804219fc228a60bdd13a15e2d4f30cc8ad3c84b352829141ae55462705a40b"
+      },
+      {
+        "event": 44,
+        "step": 8845,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8845,
+          "sim_time": 35.38000168045983,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 104,
+            "sim_step": 8845,
+            "sim_time": 35.38000168045983,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000044.npz",
+        "sha": "38aa8ba95467d823f78ba53b419f504b04dd51864cf15ec88d77fbc6a110de94"
+      },
+      {
+        "event": 45,
+        "step": 8992,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8992,
+          "sim_time": 35.96800170838833,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 147,
+            "sim_step": 8992,
+            "sim_time": 35.96800170838833,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000045.npz",
+        "sha": "f4ec8657dd23fd599bdbe636dca98000e5184381bb7b2d57d8695af16507dd0b"
+      },
+      {
+        "event": 46,
+        "step": 9144,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9144,
+          "sim_time": 36.57600173726678,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 152,
+            "sim_step": 9144,
+            "sim_time": 36.57600173726678,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-a/retest/decisions/decision-000046.npz",
+        "sha": "14fcc0e2154de697dae3b52183f474f65f4923ef15ffcfb22af3c183a82fea5e"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.62991571129557,
+      "gap_mm": 0.8939162269234746
+    },
+    "release_geometry": {
+      "xy_mm": 2.6694707963279045,
+      "gap_mm": 0.2221407042816148
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.07028418301558378,
+        0.7313054559686404,
+        -0.0619902382496805,
+        -1.775705280440931,
+        0.06649699102026474,
+        2.5017899312297724,
+        0.6185764855205431,
+        0.5776224657893181,
+        -0.1888294667005539,
+        0.07859879732131958,
+        -0.0565391480922699,
+        -2.6277916431427,
+        0.010738996788859367,
+        2.7073566913604736,
+        0.5304681062698364,
+        0.5776138044893742,
+        0.07906778156757355,
+        0.05805042013525963,
+        -0.08937802910804749,
+        -2.6606714725494385,
+        0.012586704455316067,
+        2.71848726272583,
+        0.7637370228767395,
+        0.5775907076895237,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 282,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.07028418301558378,
+        0.7313054559686404,
+        -0.0619902382496805,
+        -1.775705280440931,
+        0.06649699102026474,
+        2.5017899312297724,
+        0.6185764855205431,
+        0.5776224657893181,
+        -0.1888294667005539,
+        0.07859879732131958,
+        -0.0565391480922699,
+        -2.6277916431427,
+        0.010738996788859367,
+        2.7073566913604736,
+        0.5304681062698364,
+        0.5776138044893742,
+        0.07906778156757355,
+        0.05805042013525963,
+        -0.08937802910804749,
+        -2.6606714725494385,
+        0.012586704455316067,
+        2.71848726272583,
+        0.7637370228767395,
+        0.5775907076895237
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  },
+  "horizontal-7-b": {
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "near": 43,
+    "release": 46,
+    "frames": [
+      {
+        "event": 40,
+        "step": 8350,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8350,
+          "sim_time": 33.400001586414874,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 113,
+            "sim_step": 8350,
+            "sim_time": 33.400001586414874,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000040.npz",
+        "sha": "3444afaf5ba548ef5c224bc4bd525f71ce81dcc2d917d7b3ca0496a3a3b7ecde"
+      },
+      {
+        "event": 41,
+        "step": 8449,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8449,
+          "sim_time": 33.796001605223864,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 99,
+            "sim_step": 8449,
+            "sim_time": 33.796001605223864,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000041.npz",
+        "sha": "f547fb0352604c48cf331c8f826b68b5dc90eca02fa274b6eb24216a3220a224"
+      },
+      {
+        "event": 42,
+        "step": 8626,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8626,
+          "sim_time": 34.50400163885206,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 177,
+            "sim_step": 8626,
+            "sim_time": 34.50400163885206,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000042.npz",
+        "sha": "49811ea4ad8d8de51545466312c59a8171b55d401df3e6b3992366b01ba88fc3"
+      },
+      {
+        "event": 43,
+        "step": 8809,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8809,
+          "sim_time": 35.236001673620194,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 8809,
+            "sim_time": 35.236001673620194,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000043.npz",
+        "sha": "08939539b94567ebc0854577e5eb47d801ad7e4f4ed92ad69d4782bdb520f67f"
+      },
+      {
+        "event": 44,
+        "step": 8911,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 8911,
+          "sim_time": 35.644001692999154,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 102,
+            "sim_step": 8911,
+            "sim_time": 35.644001692999154,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000044.npz",
+        "sha": "3da35f566d5aeed54711dd0fc7a966d9f581ff317e5a6c0a5534df99683215d0"
+      },
+      {
+        "event": 45,
+        "step": 9092,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9092,
+          "sim_time": 36.36800172738731,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 181,
+            "sim_step": 9092,
+            "sim_time": 36.36800172738731,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000045.npz",
+        "sha": "3b9b6857f0fcfdea08c2489237481bc42479a1642334d281c82258ef90e4838c"
+      },
+      {
+        "event": 46,
+        "step": 9275,
+        "observation": {
+          "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+          "sim_step": 9275,
+          "sim_time": 37.10000176215544,
+          "physics_dt": 0.004000000189989805,
+          "contact": {
+            "states": {
+              "arm_0": "HELD",
+              "arm_1": "HELD",
+              "arm_2": "HELD"
+            },
+            "gripper_targets": {
+              "arm_0": 0.5776224657893181,
+              "arm_1": 0.5776138044893742,
+              "arm_2": 0.5775907076895237
+            },
+            "pending": null,
+            "release_adjustment": null
+          },
+          "previous_result": {
+            "accepted": true,
+            "executed_steps": 183,
+            "sim_step": 9275,
+            "sim_time": 37.10000176215544,
+            "safety_abort": false,
+            "reason": null
+          },
+          "goal_xy_m": [
+            -0.002425088489,
+            -0.081587173426
+          ]
+        },
+        "file": "/mnt/yy2607004_hs/robotwin-triarm/panda-direction-R21/horizontal-7-b/retest/decisions/decision-000046.npz",
+        "sha": "360bd4da2dc9b47f9f8dfe9949cbed5e61f65364451481c0448150c0a00b7f26"
+      }
+    ],
+    "near_geometry": {
+      "xy_mm": 2.744819460670653,
+      "gap_mm": 0.9314833581447468
+    },
+    "release_geometry": {
+      "xy_mm": 2.7621102063292993,
+      "gap_mm": 0.2757514966651442
+    },
+    "near_label": {
+      "kind": 0,
+      "continuous": [
+        -0.07042791278946421,
+        0.7330252975558001,
+        -0.061390499707495175,
+        -1.7735518228063336,
+        0.06601823402160512,
+        2.5017509056425147,
+        0.6194917657278919,
+        0.5776224657893181,
+        -0.1888294667005539,
+        0.07859879732131958,
+        -0.0565391480922699,
+        -2.6277916431427,
+        0.010738996788859367,
+        2.7073566913604736,
+        0.5304681062698364,
+        0.5776138044893742,
+        0.07906778156757355,
+        0.05805042013525963,
+        -0.08937802910804749,
+        -2.6606714725494385,
+        0.012586704455316067,
+        2.71848726272583,
+        0.7637370228767395,
+        0.5775907076895237,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "copy_pose": [
+        false,
+        true,
+        true
+      ],
+      "copy_grip": [
+        true,
+        true,
+        true
+      ],
+      "duration": 0
+    },
+    "stable_steps": 282,
+    "near_request": {
+      "kind": "move",
+      "action_type": "qpos",
+      "holding": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table"
+        },
+        {
+          "arm": "arm_1",
+          "object": "block_1"
+        },
+        {
+          "arm": "arm_2",
+          "object": "block_2"
+        }
+      ],
+      "action": [
+        -0.07042791278946421,
+        0.7330252975558001,
+        -0.061390499707495175,
+        -1.7735518228063336,
+        0.06601823402160512,
+        2.5017509056425147,
+        0.6194917657278919,
+        0.5776224657893181,
+        -0.1888294667005539,
+        0.07859879732131958,
+        -0.0565391480922699,
+        -2.6277916431427,
+        0.010738996788859367,
+        2.7073566913604736,
+        0.5304681062698364,
+        0.5776138044893742,
+        0.07906778156757355,
+        0.05805042013525963,
+        -0.08937802910804749,
+        -2.6606714725494385,
+        0.012586704455316067,
+        2.71848726272583,
+        0.7637370228767395,
+        0.5775907076895237
+      ]
+    },
+    "release_request": {
+      "kind": "contact",
+      "duration_steps": 100,
+      "requests": [
+        {
+          "arm": "arm_0",
+          "object": "block_0",
+          "support": "table",
+          "op": "begin_release"
+        }
+      ]
+    }
+  }
+}

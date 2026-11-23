@@ -1,0 +1,14 @@
+{
+  "reference": "b0e93456f475c2421674ffc09d5deab67238927adb1d1404e6f00158b627b69a",
+  "tensors": 415,
+  "all_tensors_bitwise_equal": true,
+  "steps": 800,
+  "replay_sizes": [
+    2270,
+    66,
+    52,
+    18,
+    32,
+    32
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "2026112201": {
+    "pair": {
+      "prefix_length": 33,
+      "gate": true,
+      "sim_step": 8171,
+      "physical_hash": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "tensors_history_rng_equal": true,
+      "first_difference_from_R19": 37,
+      "first_discrete_difference_from_R19": {
+        "event": 37,
+        "fields": [
+          "kind"
+        ],
+        "control": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "submitted": true,
+          "accepted": true
+        },
+        "candidate": {
+          "kind": 1,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "submitted": true,
+          "accepted": true
+        }
+      },
+      "first_discrete_difference_from_R21": {
+        "event": 38,
+        "fields": [
+          "members",
+          "submitted",
+          "accepted"
+        ],
+        "control": {
+          "kind": 6,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "submitted": false,
+          "accepted": null
+        },
+        "candidate": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "submitted": true,
+          "accepted": false
+        }
+      }
+    },
+    "versions": {
+      "R19": {
+        "requests": 45,
+        "predictions": 45,
+        "gate": true,
+        "terminal": "ValueError: Safety stop",
+        "last_event": 44,
+        "last_reason": "Support penetration",
+        "early": 0,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 12,
+        "omissions": [],
+        "e38": {
+          "event": 38,
+          "step": 8709,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 6.51890471577643,
+          "xy_mm": 21.562614124238817,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": 2.8597159385681152,
+          "move_score": 11.188681602478027
+        },
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R21": {
+        "requests": 38,
+        "predictions": 39,
+        "gate": true,
+        "terminal": "ValueError: Release requires explicit support",
+        "last_event": 38,
+        "last_reason": "ValueError: Release requires explicit support",
+        "early": 1,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 5,
+        "omissions": [],
+        "e38": {
+          "event": 38,
+          "step": 8715,
+          "kind": 6,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 1.0921230912208646,
+          "xy_mm": 2.0808232341971777,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": false,
+          "accepted": null,
+          "reason": "ValueError: Release requires explicit support",
+          "begin_score": 9.7449951171875,
+          "move_score": -2.112305164337158
+        },
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R23": {
+        "requests": 43,
+        "predictions": 43,
+        "gate": true,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 42,
+        "last_reason": "Release adjustment frame/time budget exhausted",
+        "early": 1,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 9,
+        "omissions": [],
+        "e38": {
+          "event": 38,
+          "step": 8715,
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 1.0805528925266206,
+          "xy_mm": 2.0859326326912266,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Release needs client approach: gap_m=0.0010805528925266206",
+          "begin_score": 13.272625923156738,
+          "move_score": -5.342104911804199
+        },
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      }
+    }
+  },
+  "2026112202": {
+    "pair": {
+      "prefix_length": 33,
+      "gate": true,
+      "sim_step": 8171,
+      "physical_hash": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+      "tensors_history_rng_equal": true,
+      "R21_R23_event38_same_public": true
+    },
+    "versions": {
+      "R19": {
+        "requests": 40,
+        "predictions": 40,
+        "gate": true,
+        "terminal": "ValueError: Safety stop",
+        "last_event": 39,
+        "last_reason": "Support approach too fast",
+        "early": 0,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 7,
+        "omissions": [
+          {
+            "event": 38,
+            "kind": 0,
+            "omitted": [
+              1,
+              2
+            ]
+          }
+        ],
+        "e38": {
+          "event": 38,
+          "step": 8871,
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": true,
+          "gap_mm": -0.0038446485995935475,
+          "xy_mm": 1.8329137486467515,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "begin_score": 6.200880527496338,
+          "move_score": 11.534954071044922
+        },
+        "timing": {
+          "passed": false,
+          "failures": [
+            "unclassified_query_rejection"
+          ],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R21": {
+        "requests": 40,
+        "predictions": 40,
+        "gate": true,
+        "terminal": "ValueError: Safety stop",
+        "last_event": 39,
+        "last_reason": "Support approach too fast",
+        "early": 0,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 7,
+        "omissions": [
+          {
+            "event": 38,
+            "kind": 0,
+            "omitted": [
+              1,
+              2
+            ]
+          }
+        ],
+        "e38": {
+          "event": 38,
+          "step": 8871,
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": true,
+          "gap_mm": -0.0038446485995935475,
+          "xy_mm": 1.8329137486467515,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "begin_score": 6.566903114318848,
+          "move_score": 10.936949729919434
+        },
+        "timing": {
+          "passed": false,
+          "failures": [
+            "unclassified_query_rejection"
+          ],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R23": {
+        "requests": 40,
+        "predictions": 40,
+        "gate": true,
+        "terminal": "ValueError: Safety stop",
+        "last_event": 39,
+        "last_reason": "Support approach too fast",
+        "early": 0,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 7,
+        "omissions": [
+          {
+            "event": 38,
+            "kind": 0,
+            "omitted": [
+              1,
+              2
+            ]
+          }
+        ],
+        "e38": {
+          "event": 38,
+          "step": 8871,
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": true,
+          "gap_mm": -0.0038446485995935475,
+          "xy_mm": 1.8329137486467515,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "begin_score": 7.153334140777588,
+          "move_score": 10.625656127929688
+        },
+        "timing": {
+          "passed": false,
+          "failures": [
+            "unclassified_query_rejection"
+          ],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      }
+    }
+  },
+  "2026112203": {
+    "pair": {
+      "prefix_length": 20,
+      "gate": false
+    },
+    "versions": {
+      "R19": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R21": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R23": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      }
+    }
+  },
+  "2026112204": {
+    "pair": {
+      "prefix_length": 20,
+      "gate": false
+    },
+    "versions": {
+      "R19": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R21": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      },
+      "R23": {
+        "requests": 20,
+        "predictions": 20,
+        "gate": false,
+        "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+        "last_event": 19,
+        "last_reason": null,
+        "early": null,
+        "release_accepted": null,
+        "blue_stable": false,
+        "complete": false,
+        "move_predictions": 0,
+        "omissions": [],
+        "e38": null,
+        "timing": {
+          "passed": true,
+          "failures": [],
+          "counts": {
+            "collision_rejected": 0,
+            "internal_query_timeout": 0,
+            "outer_query_overrun": 0
+          }
+        }
+      }
+    }
+  }
+}

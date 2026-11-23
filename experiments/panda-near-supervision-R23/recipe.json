@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "steps": 800,
+  "lr": 0.00025,
+  "margin": 2,
+  "anchor": 0.04,
+  "replay": [
+    12,
+    5,
+    5,
+    5,
+    8,
+    8
+  ],
+  "parent_sha": "64a513c14090aad3b5de6f67af2605225c0b6a34ac81fe8e7de9f9a1ec46b2f9",
+  "negative_sha": "be6e3d112d92ec87930ce5e6c704f8ada0402d8272e42ae5f811ba6692a760eb",
+  "first_autonomous": 33,
+  "readiness": {
+    "xy_mm_lt": 25,
+    "gap_mm_interval": [
+      -1,
+      0.3
+    ]
+  },
+  "single_arm": "arm_0",
+  "support": "table",
+  "heldout": "four original cases and two frozen R18 validation records; no model selection",
+  "boundary_pairs_per_update": 5
+}
