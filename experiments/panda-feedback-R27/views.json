@@ -1,0 +1,9242 @@
+{
+  "2201-e37__high-0-high": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006839752197266,
+      "three_vs_one": 4.781637191772461
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4681987762451172,
+      "three_vs_one": -0.16779327392578125
+    },
+    "all/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46288108825683594,
+      "three_vs_one": -0.16531944274902344
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46404075622558594,
+      "three_vs_one": -0.16458892822265625
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.007358372211456,
+      "three_vs_one": 4.781591415405273
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006428122520447,
+      "three_vs_one": 4.781949996948242
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006586849689484,
+      "three_vs_one": 4.781267166137695
+    },
+    "all/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4668693542480469,
+      "three_vs_one": -0.1685657501220703
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4680309295654297,
+      "three_vs_one": -0.16783714294433594
+    },
+    "all/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46271419525146484,
+      "three_vs_one": -0.1653614044189453
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006945371627808,
+      "three_vs_one": 4.78190803527832
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.007105350494385,
+      "three_vs_one": 4.781219482421875
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006173849105835,
+      "three_vs_one": 4.781579971313477
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4667024612426758,
+      "three_vs_one": -0.16860580444335938
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.006694972515106,
+      "three_vs_one": 4.781538009643555
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "past/head_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3319272994995117,
+      "three_vs_one": 4.801044464111328
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4672393798828125,
+      "three_vs_one": -0.1660175323486328
+    },
+    "past/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46346473693847656,
+      "three_vs_one": -0.16535377502441406
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4640645980834961,
+      "three_vs_one": -0.16457366943359375
+    },
+    "past/head_camera+left_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3294105529785156,
+      "three_vs_one": 4.79987907409668
+    },
+    "past/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.332651138305664,
+      "three_vs_one": 4.799955368041992
+    },
+    "past/head_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3322649002075195,
+      "three_vs_one": 4.8010406494140625
+    },
+    "past/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46649742126464844,
+      "three_vs_one": -0.16680335998535156
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46709728240966797,
+      "three_vs_one": -0.16603851318359375
+    },
+    "past/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46332359313964844,
+      "three_vs_one": -0.16536903381347656
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.330137252807617,
+      "three_vs_one": 4.798793792724609
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.32974910736084,
+      "three_vs_one": 4.799882888793945
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3329858779907227,
+      "three_vs_one": 4.799953460693359
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4663553237915039,
+      "three_vs_one": -0.16683006286621094
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3304738998413086,
+      "three_vs_one": 4.798795700073242
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.705527901649475,
+      "three_vs_one": 0.6138420104980469
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4651651382446289,
+      "three_vs_one": -0.1663341522216797
+    },
+    "current/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4636211395263672,
+      "three_vs_one": -0.16452789306640625
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4641866683959961,
+      "three_vs_one": -0.1645679473876953
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.703861236572266,
+      "three_vs_one": 0.6118183135986328
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.705375611782074,
+      "three_vs_one": 0.6141719818115234
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.705955982208252,
+      "three_vs_one": 0.6140651702880859
+    },
+    "current/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46457862854003906,
+      "three_vs_one": -0.16631507873535156
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46514225006103516,
+      "three_vs_one": -0.16635513305664062
+    },
+    "current/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46359825134277344,
+      "three_vs_one": -0.16454315185546875
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.7037094831466675,
+      "three_vs_one": 0.612152099609375
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.7042882442474365,
+      "three_vs_one": 0.6120376586914062
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.705803573131561,
+      "three_vs_one": 0.6143913269042969
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4645538330078125,
+      "three_vs_one": -0.16633224487304688
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.704136550426483,
+      "three_vs_one": 0.6123695373535156
+    }
+  },
+  "high-0-high__2201-e37": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797514259815216,
+      "three_vs_one": 4.330406188964844
+    },
+    "all/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4750356674194336,
+      "three_vs_one": -0.8646183013916016
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797021448612213,
+      "three_vs_one": 4.330413818359375
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797917723655701,
+      "three_vs_one": 4.330066680908203
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797768712043762,
+      "three_vs_one": 4.330783843994141
+    },
+    "all/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4711189270019531,
+      "three_vs_one": -0.861358642578125
+    },
+    "all/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47633838653564453,
+      "three_vs_one": -0.8638763427734375
+    },
+    "all/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4752073287963867,
+      "three_vs_one": -0.8646030426025391
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797424077987671,
+      "three_vs_one": 4.330072402954102
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797274589538574,
+      "three_vs_one": 4.330791473388672
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.798170328140259,
+      "three_vs_one": 4.330442428588867
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47242069244384766,
+      "three_vs_one": -0.8606128692626953
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47129154205322266,
+      "three_vs_one": -0.8613452911376953
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47650814056396484,
+      "three_vs_one": -0.8638591766357422
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.7976778745651245,
+      "three_vs_one": 4.330453872680664
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47258949279785156,
+      "three_vs_one": -0.860595703125
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797514259815216,
+      "three_vs_one": 4.330406188964844
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.3807850778102875,
+      "three_vs_one": 0.003627777099609375
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.796182096004486,
+      "three_vs_one": 4.329580307006836
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797715067863464,
+      "three_vs_one": 4.330528259277344
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797935962677002,
+      "three_vs_one": 4.330663681030273
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.380276560783386,
+      "three_vs_one": 0.0042705535888671875
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.381081134080887,
+      "three_vs_one": 0.0038700103759765625
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.381274700164795,
+      "three_vs_one": 0.00389862060546875
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.796381890773773,
+      "three_vs_one": 4.329706192016602
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.796605348587036,
+      "three_vs_one": 4.329843521118164
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.798137426376343,
+      "three_vs_one": 4.330787658691406
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.380571633577347,
+      "three_vs_one": 0.00450897216796875
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.380764335393906,
+      "three_vs_one": 0.00453948974609375
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.381566613912582,
+      "three_vs_one": 0.004138946533203125
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.796804666519165,
+      "three_vs_one": 4.329963684082031
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.381059855222702,
+      "three_vs_one": 0.0047779083251953125
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797514259815216,
+      "three_vs_one": 4.330406188964844
+    },
+    "current/head_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3983068466186523,
+      "three_vs_one": 4.120389938354492
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.798354983329773,
+      "three_vs_one": 4.33123779296875
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.7977166175842285,
+      "three_vs_one": 4.329936981201172
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.7973480224609375,
+      "three_vs_one": 4.330524444580078
+    },
+    "current/head_camera+left_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3988723754882812,
+      "three_vs_one": 4.12187385559082
+    },
+    "current/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.39772891998291,
+      "three_vs_one": 4.120134353637695
+    },
+    "current/head_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.398500442504883,
+      "three_vs_one": 4.120634078979492
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.798556625843048,
+      "three_vs_one": 4.330772399902344
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.79818594455719,
+      "three_vs_one": 4.331352233886719
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.79754900932312,
+      "three_vs_one": 4.330057144165039
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.398287773132324,
+      "three_vs_one": 4.121625900268555
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.399062156677246,
+      "three_vs_one": 4.122121810913086
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3979225158691406,
+      "three_vs_one": 4.1203765869140625
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.798387289047241,
+      "three_vs_one": 4.330890655517578
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3984813690185547,
+      "three_vs_one": 4.121870040893555
+    }
+  },
+  "2201-e37__high-7-high": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.249750137329102,
+      "three_vs_one": 6.264862060546875
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46112537384033203,
+      "three_vs_one": -0.1631908416748047
+    },
+    "all/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9319381713867188,
+      "three_vs_one": -5.284128189086914
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4595203399658203,
+      "three_vs_one": -0.16337966918945312
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.2495036125183105,
+      "three_vs_one": 6.265483856201172
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.305697202682495,
+      "three_vs_one": 1.54541015625
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.244736909866333,
+      "three_vs_one": 6.268115997314453
+    },
+    "all/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9306652545928955,
+      "three_vs_one": -5.283027648925781
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4564342498779297,
+      "three_vs_one": -0.16201210021972656
+    },
+    "all/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9333932399749756,
+      "three_vs_one": -5.277433395385742
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.306844711303711,
+      "three_vs_one": 1.5455360412597656
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.2444963455200195,
+      "three_vs_one": 6.268741607666016
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.309377431869507,
+      "three_vs_one": 1.5596542358398438
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9321303367614746,
+      "three_vs_one": -5.276334762573242
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.310527801513672,
+      "three_vs_one": 1.5597820281982422
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "past/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.336881637573242,
+      "three_vs_one": -0.6393928527832031
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4615163803100586,
+      "three_vs_one": -0.16365623474121094
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.921628952026367,
+      "three_vs_one": 3.3754138946533203
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4583883285522461,
+      "three_vs_one": -0.1586761474609375
+    },
+    "past/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.336027145385742,
+      "three_vs_one": -0.6380462646484375
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.217835187911987,
+      "three_vs_one": 11.382957458496094
+    },
+    "past/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.335683822631836,
+      "three_vs_one": -0.6288318634033203
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.924682378768921,
+      "three_vs_one": 3.376832962036133
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4556884765625,
+      "three_vs_one": -0.1577777862548828
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.9160796403884888,
+      "three_vs_one": 3.380899429321289
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.2194002866744995,
+      "three_vs_one": 11.383481979370117
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.334826469421387,
+      "three_vs_one": -0.6274871826171875
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.218659400939941,
+      "three_vs_one": 11.394437789916992
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.91913640499115,
+      "three_vs_one": 3.38232421875
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.220230221748352,
+      "three_vs_one": 11.394968032836914
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.629532814025879,
+      "three_vs_one": 4.67009162902832
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4638233184814453,
+      "three_vs_one": -0.16408348083496094
+    },
+    "current/right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.1925497055053711,
+      "three_vs_one": -9.48867416381836
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4653444290161133,
+      "three_vs_one": -0.16925811767578125
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.6297836303710938,
+      "three_vs_one": 4.670412063598633
+    },
+    "current/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.42790985107421875,
+      "three_vs_one": -4.309825897216797
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.6244874000549316,
+      "three_vs_one": 4.666296005249023
+    },
+    "current/left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.19324874877929688,
+      "three_vs_one": -9.488216400146484
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4649534225463867,
+      "three_vs_one": -0.1687946319580078
+    },
+    "current/right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.19028091430664062,
+      "three_vs_one": -9.492338180541992
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4274921417236328,
+      "three_vs_one": -4.309453964233398
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.6247377395629883,
+      "three_vs_one": 4.666616439819336
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4350404739379883,
+      "three_vs_one": -4.315717697143555
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.1909809112548828,
+      "three_vs_one": -9.491878509521484
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.43462276458740234,
+      "three_vs_one": -4.315347671508789
+    }
+  },
+  "high-7-high__2201-e37": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.78462553024292,
+      "three_vs_one": 2.3715438842773438
+    },
+    "all/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.0576188564300537,
+      "three_vs_one": -4.868289947509766
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.783743381500244,
+      "three_vs_one": 2.371784210205078
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.994129180908203,
+      "three_vs_one": 6.5449371337890625
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.780966520309448,
+      "three_vs_one": 2.356729507446289
+    },
+    "all/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.059203863143921,
+      "three_vs_one": -4.869617462158203
+    },
+    "all/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.24774932861328125,
+      "three_vs_one": -0.027124404907226562
+    },
+    "all/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.057366371154785,
+      "three_vs_one": -4.87586784362793
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.99413537979126,
+      "three_vs_one": 6.544178009033203
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.7800891399383545,
+      "three_vs_one": 2.356973648071289
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.000603675842285,
+      "three_vs_one": 6.542768478393555
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.2507352828979492,
+      "three_vs_one": -0.02837371826171875
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.0589544773101807,
+      "three_vs_one": -4.877193450927734
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.25234031677246094,
+      "three_vs_one": -0.028400421142578125
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.000609397888184,
+      "three_vs_one": 6.542011260986328
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.2553224563598633,
+      "three_vs_one": -0.029651641845703125
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.78462553024292,
+      "three_vs_one": 2.3715438842773438
+    },
+    "past/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.10230815410614,
+      "three_vs_one": -0.5427160263061523
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.784041166305542,
+      "three_vs_one": 2.372037887573242
+    },
+    "past/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.214478969573975,
+      "three_vs_one": -4.83989143371582
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.782458066940308,
+      "three_vs_one": 2.3593482971191406
+    },
+    "past/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1040722131729126,
+      "three_vs_one": -0.5433759689331055
+    },
+    "past/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.022871971130371094,
+      "three_vs_one": -3.7239341735839844
+    },
+    "past/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.0996148586273193,
+      "three_vs_one": -0.5479640960693359
+    },
+    "past/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.214714527130127,
+      "three_vs_one": -4.839919090270996
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.781879901885986,
+      "three_vs_one": 2.3598499298095703
+    },
+    "past/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.21676778793335,
+      "three_vs_one": -4.8497161865234375
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.021813392639160156,
+      "three_vs_one": -3.7242164611816406
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.101378560066223,
+      "three_vs_one": -0.5486230850219727
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.01651477813720703,
+      "three_vs_one": -3.727518081665039
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.217001438140869,
+      "three_vs_one": -4.849745750427246
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.015456199645996094,
+      "three_vs_one": -3.7278003692626953
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.78462553024292,
+      "three_vs_one": 2.3715438842773438
+    },
+    "current/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.149390935897827,
+      "three_vs_one": -6.155061721801758
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.784322261810303,
+      "three_vs_one": 2.3712844848632812
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.740800380706787,
+      "three_vs_one": 15.100469589233398
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.783132314682007,
+      "three_vs_one": 2.3689231872558594
+    },
+    "current/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.150237560272217,
+      "three_vs_one": -6.155755996704102
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.471244692802429,
+      "three_vs_one": 12.082475662231445
+    },
+    "current/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.1432719230651855,
+      "three_vs_one": -6.150596618652344
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.740234851837158,
+      "three_vs_one": 15.099998474121094
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.782832860946655,
+      "three_vs_one": 2.3686676025390625
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.742295503616333,
+      "three_vs_one": 15.10209846496582
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.470463871955872,
+      "three_vs_one": 12.08180046081543
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.144117116928101,
+      "three_vs_one": -6.1512908935546875
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.4743183851242065,
+      "three_vs_one": 12.083002090454102
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.741733312606812,
+      "three_vs_one": 15.10163688659668
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.473536849021912,
+      "three_vs_one": 12.082332611083984
+    }
+  },
+  "2201-e37__high-12-high": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -18.853426456451416,
+      "three_vs_one": 10.088266372680664
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4662809371948242,
+      "three_vs_one": -0.16378402709960938
+    },
+    "all/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9372904300689697,
+      "three_vs_one": -5.281225204467773
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.47727012634277344,
+      "three_vs_one": -0.16202735900878906
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -18.853649139404297,
+      "three_vs_one": 10.08907699584961
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.10065758228302,
+      "three_vs_one": 2.565156936645508
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -18.85810375213623,
+      "three_vs_one": 10.108821868896484
+    },
+    "all/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9381067752838135,
+      "three_vs_one": -5.280124664306641
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4793424606323242,
+      "three_vs_one": -0.1612567901611328
+    },
+    "all/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9512860774993896,
+      "three_vs_one": -5.3012847900390625
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.100303411483765,
+      "three_vs_one": 2.564352035522461
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -18.858322620391846,
+      "three_vs_one": 10.10963249206543
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.096870541572571,
+      "three_vs_one": 2.572093963623047
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.9521019458770752,
+      "three_vs_one": -5.300176620483398
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.09651792049408,
+      "three_vs_one": 2.571287155151367
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -21.750328063964844,
+      "three_vs_one": 10.612152099609375
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46707820892333984,
+      "three_vs_one": -0.16519546508789062
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.935868501663208,
+      "three_vs_one": 3.3830909729003906
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4711465835571289,
+      "three_vs_one": -0.1586761474609375
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -21.75072479248047,
+      "three_vs_one": 10.611818313598633
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.198929071426392,
+      "three_vs_one": 5.670890808105469
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -21.751051902770996,
+      "three_vs_one": 10.620010375976562
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.933010458946228,
+      "three_vs_one": 3.3818817138671875
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4740142822265625,
+      "three_vs_one": -0.15932846069335938
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.927573561668396,
+      "three_vs_one": 3.377239227294922
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.198058009147644,
+      "three_vs_one": 5.669757843017578
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -21.75144672393799,
+      "three_vs_one": 10.61968994140625
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.194870829582214,
+      "three_vs_one": 5.671756744384766
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.9247125387191772,
+      "three_vs_one": 3.376026153564453
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.19400155544281,
+      "three_vs_one": 5.670623779296875
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.035555601119995,
+      "three_vs_one": 3.479146957397461
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4634084701538086,
+      "three_vs_one": -0.1631336212158203
+    },
+    "current/right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.191925048828125,
+      "three_vs_one": -9.491561889648438
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4703359603881836,
+      "three_vs_one": -0.1678924560546875
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.035480797290802,
+      "three_vs_one": 3.4807586669921875
+    },
+    "current/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.095872402191162,
+      "three_vs_one": -6.104092597961426
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.037879943847656,
+      "three_vs_one": 3.4799861907958984
+    },
+    "current/left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.19330883026123047,
+      "three_vs_one": -9.490226745605469
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46953392028808594,
+      "three_vs_one": -0.16648101806640625
+    },
+    "current/right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.1912221908569336,
+      "three_vs_one": -9.49464225769043
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.09498929977417,
+      "three_vs_one": -6.103435516357422
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.037809431552887,
+      "three_vs_one": 3.481595993041992
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0926456451416016,
+      "three_vs_one": -6.102952003479004
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.19260501861572266,
+      "three_vs_one": -9.493307113647461
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0917644500732422,
+      "three_vs_one": -6.102291107177734
+    }
+  },
+  "high-12-high__2201-e37": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.706519246101379,
+      "three_vs_one": 2.886667251586914
+    },
+    "all/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1314754486083984,
+      "three_vs_one": -5.32078742980957
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.706779956817627,
+      "three_vs_one": 2.887378692626953
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -19.155238151550293,
+      "three_vs_one": 10.470399856567383
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.71138322353363,
+      "three_vs_one": 2.8809890747070312
+    },
+    "all/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.130556106567383,
+      "three_vs_one": -5.321779251098633
+    },
+    "all/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.0006456375122070312,
+      "three_vs_one": 0.26262474060058594
+    },
+    "all/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1176018714904785,
+      "three_vs_one": -5.301868438720703
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -19.154974937438965,
+      "three_vs_one": 10.469545364379883
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.711647152900696,
+      "three_vs_one": 2.8817005157470703
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -19.15050506591797,
+      "three_vs_one": 10.450197219848633
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.0028104782104492188,
+      "three_vs_one": 0.2617015838623047
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.116680145263672,
+      "three_vs_one": -5.302854537963867
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.010820388793945312,
+      "three_vs_one": 0.26201820373535156
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -19.150240898132324,
+      "three_vs_one": 10.449342727661133
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.012989997863769531,
+      "three_vs_one": 0.2610931396484375
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.706519246101379,
+      "three_vs_one": 2.886667251586914
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.895980715751648,
+      "three_vs_one": 1.401947021484375
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.707796096801758,
+      "three_vs_one": 2.8884963989257812
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.856632709503174,
+      "three_vs_one": 8.038898468017578
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.7086557149887085,
+      "three_vs_one": 2.8831958770751953
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.8964182138442993,
+      "three_vs_one": 1.402273178100586
+    },
+    "past/head_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.3798136711120605,
+      "three_vs_one": -5.660539627075195
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.8890538811683655,
+      "three_vs_one": 1.3898639678955078
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.857239246368408,
+      "three_vs_one": 8.040216445922852
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.709936261177063,
+      "three_vs_one": 2.885030746459961
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.867424488067627,
+      "three_vs_one": 8.034782409667969
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.3796806335449219,
+      "three_vs_one": -5.661589622497559
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.8894932866096497,
+      "three_vs_one": 1.390192985534668
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.3824419975280762,
+      "three_vs_one": -5.670182228088379
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -13.86803388595581,
+      "three_vs_one": 8.036103248596191
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.3823041915893555,
+      "three_vs_one": -5.671234130859375
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.706519246101379,
+      "three_vs_one": 2.886667251586914
+    },
+    "current/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.169573426246643,
+      "three_vs_one": -6.321746826171875
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.705504655838013,
+      "three_vs_one": 2.885549545288086
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.553728461265564,
+      "three_vs_one": 6.94013786315918
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.709245443344116,
+      "three_vs_one": 2.8844528198242188
+    },
+    "current/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.170423626899719,
+      "three_vs_one": -6.322576522827148
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.591960072517395,
+      "three_vs_one": 5.763263702392578
+    },
+    "current/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.168629884719849,
+      "three_vs_one": -6.325788497924805
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.552890181541443,
+      "three_vs_one": 6.938220977783203
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.7082284688949585,
+      "three_vs_one": 2.883331298828125
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.5546451807022095,
+      "three_vs_one": 6.937679290771484
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.5910979509353638,
+      "three_vs_one": 5.762737274169922
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 5.1694782972335815,
+      "three_vs_one": -6.32661247253418
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.597835898399353,
+      "three_vs_one": 5.767917633056641
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.5538108348846436,
+      "three_vs_one": 6.935760498046875
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.596972346305847,
+      "three_vs_one": 5.767391204833984
+    }
+  },
+  "2202-e38__native-1-release": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.764962315559387,
+      "three_vs_one": 5.149350166320801
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5394797325134277,
+      "three_vs_one": -0.2270355224609375
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.4128384739160538,
+      "three_vs_one": 2.683032989501953
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5358953475952148,
+      "three_vs_one": -0.2334308624267578
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.767980456352234,
+      "three_vs_one": 5.152777671813965
+    },
+    "all/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0526161193847656,
+      "three_vs_one": -2.546243667602539
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.76324987411499,
+      "three_vs_one": 5.151516914367676
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.41778601706028,
+      "three_vs_one": 2.689697265625
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5408306121826172,
+      "three_vs_one": -0.2244434356689453
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.4087942987680435,
+      "three_vs_one": 2.683565139770508
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0497703552246094,
+      "three_vs_one": -2.541929244995117
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.766266107559204,
+      "three_vs_one": 5.15494441986084
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0577998161315918,
+      "three_vs_one": -2.5472869873046875
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.413743034005165,
+      "three_vs_one": 2.690225601196289
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0549545288085938,
+      "three_vs_one": -2.5429763793945312
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.765032410621643,
+      "three_vs_one": 9.184701919555664
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5319185256958008,
+      "three_vs_one": -0.24262619018554688
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.29020357131958,
+      "three_vs_one": 15.752864837646484
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5359735488891602,
+      "three_vs_one": -0.23142623901367188
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.76359498500824,
+      "three_vs_one": 9.181798934936523
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -15.66067886352539,
+      "three_vs_one": 18.090845108032227
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.766959309577942,
+      "three_vs_one": 9.189277648925781
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.283996105194092,
+      "three_vs_one": 15.747138977050781
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5333452224731445,
+      "three_vs_one": -0.2380237579345703
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.291626930236816,
+      "three_vs_one": 15.757453918457031
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -15.654659271240234,
+      "three_vs_one": 18.0867862701416
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.76552164554596,
+      "three_vs_one": 9.18637466430664
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -15.661731243133545,
+      "three_vs_one": 18.093637466430664
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.285417556762695,
+      "three_vs_one": 15.751731872558594
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -15.655711650848389,
+      "three_vs_one": 18.089574813842773
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.377396106719971,
+      "three_vs_one": 5.34868049621582
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.542116641998291,
+      "three_vs_one": -0.2204418182373047
+    },
+    "current/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.009820699691772,
+      "three_vs_one": -8.589735984802246
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5344676971435547,
+      "three_vs_one": -0.2380352020263672
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.383221626281738,
+      "three_vs_one": 5.35893440246582
+    },
+    "current/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.28678822517395,
+      "three_vs_one": -3.243520736694336
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.37421178817749,
+      "three_vs_one": 5.345680236816406
+    },
+    "current/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.003464460372925,
+      "three_vs_one": -8.574040412902832
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5420384407043457,
+      "three_vs_one": -0.22244834899902344
+    },
+    "current/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.010027885437012,
+      "three_vs_one": -8.590746879577637
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.281458616256714,
+      "three_vs_one": -3.2351274490356445
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.380033016204834,
+      "three_vs_one": 5.355936050415039
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.28821325302124,
+      "three_vs_one": -3.2444562911987305
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.003673076629639,
+      "three_vs_one": -8.575055122375488
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.28288197517395,
+      "three_vs_one": -3.2360639572143555
+    }
+  },
+  "native-1-release__2202-e38": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.395885467529297,
+      "three_vs_one": -2.9921417236328125
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.5876176357269287,
+      "three_vs_one": 3.7902393341064453
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.399014949798584,
+      "three_vs_one": -2.9970359802246094
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.146475404500961,
+      "three_vs_one": 5.550365447998047
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.390383243560791,
+      "three_vs_one": -2.9911155700683594
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.5826104879379272,
+      "three_vs_one": 3.7833251953125
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.719449043273926,
+      "three_vs_one": 1.3693580627441406
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.591416835784912,
+      "three_vs_one": 3.7900390625
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.143160313367844,
+      "three_vs_one": 5.545825004577637
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.393514633178711,
+      "three_vs_one": -2.9960060119628906
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.149083584547043,
+      "three_vs_one": 5.5491533279418945
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.7143383026123047,
+      "three_vs_one": 1.3603057861328125
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.5864087343215942,
+      "three_vs_one": 3.7831249237060547
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.7183094024658203,
+      "three_vs_one": 1.3667774200439453
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.145776063203812,
+      "three_vs_one": 5.544611930847168
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.7132043838500977,
+      "three_vs_one": 1.3577327728271484
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.395885467529297,
+      "three_vs_one": -2.9921417236328125
+    },
+    "past/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.6927566528320312,
+      "three_vs_one": -1.3251171112060547
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.393341541290283,
+      "three_vs_one": -2.9891529083251953
+    },
+    "past/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.3029236793518066,
+      "three_vs_one": -3.1545848846435547
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.394655227661133,
+      "three_vs_one": -2.992238998413086
+    },
+    "past/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.6867967844009399,
+      "three_vs_one": -1.3211116790771484
+    },
+    "past/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.6162490844726562,
+      "three_vs_one": -1.5672264099121094
+    },
+    "past/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.6936346292495728,
+      "three_vs_one": -1.328531265258789
+    },
+    "past/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.299727439880371,
+      "three_vs_one": -3.1505489349365234
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.392108917236328,
+      "three_vs_one": -2.9892501831054688
+    },
+    "past/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.3029680252075195,
+      "three_vs_one": -3.1565637588500977
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.613006114959717,
+      "three_vs_one": -1.5638017654418945
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.687676191329956,
+      "three_vs_one": -1.3245258331298828
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.6160402297973633,
+      "three_vs_one": -1.5709724426269531
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.2997732162475586,
+      "three_vs_one": -3.152524948120117
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.612797260284424,
+      "three_vs_one": -1.5675468444824219
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.395885467529297,
+      "three_vs_one": -2.9921417236328125
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.396204829216003,
+      "three_vs_one": 5.582908630371094
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.4015607833862305,
+      "three_vs_one": -3.000019073486328
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.337200403213501,
+      "three_vs_one": 9.914815902709961
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.391615867614746,
+      "three_vs_one": -2.991018295288086
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.38750422000885,
+      "three_vs_one": 5.573505401611328
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -16.194063186645508,
+      "three_vs_one": 19.274192810058594
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.40158212184906,
+      "three_vs_one": 5.586313247680664
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.332293152809143,
+      "three_vs_one": 9.909610748291016
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.3972854614257812,
+      "three_vs_one": -2.998891830444336
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.34317934513092,
+      "three_vs_one": 9.919431686401367
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -16.184214115142822,
+      "three_vs_one": 19.264175415039062
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.39287793636322,
+      "three_vs_one": 5.576908111572266
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -16.20021152496338,
+      "three_vs_one": 19.27973747253418
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -6.338271737098694,
+      "three_vs_one": 9.914233207702637
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -16.190363883972168,
+      "three_vs_one": 19.269718170166016
+    }
+  },
+  "2202-e38__native-7-release": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.7977218627929688,
+      "three_vs_one": -0.4235076904296875
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.534226417541504,
+      "three_vs_one": -0.235870361328125
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3916330486536026,
+      "three_vs_one": 2.6635913848876953
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5418891906738281,
+      "three_vs_one": -0.22314071655273438
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.7973613739013672,
+      "three_vs_one": -0.42385387420654297
+    },
+    "all/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0218734741210938,
+      "three_vs_one": -3.28593111038208
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.7987122535705566,
+      "three_vs_one": -0.41376686096191406
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3918172270059586,
+      "three_vs_one": 2.6638317108154297
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.541574478149414,
+      "three_vs_one": -0.22298240661621094
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3903705030679703,
+      "three_vs_one": 2.6720523834228516
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0220527648925781,
+      "three_vs_one": -3.285916328430176
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.798351764678955,
+      "three_vs_one": -0.4141082763671875
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.0281310081481934,
+      "three_vs_one": -3.2808704376220703
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3905540853738785,
+      "three_vs_one": 2.6722755432128906
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.028313159942627,
+      "three_vs_one": -3.2808570861816406
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.1663384437561035,
+      "three_vs_one": 5.035064697265625
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5344858169555664,
+      "three_vs_one": -0.23528671264648438
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.273142337799072,
+      "three_vs_one": 15.738265991210938
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.539168357849121,
+      "three_vs_one": -0.22290420532226562
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.166377544403076,
+      "three_vs_one": 5.035799026489258
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -14.159282207489014,
+      "three_vs_one": 18.04051971435547
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.162611961364746,
+      "three_vs_one": 5.039670944213867
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.273696899414062,
+      "three_vs_one": 15.738962173461914
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5391035079956055,
+      "three_vs_one": -0.2221698760986328
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.27937126159668,
+      "three_vs_one": 15.753435134887695
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -14.159501552581787,
+      "three_vs_one": 18.041061401367188
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.162656307220459,
+      "three_vs_one": 5.040401458740234
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -14.15983247756958,
+      "three_vs_one": 18.049095153808594
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.279925346374512,
+      "three_vs_one": 15.754131317138672
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -14.16005277633667,
+      "three_vs_one": 18.04962921142578
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.022275686264038,
+      "three_vs_one": 6.383042335510254
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.534285545349121,
+      "three_vs_one": -0.23660659790039062
+    },
+    "current/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.01133680343628,
+      "three_vs_one": -8.592577934265137
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5372686386108398,
+      "three_vs_one": -0.23626136779785156
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.021942138671875,
+      "three_vs_one": 6.382729530334473
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.5732765197753906,
+      "three_vs_one": -2.681635856628418
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.018051385879517,
+      "three_vs_one": 6.379237174987793
+    },
+    "current/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.011553525924683,
+      "three_vs_one": -8.593148231506348
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5370101928710938,
+      "three_vs_one": -0.23684310913085938
+    },
+    "current/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.01051926612854,
+      "three_vs_one": -8.591070175170898
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.5730009078979492,
+      "three_vs_one": -2.6818971633911133
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.017720460891724,
+      "three_vs_one": 6.378923416137695
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.5681419372558594,
+      "three_vs_one": -2.6833267211914062
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.010737657546997,
+      "three_vs_one": -8.591644287109375
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.5678677558898926,
+      "three_vs_one": -2.683588981628418
+    }
+  },
+  "native-7-release__2202-e38": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1928858757019043,
+      "three_vs_one": -1.8676567077636719
+    },
+    "all/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.49863362312316895,
+      "three_vs_one": 2.0313034057617188
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1927905082702637,
+      "three_vs_one": -1.8676986694335938
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.2476491928100586,
+      "three_vs_one": -0.5078907012939453
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.188882827758789,
+      "three_vs_one": -1.8739690780639648
+    },
+    "all/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4988217353820801,
+      "three_vs_one": 2.031085968017578
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.40578460693359375,
+      "three_vs_one": -0.3818397521972656
+    },
+    "all/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.49789977073669434,
+      "three_vs_one": 2.0217361450195312
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.2480568885803223,
+      "three_vs_one": -0.507415771484375
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1887898445129395,
+      "three_vs_one": -1.8740129470825195
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.2466950416564941,
+      "three_vs_one": -0.5172882080078125
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.4060783386230469,
+      "three_vs_one": -0.3820037841796875
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.4980907440185547,
+      "three_vs_one": 2.021512985229492
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.39885520935058594,
+      "three_vs_one": -0.394805908203125
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.2471003532409668,
+      "three_vs_one": -0.5168094635009766
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.3991556167602539,
+      "three_vs_one": -0.3949699401855469
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1928858757019043,
+      "three_vs_one": -1.8676567077636719
+    },
+    "past/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.13373851776123047,
+      "three_vs_one": 0.9210491180419922
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.192854881286621,
+      "three_vs_one": -1.8679513931274414
+    },
+    "past/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.225048065185547,
+      "three_vs_one": -6.091980934143066
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1901683807373047,
+      "three_vs_one": -1.872335433959961
+    },
+    "past/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.13400554656982422,
+      "three_vs_one": 0.9206199645996094
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.13286876678466797,
+      "three_vs_one": -1.88507080078125
+    },
+    "past/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.13619709014892578,
+      "three_vs_one": 0.9100990295410156
+    },
+    "past/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.225085020065308,
+      "three_vs_one": -6.091926574707031
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.190138816833496,
+      "three_vs_one": -1.8726310729980469
+    },
+    "past/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.226544380187988,
+      "three_vs_one": -6.097655773162842
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.13242864608764648,
+      "three_vs_one": -1.8851938247680664
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.13646411895751953,
+      "three_vs_one": 0.9096698760986328
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.12792587280273438,
+      "three_vs_one": -1.9003057479858398
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.2265753746032715,
+      "three_vs_one": -6.097599983215332
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        false,
+        false,
+        false
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.12749242782592773,
+      "three_vs_one": -1.9004249572753906
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1928858757019043,
+      "three_vs_one": -1.8676567077636719
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.19476318359375,
+      "three_vs_one": 2.535694122314453
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1928210258483887,
+      "three_vs_one": -1.8674030303955078
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4009132385253906,
+      "three_vs_one": 4.01622200012207
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1916089057922363,
+      "three_vs_one": -1.8692998886108398
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.1950206756591797,
+      "three_vs_one": 2.536022186279297
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.820406675338745,
+      "three_vs_one": 17.04644203186035
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.2012486457824707,
+      "three_vs_one": 2.5358123779296875
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4009637832641602,
+      "three_vs_one": 4.016371726989746
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1915454864501953,
+      "three_vs_one": -1.8690471649169922
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4007303714752197,
+      "three_vs_one": 4.015326499938965
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.820629835128784,
+      "three_vs_one": 17.046825408935547
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -0.2015070915222168,
+      "three_vs_one": 2.5361461639404297
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.827067375183105,
+      "three_vs_one": 17.04994773864746
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.400782823562622,
+      "three_vs_one": 4.015474319458008
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.82729196548462,
+      "three_vs_one": 17.050329208374023
+    }
+  },
+  "2202-e38__native-10-archive-release": {
+    "all/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.0931291580200195,
+      "three_vs_one": 0.9379291534423828
+    },
+    "all/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5376577377319336,
+      "three_vs_one": -0.22887229919433594
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3709514290094376,
+      "three_vs_one": 2.6625289916992188
+    },
+    "all/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.537388801574707,
+      "three_vs_one": -0.22852706909179688
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.0965828895568848,
+      "three_vs_one": 0.9420223236083984
+    },
+    "all/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.5928432643413544,
+      "three_vs_one": -2.9913558959960938
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.086665630340576,
+      "three_vs_one": 0.9382266998291016
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3747849613428116,
+      "three_vs_one": 2.667459487915039
+    },
+    "all/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5404996871948242,
+      "three_vs_one": -0.22136688232421875
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.365258112549782,
+      "three_vs_one": 2.6647701263427734
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.5877088010311127,
+      "three_vs_one": -2.9888153076171875
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -3.090118408203125,
+      "three_vs_one": 0.9423255920410156
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.5993082225322723,
+      "three_vs_one": -2.9846057891845703
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.3690959364175797,
+      "three_vs_one": 2.6696949005126953
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.594185560941696,
+      "three_vs_one": -2.982036590576172
+    },
+    "past/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "past/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.518353700637817,
+      "three_vs_one": 0.7713775634765625
+    },
+    "past/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.533909797668457,
+      "three_vs_one": -0.23662757873535156
+    },
+    "past/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.241071224212646,
+      "three_vs_one": 15.709819793701172
+    },
+    "past/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5376605987548828,
+      "three_vs_one": -0.227783203125
+    },
+    "past/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.517169713973999,
+      "three_vs_one": 0.770233154296875
+    },
+    "past/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.131986379623413,
+      "three_vs_one": 9.383676528930664
+    },
+    "past/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.518811464309692,
+      "three_vs_one": 0.7776069641113281
+    },
+    "past/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.239697933197021,
+      "three_vs_one": 15.708703994750977
+    },
+    "past/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5370235443115234,
+      "three_vs_one": -0.22838401794433594
+    },
+    "past/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.240934371948242,
+      "three_vs_one": 15.716148376464844
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.13088345527649,
+      "three_vs_one": 9.382635116577148
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.517630338668823,
+      "three_vs_one": 0.7764625549316406
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.130813598632812,
+      "three_vs_one": 9.389062881469727
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.239553928375244,
+      "three_vs_one": 15.715028762817383
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -11.129709005355835,
+      "three_vs_one": 9.388021469116211
+    },
+    "current/original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "current/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0685577392578125,
+      "three_vs_one": 2.3435401916503906
+    },
+    "current/left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5382957458496094,
+      "three_vs_one": -0.22826766967773438
+    },
+    "current/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.008519411087036,
+      "three_vs_one": -8.587821006774902
+    },
+    "current/third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5342731475830078,
+      "three_vs_one": -0.23676681518554688
+    },
+    "current/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0722789764404297,
+      "three_vs_one": 2.349393844604492
+    },
+    "current/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.800976276397705,
+      "three_vs_one": -4.8052263259887695
+    },
+    "current/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0665373802185059,
+      "three_vs_one": 2.341846466064453
+    },
+    "current/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.005481481552124,
+      "three_vs_one": -8.580093383789062
+    },
+    "current/left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.538020133972168,
+      "three_vs_one": -0.22900772094726562
+    },
+    "current/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.009507417678833,
+      "three_vs_one": -8.587172508239746
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.8021183013916016,
+      "three_vs_one": -4.799881935119629
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.0702576637268066,
+      "three_vs_one": 2.3476905822753906
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.80613374710083,
+      "three_vs_one": -4.806912422180176
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 9.006468296051025,
+      "three_vs_one": -8.579445838928223
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.8072824478149414,
+      "three_vs_one": -4.801571846008301
+    }
+  },
+  "native-10-archive-release__2202-e38": {
+    "all/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.914690852165222,
+      "three_vs_one": -3.5048179626464844
+    },
+    "all/head_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4325562715530396,
+      "three_vs_one": 3.2397422790527344
+    },
+    "all/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.919169247150421,
+      "three_vs_one": -3.505605697631836
+    },
+    "all/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.6992626190185547,
+      "three_vs_one": 0.5893154144287109
+    },
+    "all/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.906079888343811,
+      "three_vs_one": -3.5112266540527344
+    },
+    "all/head_camera+left_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4286516904830933,
+      "three_vs_one": 3.2347869873046875
+    },
+    "all/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.556246280670166,
+      "three_vs_one": 0.9691104888916016
+    },
+    "all/head_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.438515305519104,
+      "three_vs_one": 3.2378368377685547
+    },
+    "all/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.6953506469726562,
+      "three_vs_one": 0.5846481323242188
+    },
+    "all/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.9105669260025024,
+      "three_vs_one": -3.5119991302490234
+    },
+    "all/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.705704689025879,
+      "three_vs_one": 0.5893592834472656
+    },
+    "all/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.5527920722961426,
+      "three_vs_one": 0.961944580078125
+    },
+    "all/head_camera+left_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.4346123933792114,
+      "three_vs_one": 3.232889175415039
+    },
+    "all/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.553532600402832,
+      "three_vs_one": 0.9616127014160156
+    },
+    "all/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.7017922401428223,
+      "three_vs_one": 0.5846881866455078
+    },
+    "all/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.550079822540283,
+      "three_vs_one": 0.9544467926025391
+    },
+    "past/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.914690852165222,
+      "three_vs_one": -3.5048179626464844
+    },
+    "past/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.5673032701015472,
+      "three_vs_one": -0.25829505920410156
+    },
+    "past/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.913724422454834,
+      "three_vs_one": -3.5044116973876953
+    },
+    "past/right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.052874565124512,
+      "three_vs_one": -4.452425003051758
+    },
+    "past/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.911259174346924,
+      "three_vs_one": -3.510305404663086
+    },
+    "past/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.5662657916545868,
+      "three_vs_one": -0.25732994079589844
+    },
+    "past/head_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.872341632843018,
+      "three_vs_one": -4.363043785095215
+    },
+    "past/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.5650653541088104,
+      "three_vs_one": -0.26120758056640625
+    },
+    "past/left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.052996635437012,
+      "three_vs_one": -4.451274871826172
+    },
+    "past/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.910290539264679,
+      "three_vs_one": -3.509899139404297
+    },
+    "past/right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.054650783538818,
+      "three_vs_one": -4.45378303527832
+    },
+    "past/head_camera+left_camera+right_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.873800277709961,
+      "three_vs_one": -4.362256050109863
+    },
+    "past/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.5640279948711395,
+      "three_vs_one": -0.26024818420410156
+    },
+    "past/head_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.877790927886963,
+      "three_vs_one": -4.371254920959473
+    },
+    "past/left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 6.0547709465026855,
+      "three_vs_one": -4.452619552612305
+    },
+    "past/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 4.879251003265381,
+      "three_vs_one": -4.370464324951172
+    },
+    "current/original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.914690852165222,
+      "three_vs_one": -3.5048179626464844
+    },
+    "current/head_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.400656580924988,
+      "three_vs_one": -4.137510299682617
+    },
+    "current/left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.9201332330703735,
+      "three_vs_one": -3.5060195922851562
+    },
+    "current/right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.5644850730896,
+      "three_vs_one": 8.743642807006836
+    },
+    "current/third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.9095157980918884,
+      "three_vs_one": -3.505739212036133
+    },
+    "current/head_camera+left_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.404206395149231,
+      "three_vs_one": -4.141025543212891
+    },
+    "current/head_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.006874561309814,
+      "three_vs_one": 9.058603286743164
+    },
+    "current/head_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.3962634801864624,
+      "three_vs_one": -4.137144088745117
+    },
+    "current/left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.560147047042847,
+      "three_vs_one": 8.739839553833008
+    },
+    "current/left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.9149597883224487,
+      "three_vs_one": -3.506929397583008
+    },
+    "current/right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.56981348991394,
+      "three_vs_one": 8.74685287475586
+    },
+    "current/head_camera+left_camera+right_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.002593040466309,
+      "three_vs_one": 9.053401947021484
+    },
+    "current/head_camera+left_camera+third_camera": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.3998119831085205,
+      "three_vs_one": -4.140663146972656
+    },
+    "current/head_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.011739253997803,
+      "three_vs_one": 9.061811447143555
+    },
+    "current/left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.565471410751343,
+      "three_vs_one": 8.743059158325195
+    },
+    "current/head_camera+left_camera+right_camera+third_camera": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.00745439529419,
+      "three_vs_one": 9.056621551513672
+    }
+  }
+}

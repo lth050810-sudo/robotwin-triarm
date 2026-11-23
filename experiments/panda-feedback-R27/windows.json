@@ -1,0 +1,5493 @@
+{
+  "high-0-release": {
+    "path": "panda-takeover-R26/high-0/retest",
+    "event": 44,
+    "frames": [
+      {
+        "step": 9012,
+        "time": 36.048001712188125,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 9012,
+          "sim_time": 36.048001712188125,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      },
+      {
+        "step": 9062,
+        "time": 36.248001721687615,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 9062,
+          "sim_time": 36.248001721687615,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      },
+      {
+        "step": 9112,
+        "time": 36.448001731187105,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 9112,
+          "sim_time": 36.448001731187105,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 129,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 99,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 81,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 1.8238039016723633,
+      "three_vs_one": 4.100289344787598
+    },
+    "geometry": {
+      "gap_mm": 0.21269876975571478,
+      "xy_mm": 0.13206782451833574,
+      "state": "HELD"
+    }
+  },
+  "high-0-high": {
+    "path": "panda-takeover-R26/high-0/retest",
+    "event": 37,
+    "frames": [
+      {
+        "step": 8413,
+        "time": 33.65200159838423,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 149,
+          "sim_step": 8413,
+          "sim_time": 33.65200159838423,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      },
+      {
+        "step": 8553,
+        "time": 34.212001624982804,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 140,
+          "sim_step": 8553,
+          "sim_time": 34.212001624982804,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      },
+      {
+        "step": 8682,
+        "time": 34.72800164949149,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 129,
+          "sim_step": 8682,
+          "sim_time": 34.72800164949149,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.0,
+          -0.08
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 29,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 272,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 30,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 93,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 140,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 129,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 99,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -7.797514259815216,
+      "three_vs_one": 4.330406188964844
+    },
+    "geometry": {
+      "gap_mm": 23.2475902559236,
+      "xy_mm": 6.107468427483318,
+      "state": "HELD"
+    }
+  },
+  "high-7-release": {
+    "path": "panda-takeover-R26/high-7/retest",
+    "event": 47,
+    "frames": [
+      {
+        "step": 8893,
+        "time": 35.57200168957934,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8893,
+          "sim_time": 35.57200168957934,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 8943,
+        "time": 35.77200169907883,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8943,
+          "sim_time": 35.77200169907883,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 8993,
+        "time": 35.97200170857832,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8993,
+          "sim_time": 35.97200170857832,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 161,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 144,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 119,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.902327984571457,
+      "three_vs_one": -3.961793899536133
+    },
+    "geometry": {
+      "gap_mm": 0.2139687575981597,
+      "xy_mm": 0.16511284101009405,
+      "state": "HELD"
+    }
+  },
+  "high-7-high": {
+    "path": "panda-takeover-R26/high-7/retest",
+    "event": 41,
+    "frames": [
+      {
+        "step": 8319,
+        "time": 33.27600158052519,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 169,
+          "sim_step": 8319,
+          "sim_time": 33.27600158052519,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 8480,
+        "time": 33.92000161111355,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 161,
+          "sim_step": 8480,
+          "sim_time": 33.92000161111355,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 8624,
+        "time": 34.49600163847208,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 144,
+          "sim_step": 8624,
+          "sim_time": 34.49600163847208,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 220,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 229,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 214,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 164,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 169,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 161,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 144,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 119,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -4.78462553024292,
+      "three_vs_one": 2.3715438842773438
+    },
+    "geometry": {
+      "gap_mm": 6.717976305080864,
+      "xy_mm": 21.056678568298867,
+      "state": "HELD"
+    }
+  },
+  "high-12-release": {
+    "path": "panda-takeover-R26/high-12/retest",
+    "event": 48,
+    "frames": [
+      {
+        "step": 8894,
+        "time": 35.57600168976933,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8894,
+          "sim_time": 35.57600168976933,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      },
+      {
+        "step": 8944,
+        "time": 35.77600169926882,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8944,
+          "sim_time": 35.77600169926882,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      },
+      {
+        "step": 8994,
+        "time": 35.97600170876831,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 8994,
+          "sim_time": 35.97600170876831,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 189,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 135,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 58,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.7091373205184937,
+      "three_vs_one": 1.708932876586914
+    },
+    "geometry": {
+      "gap_mm": 0.24738235530097352,
+      "xy_mm": 0.1655452333418364,
+      "state": "HELD"
+    }
+  },
+  "high-12-high": {
+    "path": "panda-takeover-R26/high-12/retest",
+    "event": 41,
+    "frames": [
+      {
+        "step": 8217,
+        "time": 32.86800156114623,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 93,
+          "sim_step": 8217,
+          "sim_time": 32.86800156114623,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      },
+      {
+        "step": 8362,
+        "time": 33.44800158869475,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 145,
+          "sim_step": 8362,
+          "sim_time": 33.44800158869475,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      },
+      {
+        "step": 8551,
+        "time": 34.204001624602824,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 189,
+          "sim_step": 8551,
+          "sim_time": 34.204001624602824,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776120349764824,
+          "arm_1": 0.5776113830506802,
+          "arm_2": 0.5775947589427233
+        },
+        "goal": [
+          -0.00852353189,
+          -0.082490728655
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 217,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 223,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 205,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 145,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 93,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 145,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 189,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 135,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -5.706519246101379,
+      "three_vs_one": 2.886667251586914
+    },
+    "geometry": {
+      "gap_mm": 19.193790945573717,
+      "xy_mm": 18.9103371296587,
+      "state": "HELD"
+    }
+  },
+  "native-1-release": {
+    "path": "panda-takeover-R26/native-1/retest",
+    "event": 44,
+    "frames": [
+      {
+        "step": 8495,
+        "time": 33.980001613963395,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8495,
+          "sim_time": 33.980001613963395,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5775963887572289,
+          "arm_1": 0.5776101723313332,
+          "arm_2": 0.5775991827249527
+        },
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ]
+      },
+      {
+        "step": 8495,
+        "time": 33.980001613963395,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8495,
+          "sim_time": 33.980001613963395,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5775963887572289,
+          "arm_1": 0.5776101723313332,
+          "arm_2": 0.5775991827249527
+        },
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ]
+      },
+      {
+        "step": 8606,
+        "time": 34.424001635052264,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 111,
+          "sim_step": 8606,
+          "sim_time": 34.424001635052264,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5775963887572289,
+          "arm_1": 0.5776101723313332,
+          "arm_2": 0.5775991827249527
+        },
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 166,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 83,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 110,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 137,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_ee",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.023725095384870665",
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 111,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.395885467529297,
+      "three_vs_one": -2.9921417236328125
+    },
+    "geometry": {
+      "gap_mm": 0.0002541849971615662,
+      "xy_mm": 10.79164894462796,
+      "state": "HELD"
+    }
+  },
+  "native-7-release": {
+    "path": "panda-takeover-R26/native-7/retest",
+    "event": 48,
+    "frames": [
+      {
+        "step": 9028,
+        "time": 36.11200171522796,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 149,
+          "sim_step": 9028,
+          "sim_time": 36.11200171522796,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 9028,
+        "time": 36.11200171522796,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 9028,
+          "sim_time": 36.11200171522796,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      },
+      {
+        "step": 9139,
+        "time": 36.55600173631683,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 111,
+          "sim_step": 9139,
+          "sim_time": 36.55600173631683,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776224657893181,
+          "arm_1": 0.5776138044893742,
+          "arm_2": 0.5775907076895237
+        },
+        "goal": [
+          -0.002425088489,
+          -0.081587173426
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 115,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 164,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.01326252962404395",
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.01326252962404395",
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 119,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.035081936491187626",
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 111,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 2.1928858757019043,
+      "three_vs_one": -1.8676567077636719
+    },
+    "geometry": {
+      "gap_mm": -0.0011074391659260385,
+      "xy_mm": 8.230015569101349,
+      "state": "HELD"
+    }
+  },
+  "native-10-archive-release": {
+    "path": "panda-takeover-R26/native-10-archive/retest",
+    "event": 120,
+    "frames": [
+      {
+        "step": 13375,
+        "time": 53.500002541113645,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 13375,
+          "sim_time": 53.500002541113645,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776216275990009,
+          "arm_1": 0.5775874946266413,
+          "arm_2": 0.5776267033070326
+        },
+        "goal": [
+          0.00068472435,
+          -0.078358262731
+        ]
+      },
+      {
+        "step": 13375,
+        "time": 53.500002541113645,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 13375,
+          "sim_time": 53.500002541113645,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776216275990009,
+          "arm_1": 0.5775874946266413,
+          "arm_2": 0.5776267033070326
+        },
+        "goal": [
+          0.00068472435,
+          -0.078358262731
+        ]
+      },
+      {
+        "step": 13486,
+        "time": 53.94400256220251,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 111,
+          "sim_step": 13486,
+          "sim_time": 53.94400256220251,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776216275990009,
+          "arm_1": 0.5775874946266413,
+          "arm_2": 0.5776267033070326
+        },
+        "goal": [
+          0.00068472435,
+          -0.078358262731
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 112,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 101,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 113,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 338,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 114,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 218,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 115,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 202,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 116,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 196,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 117,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 118,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.020808571032248424",
+        "detail": null
+      },
+      {
+        "event": 119,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 111,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 120,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": true,
+        "steps": 100,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 3.914690852165222,
+      "three_vs_one": -3.5048179626464844
+    },
+    "geometry": {
+      "gap_mm": 0.22273237351333464,
+      "xy_mm": 11.9534080740194,
+      "state": "HELD"
+    }
+  },
+  "2201-e37": {
+    "path": "panda-takeover-R26/R26-2026112201/retest",
+    "event": 37,
+    "frames": [
+      {
+        "step": 8404,
+        "time": 33.61600159667432,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 144,
+          "sim_step": 8404,
+          "sim_time": 33.61600159667432,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8512,
+        "time": 34.04800161719322,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 108,
+          "sim_step": 8512,
+          "sim_time": 34.04800161719322,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8601,
+        "time": 34.404001634102315,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 89,
+          "sim_step": 8601,
+          "sim_time": 34.404001634102315,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 29,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 272,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 30,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 144,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 108,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.007309277905151235",
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.46421051025390625,
+      "three_vs_one": -0.1645488739013672
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 7.309277905151235,
+      "xy_mm": 16.893222298341264,
+      "ready": false,
+      "step": 8601
+    }
+  },
+  "2201-e38": {
+    "path": "panda-takeover-R26/R26-2026112201/retest",
+    "event": 38,
+    "frames": [
+      {
+        "step": 8512,
+        "time": 34.04800161719322,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 108,
+          "sim_step": 8512,
+          "sim_time": 34.04800161719322,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8601,
+        "time": 34.404001634102315,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 89,
+          "sim_step": 8601,
+          "sim_time": 34.404001634102315,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8601,
+        "time": 34.404001634102315,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8601,
+          "sim_time": 34.404001634102315,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 30,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 144,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 108,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.007309277905151235",
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 112,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.2632617950439453,
+      "three_vs_one": 7.4658660888671875
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 7.309277905151235,
+      "xy_mm": 16.893222298341264,
+      "ready": false,
+      "step": 8601
+    }
+  },
+  "2201-e39": {
+    "path": "panda-takeover-R26/R26-2026112201/retest",
+    "event": 39,
+    "frames": [
+      {
+        "step": 8601,
+        "time": 34.404001634102315,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 89,
+          "sim_step": 8601,
+          "sim_time": 34.404001634102315,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8601,
+        "time": 34.404001634102315,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8601,
+          "sim_time": 34.404001634102315,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      },
+      {
+        "step": 8713,
+        "time": 34.85200165538117,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 112,
+          "sim_step": 8713,
+          "sim_time": 34.85200165538117,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          0.004,
+          -0.083
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 144,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 108,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 89,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.007309277905151235",
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 112,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "WORLD_UNVERIFIED",
+        "detail": "Support penetration"
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -8.813092947006226,
+      "three_vs_one": 7.7663116455078125
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 1.24980702763422,
+      "xy_mm": 6.076112889833511,
+      "ready": false,
+      "step": 8713
+    }
+  },
+  "2202-e35": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 35,
+    "frames": [
+      {
+        "step": 8171,
+        "time": 32.6840015524067,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 353,
+          "sim_step": 8171,
+          "sim_time": 32.6840015524067,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8267,
+        "time": 33.06800157064572,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 96,
+          "sim_step": 8267,
+          "sim_time": 33.06800157064572,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8419,
+        "time": 33.67600159952417,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 152,
+          "sim_step": 8419,
+          "sim_time": 33.67600159952417,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 27,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 159,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 28,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 140,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 29,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 272,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 30,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 152,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 110,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -10.568715572357178,
+      "three_vs_one": 2.2037105560302734
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 31.783818630501614,
+      "xy_mm": 5.22479837947339,
+      "ready": false,
+      "step": 8419
+    }
+  },
+  "2202-e38": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 38,
+    "frames": [
+      {
+        "step": 8529,
+        "time": 34.11600162042305,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 110,
+          "sim_step": 8529,
+          "sim_time": 34.11600162042305,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8706,
+        "time": 34.824001654051244,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 177,
+          "sim_step": 8706,
+          "sim_time": 34.824001654051244,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 165,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 30,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 149,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 152,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 110,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 177,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 165,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.5345458984375,
+      "three_vs_one": -0.23602867126464844
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": -0.0038446485995935475,
+      "xy_mm": 1.8329137486467515,
+      "ready": true,
+      "step": 8871
+    }
+  },
+  "2202-e39": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 39,
+    "frames": [
+      {
+        "step": 8706,
+        "time": 34.824001654051244,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 177,
+          "sim_step": 8706,
+          "sim_time": 34.824001654051244,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 165,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 31,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 122,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 152,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 110,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 177,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 165,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_ee",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 1,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -2.6399927139282227,
+      "three_vs_one": -0.2140350341796875
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": -0.0038446485995935475,
+      "xy_mm": 1.8329137486467515,
+      "ready": true,
+      "step": 8871
+    }
+  },
+  "2202-e40": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 40,
+    "frames": [
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 165,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 8871,
+        "time": 35.48400168539956,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 8871,
+          "sim_time": 35.48400168539956,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 32,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 353,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 33,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 34,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 152,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 35,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 110,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 36,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 177,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 37,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 165,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 38,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      },
+      {
+        "event": 39,
+        "kind": "move_ee",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Move must identify every held object",
+        "detail": null
+      },
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 286,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.6347088813781738,
+      "three_vs_one": 1.6782760620117188
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": -0.0038446485995935475,
+      "xy_mm": 1.8329137486467515,
+      "ready": true,
+      "step": 8871
+    }
+  },
+  "2202-e48": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 48,
+    "frames": [
+      {
+        "step": 9853,
+        "time": 39.41200187196955,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 107,
+          "sim_step": 9853,
+          "sim_time": 39.41200187196955,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 9949,
+        "time": 39.79600189020857,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 96,
+          "sim_step": 9949,
+          "sim_time": 39.79600189020857,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 115,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 40,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 286,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 248,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 193,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 98,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 107,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 115,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.031301245852373594",
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 0.25244712829589844,
+      "three_vs_one": -0.0947265625
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 31.301245852373594,
+      "xy_mm": 36.84848140439793,
+      "ready": false,
+      "step": 10064
+    }
+  },
+  "2202-e49": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 49,
+    "frames": [
+      {
+        "step": 9949,
+        "time": 39.79600189020857,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 96,
+          "sim_step": 9949,
+          "sim_time": 39.79600189020857,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 115,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 41,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 248,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 193,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 98,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 107,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 115,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.031301245852373594",
+        "detail": null
+      },
+      {
+        "event": 49,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 118,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -15.30571249127388,
+      "three_vs_one": 8.992759704589844
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 31.301245852373594,
+      "xy_mm": 36.84848140439793,
+      "ready": false,
+      "step": 10064
+    }
+  },
+  "2202-e50": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 50,
+    "frames": [
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 115,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10182,
+        "time": 40.7280019344762,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 118,
+          "sim_step": 10182,
+          "sim_time": 40.7280019344762,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 42,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 248,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 193,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 98,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 107,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 115,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.031301245852373594",
+        "detail": null
+      },
+      {
+        "event": 49,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 118,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 50,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": -1.9164280891418457,
+      "three_vs_one": 1.7682075500488281
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 1.0553509602323485,
+      "xy_mm": 6.539158268109383,
+      "ready": false,
+      "step": 10182
+    }
+  },
+  "2202-e51": {
+    "path": "panda-takeover-R26/R26-2026112202/retest",
+    "event": 51,
+    "frames": [
+      {
+        "step": 10064,
+        "time": 40.2560019120574,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": false,
+          "executed_steps": 0,
+          "sim_step": 10064,
+          "sim_time": 40.2560019120574,
+          "safety_abort": false,
+          "reason": {
+            "code": "request_rejected"
+          }
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10182,
+        "time": 40.7280019344762,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 118,
+          "sim_step": 10182,
+          "sim_time": 40.7280019344762,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      },
+      {
+        "step": 10232,
+        "time": 40.92800194397569,
+        "states": {
+          "arm_0": "HELD",
+          "arm_1": "HELD",
+          "arm_2": "HELD"
+        },
+        "pending": null,
+        "feedback": {
+          "accepted": true,
+          "executed_steps": 50,
+          "sim_step": 10232,
+          "sim_time": 40.92800194397569,
+          "safety_abort": false,
+          "reason": null
+        },
+        "gripper_targets": {
+          "arm_0": 0.5776100791990757,
+          "arm_1": 0.5775710102170706,
+          "arm_2": 0.5776121746748686
+        },
+        "goal": [
+          -0.004,
+          -0.077
+        ]
+      }
+    ],
+    "requests": [
+      {
+        "event": 43,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 193,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 44,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 98,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 45,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 107,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 46,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 96,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 47,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 115,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 48,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.031301245852373594",
+        "detail": null
+      },
+      {
+        "event": 49,
+        "kind": "move_ee",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 118,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 50,
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "supports": [
+          "table",
+          null,
+          null
+        ],
+        "accepted": true,
+        "steps": 50,
+        "reason": null,
+        "detail": null
+      },
+      {
+        "event": 51,
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "supports": [
+          "table"
+        ],
+        "accepted": false,
+        "steps": 0,
+        "reason": "Release needs client approach: gap_m=0.0010049360361881199",
+        "detail": null
+      }
+    ],
+    "original": {
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "ticks": 100,
+      "release_vs_best_move": 14.791327476501465,
+      "three_vs_one": -5.698217391967773
+    },
+    "online_max_errors": {
+      "kind": 0.0,
+      "members": 0.0,
+      "support": 0.0,
+      "history": 0.0
+    },
+    "geometry": {
+      "gap_mm": 1.0049360361881199,
+      "xy_mm": 6.070853899172482,
+      "ready": false,
+      "step": 10232
+    }
+  }
+}

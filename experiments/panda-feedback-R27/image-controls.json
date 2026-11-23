@@ -1,0 +1,2634 @@
+{
+  "raw_swaps": {
+    "head_camera": {
+      "high-0-release": {
+        "source_sha256": [
+          "e32c5ce8cd5262ee0437aad02cc280768944a60a30b4b774781855c3e890006c",
+          "652572c2ac600fe9ff936970b71813d5b32b282a29de5ba9bc7bdba6a8fbd501",
+          "809fa7e3a6ab57ae1fd39f9989b58d52bff44cb8e55eac9c03e94e315c1a32ef"
+        ],
+        "feature_diff": 3.4200305938720703,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 16.261768341064453,
+          "three_vs_one": -7.976367950439453
+        }
+      },
+      "high-0-high": {
+        "source_sha256": [
+          "6f588a9bc8b7560f7c2ec2ef7226b80a426f367afc37506999c35ca60679b805",
+          "26d88a3cb95ed536a61cef5fb0beba480b8bc354e068be21643f4dc243e81c8f",
+          "a60e32fe9b961c0f05590beb10f24da0520ef2dd1ee15b8897381af7289fcb24"
+        ],
+        "feature_diff": 7.0767598152160645,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -10.923085570335388,
+          "three_vs_one": 8.078231811523438
+        }
+      },
+      "high-7-release": {
+        "source_sha256": [
+          "30f0293a58a5e74c33ab5f2fbcf5b95dd4d49a8b342bde6d1ee0770a26e1f786",
+          "20161e1405655391ef2bf814ad8ec9e20f4e00a6f1a3616a24002533101b1818",
+          "4ec299188261e38bce5767e1a95ce21ffebc52e6fa6d52e7a0d4258c4f7e3bc3"
+        ],
+        "feature_diff": 6.218858242034912,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -10.31372082233429,
+          "three_vs_one": 8.442817687988281
+        }
+      },
+      "high-7-high": {
+        "source_sha256": [
+          "9fe0a0ef1cec3578e7b57b03c330f0f8554ff286bbe0c26b49c8131e1b47e657",
+          "cec64a2b5c212e633f3d49b84cecb671916f05d3044030e9f907b59b1cbb18d2",
+          "88b63b4ddc465e409fc100c1565981feda7f1cb296fa62442f158ada1622cc22"
+        ],
+        "feature_diff": 4.995563507080078,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -10.375904202461243,
+          "three_vs_one": 9.529107093811035
+        }
+      },
+      "high-12-release": {
+        "source_sha256": [
+          "df879986b7e09a41623837083d6d08ea78ddb202d1dfcf0842ed381532987b3f",
+          "a7d506baa0a66c77a10f1f10aeaf10fcafc5df3cc1c54b02de0ab9e6623c54e0",
+          "db067997d3566f5798b45185b09555d16846c623f75241f3b9e122191591927a"
+        ],
+        "feature_diff": 1.5448508262634277,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -3.2837395668029785,
+          "three_vs_one": 2.4180660247802734
+        }
+      },
+      "high-12-high": {
+        "source_sha256": [
+          "a3f1209b5ea6879d4514363aab418ef8c479d3bbbe4730184b83ef6493fe78d3",
+          "05c4a318a3dd05295debf7f6baea63e2080ae5ab14fd6e822331331889e5e309",
+          "87e1d21d88c6eabf3c0712653d08f8c2f2224b630eb798a7bb665c92c0f1d042"
+        ],
+        "feature_diff": 7.033484935760498,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -8.095827341079712,
+          "three_vs_one": 7.631477355957031
+        }
+      },
+      "native-1-release": {
+        "source_sha256": [
+          "c47f1a3590a3a3151b9f2a88f10c43cbef8aaef7781e35f73869f0ff6be1830a",
+          "c47f1a3590a3a3151b9f2a88f10c43cbef8aaef7781e35f73869f0ff6be1830a",
+          "01d61269d7907cd7c0474a82d6f0abb51a01cf3ee11b7301904fe9e12ad27ba7"
+        ],
+        "feature_diff": 4.548921585083008,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -4.377396106719971,
+          "three_vs_one": 5.34868049621582
+        }
+      },
+      "native-7-release": {
+        "source_sha256": [
+          "56aab32f6b56d6a9741cb28fa7b8bf182ea82eb1e41e9032e0dd7cdeba453c01",
+          "56aab32f6b56d6a9741cb28fa7b8bf182ea82eb1e41e9032e0dd7cdeba453c01",
+          "f77beda6ef870625d8cb1edf30b06fa9e4c262d8d89498a96372b13d6cfe1dd2"
+        ],
+        "feature_diff": 7.119512557983398,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            false,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -8.022275686264038,
+          "three_vs_one": 6.383042335510254
+        }
+      },
+      "native-10-archive-release": {
+        "source_sha256": [
+          "5ab8f84a0436373e6f5d2b6cf84196eeb1306b113f5d5e493560ce33c8c70862",
+          "5ab8f84a0436373e6f5d2b6cf84196eeb1306b113f5d5e493560ce33c8c70862",
+          "aff399f6acfd486f6bec1f30ae45b37b6ed2e4caf29fbd9ae6920abdf9ca26f7"
+        ],
+        "feature_diff": 2.7546751499176025,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.0685577392578125,
+          "three_vs_one": 2.3435401916503906
+        }
+      },
+      "2201-e37": {
+        "source_sha256": [
+          "1dd52bc54e3f3566bef6e7e0f36ae253b65a5ecba17d7b9133ebfaa21061309a",
+          "6cfdf006c32e15a3d120082a4eee8a11390e1378e02fd70776385265519a69e5",
+          "80d48752e4c4679cc6303500d94baee2bb6e554c02855cdece95e3fef17d0e95"
+        ],
+        "feature_diff": 4.2641496658325195,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 2.7405948638916016,
+          "three_vs_one": 2.888174057006836
+        }
+      },
+      "2201-e38": {
+        "source_sha256": [
+          "6cfdf006c32e15a3d120082a4eee8a11390e1378e02fd70776385265519a69e5",
+          "80d48752e4c4679cc6303500d94baee2bb6e554c02855cdece95e3fef17d0e95",
+          "80d48752e4c4679cc6303500d94baee2bb6e554c02855cdece95e3fef17d0e95"
+        ],
+        "feature_diff": 4.2641496658325195,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 2.7405948638916016,
+          "three_vs_one": 2.888174057006836
+        }
+      },
+      "2201-e39": {
+        "source_sha256": [
+          "80d48752e4c4679cc6303500d94baee2bb6e554c02855cdece95e3fef17d0e95",
+          "80d48752e4c4679cc6303500d94baee2bb6e554c02855cdece95e3fef17d0e95",
+          "b5f68f9817f912f2fbd6038a0a969a1ccf2b66167fe690745f6aa10635209ebb"
+        ],
+        "feature_diff": 4.293595790863037,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -4.364572048187256,
+          "three_vs_one": 3.827214241027832
+        }
+      },
+      "2202-e35": {
+        "source_sha256": [
+          "6e2dd75363c3e0d6852d270dcfaa23109354708ff25476fe10f5d1bbc5254ce2",
+          "80eb03cfc360a200389c1e0561695b16b01356d77279de5e1fdf1c6247018538",
+          "cc49a9ed8ed7484977711d8e56e36d52d07bb5aaebbad2b32381c2e4ab925ab5"
+        ],
+        "feature_diff": 6.992502689361572,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -15.15246307849884,
+          "three_vs_one": 10.811644554138184
+        }
+      },
+      "2202-e38": {
+        "source_sha256": [
+          "01d1f36250f268c421476db3c664c4e7a373c50cfa33a03595c110a0d5d8f09b",
+          "6de456c8fdcaa45adb6e68b36302a6bb3b4323e60d78f7334d0c2c3c459774c4",
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e39": {
+        "source_sha256": [
+          "6de456c8fdcaa45adb6e68b36302a6bb3b4323e60d78f7334d0c2c3c459774c4",
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241",
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e40": {
+        "source_sha256": [
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241",
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241",
+          "cb03b0605e5334af0099e32bcc08391d0188bdb3c6ed70a9467814b6d6cde241"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e48": {
+        "source_sha256": [
+          "5b00e1857da35a40847b53e64b8fba658cc07ae68e9736a8b3b8cbe0e59d71c1",
+          "14568f3f41712162250b35c9bd18a7e8379fa767a25c9e9583497cc65bb937b3",
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2"
+        ],
+        "feature_diff": 6.303407192230225,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -7.514174222946167,
+          "three_vs_one": 6.998785018920898
+        }
+      },
+      "2202-e49": {
+        "source_sha256": [
+          "14568f3f41712162250b35c9bd18a7e8379fa767a25c9e9583497cc65bb937b3",
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2",
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2"
+        ],
+        "feature_diff": 6.303407192230225,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -7.514174222946167,
+          "three_vs_one": 6.998785018920898
+        }
+      },
+      "2202-e50": {
+        "source_sha256": [
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2",
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2",
+          "5e0b866d8058c7ad7861dd718804436c6e1b92a000fc560c2fc5be684873e093"
+        ],
+        "feature_diff": 1.618638038635254,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -2.6559982299804688,
+          "three_vs_one": 2.253206253051758
+        }
+      },
+      "2202-e51": {
+        "source_sha256": [
+          "57665206501e912b16f6f9fd29d8673304fb2c480b5159a55cf2b946f67b5fb2",
+          "5e0b866d8058c7ad7861dd718804436c6e1b92a000fc560c2fc5be684873e093",
+          "9c693381ac46bb2a8c41bfa1255e1477a1504fb3a290258d4ec31251c30b011a"
+        ],
+        "feature_diff": 6.194239139556885,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 15.87798285484314,
+          "three_vs_one": -6.062688827514648
+        }
+      }
+    },
+    "left_camera": {
+      "high-0-release": {
+        "source_sha256": [
+          "53b2b47ffaedb8ecabeb65b418076fed1e7b69a68cbe6436c4bff0b4b0ef75e4",
+          "174cb5d6ce5039d54f1f23dcfa56cb9697d791140ac877bbb849acffce042052",
+          "c80a7db6a5f8a845ed7c56000a53666ea45006417ecfbf2139be0be888cd158e"
+        ],
+        "feature_diff": 0.0042285919189453125,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5358638763427734,
+          "three_vs_one": -0.2331981658935547
+        }
+      },
+      "high-0-high": {
+        "source_sha256": [
+          "043b0201769323cfc1607f28a09174a4108f6fa61f11fb8fd0223646a25054f6",
+          "318f241876b49e0b3ec172133dfec44f8af9c878089bd7d25486ac4941d57f78",
+          "846eb766fdf2380ba3da899efe24c38987acfb3ac5288266f2aa434821893adb"
+        ],
+        "feature_diff": 0.005814075469970703,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.53662109375,
+          "three_vs_one": -0.23165130615234375
+        }
+      },
+      "high-7-release": {
+        "source_sha256": [
+          "bb8803701b232baaf7343bb0c721d2b1641d222952f0ccddc472ab06117d4928",
+          "ab4166140957fcc1abf4564a93b8d88846f423370e0f20ffe1d4b8315064b559",
+          "1771ea5de13a7de8bfbccb38cd77e1ce3ddf79a370670e7dfdd28303524a1d54"
+        ],
+        "feature_diff": 0.006876945495605469,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5368738174438477,
+          "three_vs_one": -0.2311115264892578
+        }
+      },
+      "high-7-high": {
+        "source_sha256": [
+          "997b11965eb9e195f1a27e46645af12acf9c42420b9167f77f27684d5f61ebae",
+          "25c49920d313c53b3f8433aa9e206eb4edf23c0bbf421478eb1a60b4b45259cf",
+          "2e481b7d3ee7bb8a03647d6add193a6e6bff14c64b8f78d13a6da673b267bc89"
+        ],
+        "feature_diff": 0.01575946807861328,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.540046215057373,
+          "three_vs_one": -0.22438621520996094
+        }
+      },
+      "high-12-release": {
+        "source_sha256": [
+          "342d83f6128384e2a12972347fe11fb4fb8c72756e10eeee313b34a0fafeb29e",
+          "95718032f7507c470629a6e33cf1b02020a8615e45072d32881a32b2b31aefa4",
+          "f07fe1740c4798e2df9c39bd9f594e0489701d8a197a9bf37fa62356c688940a"
+        ],
+        "feature_diff": 0.012178421020507812,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.53904390335083,
+          "three_vs_one": -0.2264575958251953
+        }
+      },
+      "high-12-high": {
+        "source_sha256": [
+          "a38c56f6495bba34e5a7c86de9f5a29e01447551ae82e5cac8fe5eafd36adcb3",
+          "259022bf04ac755128faef236744d7180d699c6209b69dab4cd58ae2ae5448d0",
+          "12a6452ffaf5a0fef4365ea625b721f1ef3ba344305f9dc6af788e743aa119e1"
+        ],
+        "feature_diff": 0.018445968627929688,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5412335395812988,
+          "three_vs_one": -0.22193527221679688
+        }
+      },
+      "native-1-release": {
+        "source_sha256": [
+          "453665297c5e66be38d287deecaefc9346d53f22fd14206e22c2c19b72e2b8a4",
+          "453665297c5e66be38d287deecaefc9346d53f22fd14206e22c2c19b72e2b8a4",
+          "3248fc1bcfd718edebf028e9d62422a922586bd6db674cc329577ee0fea0d430"
+        ],
+        "feature_diff": 0.019898176193237305,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.542116641998291,
+          "three_vs_one": -0.2204418182373047
+        }
+      },
+      "native-7-release": {
+        "source_sha256": [
+          "7ba940f23bbeeedcc655362c54bcfeaab13f22a6b946528b881dd3563b72ca63",
+          "7ba940f23bbeeedcc655362c54bcfeaab13f22a6b946528b881dd3563b72ca63",
+          "7575229514ad6aaf220e4bf7bce28b355124e431c23e15237fb5c7e4e80b28bf"
+        ],
+        "feature_diff": 0.0013802051544189453,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.534285545349121,
+          "three_vs_one": -0.23660659790039062
+        }
+      },
+      "native-10-archive-release": {
+        "source_sha256": [
+          "b76bf29d85df5a7b4a969a13739ba8c25864efb40500ad929c8e458ad9593253",
+          "b76bf29d85df5a7b4a969a13739ba8c25864efb40500ad929c8e458ad9593253",
+          "d3466c7f8adb206d849c8767b9d7ea389f73102730bbc3ae586d79808f89b95d"
+        ],
+        "feature_diff": 0.013663530349731445,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5382957458496094,
+          "three_vs_one": -0.22826766967773438
+        }
+      },
+      "2201-e37": {
+        "source_sha256": [
+          "a705547c59ed22d857b751dbcc3e3085a489761700b775dac38cf9c7f1c96ff2",
+          "5232de0736eb8749d496d50590e691d6dd03fb2731efd085ead0ec02c9a859f8",
+          "3684594c154a2a94fc811b7aee6e3241d82c2e86e0ce36f1de98b60d9f914573"
+        ],
+        "feature_diff": 0.013019561767578125,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5392794609069824,
+          "three_vs_one": -0.2259960174560547
+        }
+      },
+      "2201-e38": {
+        "source_sha256": [
+          "5232de0736eb8749d496d50590e691d6dd03fb2731efd085ead0ec02c9a859f8",
+          "3684594c154a2a94fc811b7aee6e3241d82c2e86e0ce36f1de98b60d9f914573",
+          "3684594c154a2a94fc811b7aee6e3241d82c2e86e0ce36f1de98b60d9f914573"
+        ],
+        "feature_diff": 0.013019561767578125,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5392794609069824,
+          "three_vs_one": -0.2259960174560547
+        }
+      },
+      "2201-e39": {
+        "source_sha256": [
+          "3684594c154a2a94fc811b7aee6e3241d82c2e86e0ce36f1de98b60d9f914573",
+          "3684594c154a2a94fc811b7aee6e3241d82c2e86e0ce36f1de98b60d9f914573",
+          "913df22b236d1f73574df5c4d7cb9bba18fc7f27ac29db49d6981a9700a38ada"
+        ],
+        "feature_diff": 0.008437156677246094,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5374755859375,
+          "three_vs_one": -0.2298583984375
+        }
+      },
+      "2202-e35": {
+        "source_sha256": [
+          "3c7ef296963b7d5e5dd5bcf26347dd41cc3aba4c126c8a66ec91cfa5eec82028",
+          "46af068229ef87e392682394ef5226ed0e0c06e07ef98fe2dfdaca4c8e987038",
+          "4ab250bd168f83079119a3e770c9285b8daf0f0a42610a1283ba2db3093eadeb"
+        ],
+        "feature_diff": 0.00765228271484375,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5369539260864258,
+          "three_vs_one": -0.2310028076171875
+        }
+      },
+      "2202-e38": {
+        "source_sha256": [
+          "cd5c399a5bfab596e8e082045ffcf1bfd46af4805a7886a04c7e2434f82d28d4",
+          "b2bee687f9f0d0287e118308988e540d9a41dbfeca4f0aaa890eb70033571c5a",
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e39": {
+        "source_sha256": [
+          "b2bee687f9f0d0287e118308988e540d9a41dbfeca4f0aaa890eb70033571c5a",
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72",
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e40": {
+        "source_sha256": [
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72",
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72",
+          "f8b0428dd8a212cfb0a83adabfa26aea82f38b0b2858fcda46e5745634dcad72"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e48": {
+        "source_sha256": [
+          "25e70fae02a7f44055459ea8f1cd49b3f46f1df239992893b4e20ca746ea8ae9",
+          "f02eb142ab19d1e1fa66e05f863b29d009b71ad25e7406eb2e41c60bda182b16",
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040"
+        ],
+        "feature_diff": 0.0024302005767822266,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5353202819824219,
+          "three_vs_one": -0.2343158721923828
+        }
+      },
+      "2202-e49": {
+        "source_sha256": [
+          "f02eb142ab19d1e1fa66e05f863b29d009b71ad25e7406eb2e41c60bda182b16",
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040",
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040"
+        ],
+        "feature_diff": 0.0024302005767822266,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5353202819824219,
+          "three_vs_one": -0.2343158721923828
+        }
+      },
+      "2202-e50": {
+        "source_sha256": [
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040",
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040",
+          "e8d1b9a097bacf196d4d5290a0abba6e317003c8c4a569e887f7cedf22295bf8"
+        ],
+        "feature_diff": 0.010556697845458984,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.539116382598877,
+          "three_vs_one": -0.22620201110839844
+        }
+      },
+      "2202-e51": {
+        "source_sha256": [
+          "715a78c8ee3d0282cfe20f32ade78d860740f59460d82af7aa1defbc54be3040",
+          "e8d1b9a097bacf196d4d5290a0abba6e317003c8c4a569e887f7cedf22295bf8",
+          "e2cd020e1267b29b276b897dfa73f655c5486537bc2e7799cee40e5e5ee63ee2"
+        ],
+        "feature_diff": 0.006834268569946289,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5374040603637695,
+          "three_vs_one": -0.22986602783203125
+        }
+      }
+    },
+    "right_camera": {
+      "high-0-release": {
+        "source_sha256": [
+          "89127793fa14d2b787a9bb2c64eab5bd5598290bd0589b5cf6f1b6727828da77",
+          "7f76850537de2a2ea149b3a7f9cc67dcb7608c4acc8b9da17c0dc23ec5d55baf",
+          "6a7166bf349334c48ee593f958bbb1177f920b092b42c6cc6ea46f13ee9a95b2"
+        ],
+        "feature_diff": 0.0019481182098388672,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.533951759338379,
+          "three_vs_one": -0.23747825622558594
+        }
+      },
+      "high-0-high": {
+        "source_sha256": [
+          "80fb9e735b136611250f14920d705406c45de3e8a4b5365d9e6f0f60b093b9a0",
+          "22be0140105faaa7e04f3de8334c29e0eabafad681c4e8f316bd91af2a7f78fe",
+          "7d3f3c0253b9a735987a2c153c1d96467c59f02e9672431c07e32279b7a5790d"
+        ],
+        "feature_diff": 0.0024404525756835938,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5344963073730469,
+          "three_vs_one": -0.23639678955078125
+        }
+      },
+      "high-7-release": {
+        "source_sha256": [
+          "2148c04456fdf0abc9a157004fe79bb15bfaf221377c7121d8d723f0a759fa76",
+          "d15f209fb29edf5cd61f905a455cf9d5d69748f2a8c9f445d8c67ac3a605c19c",
+          "514fe9034b034ace04870135b77688d5c8fadf21e845978b91a10cece54bd292"
+        ],
+        "feature_diff": 11.156790733337402,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.011640548706055,
+          "three_vs_one": -8.593326568603516
+        }
+      },
+      "high-7-high": {
+        "source_sha256": [
+          "63f1d361ab42bcd38b8e957477f3befdb290f8df7cc1754ac5a6ef860ad8809a",
+          "1923c3265b57727901e966cf363323dea22031e1db3c9e1671b64693cb12e907",
+          "3da176b0334d41d87c3064f51d9a8438c7e39a1932438ff5ec4882d7e683d1eb"
+        ],
+        "feature_diff": 11.154951095581055,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.011274099349976,
+          "three_vs_one": -8.592147827148438
+        }
+      },
+      "high-12-release": {
+        "source_sha256": [
+          "f6979dd5da5fc7f24bb9588d79ad82836679e230d58d052efd7bb0b5109586e2",
+          "11614b0594c303ee3b9127a856db5e931bb9ed712b953bcc5aa46dbed0673fdb",
+          "1501c77d7714f4bf57fb5852a6b8690a835136a0cdc2fcabe66fb1a3e6a97b01"
+        ],
+        "feature_diff": 11.163081169128418,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.011588096618652,
+          "three_vs_one": -8.592501640319824
+        }
+      },
+      "high-12-high": {
+        "source_sha256": [
+          "7b5e5251c01476348f722fdd2b0b4ee3a1b10ae6a127f765a6856dcd050da8a5",
+          "c5ba4d7f607ebd67b84e0f4fe90d7fc61d637f89fb67eea2fb398af1488784e7",
+          "471f31cd15bdce7ae8ad10cf1dc88eb50fa84b92f500666467938d9d2659c0ce"
+        ],
+        "feature_diff": 11.162755966186523,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.011623620986938,
+          "three_vs_one": -8.59269905090332
+        }
+      },
+      "native-1-release": {
+        "source_sha256": [
+          "46c20cc6e9de639c6c26f8310f8ea03798a2727d471847543a8d49aa2d45d270",
+          "46c20cc6e9de639c6c26f8310f8ea03798a2727d471847543a8d49aa2d45d270",
+          "635114c830de5d4f35ec2ff73faaedbb247a62722439a2736f73849a876bef9b"
+        ],
+        "feature_diff": 11.151168823242188,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.009820699691772,
+          "three_vs_one": -8.589735984802246
+        }
+      },
+      "native-7-release": {
+        "source_sha256": [
+          "bab2570a3561891f043695639614d18fc83db911b080be146fcc5c8da8993336",
+          "bab2570a3561891f043695639614d18fc83db911b080be146fcc5c8da8993336",
+          "5746fce531525e5181e4b3a40cebeec2219bef28918b51a49029404d0c9dc4d3"
+        ],
+        "feature_diff": 11.155268669128418,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.01133680343628,
+          "three_vs_one": -8.592577934265137
+        }
+      },
+      "native-10-archive-release": {
+        "source_sha256": [
+          "13d726a15bfa86014a5dff1f397b3f8a57beaf065577ad30fd3dd4f45ca7f43e",
+          "13d726a15bfa86014a5dff1f397b3f8a57beaf065577ad30fd3dd4f45ca7f43e",
+          "cd0ec11e4d0371007034ad7487afa63a4d2f5644927303322c158de50fc5d77c"
+        ],
+        "feature_diff": 11.133118629455566,
+        "score": {
+          "kind": 6,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": 9.008519411087036,
+          "three_vs_one": -8.587821006774902
+        }
+      },
+      "2201-e37": {
+        "source_sha256": [
+          "dce736c082aa5aeff0a62b4193885dc0c592305da6f810ae96f088445a0f1de0",
+          "a5f137b32cc623ec70c363dfaf4ce970822f2c3c259087d7a27ce20ed28abd30",
+          "8f3e06f3926a15ffb0e3cf54a50ce5164da2f9916e236227eae5a4bd07893206"
+        ],
+        "feature_diff": 0.001219630241394043,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5346708297729492,
+          "three_vs_one": -0.2361736297607422
+        }
+      },
+      "2201-e38": {
+        "source_sha256": [
+          "a5f137b32cc623ec70c363dfaf4ce970822f2c3c259087d7a27ce20ed28abd30",
+          "8f3e06f3926a15ffb0e3cf54a50ce5164da2f9916e236227eae5a4bd07893206",
+          "8f3e06f3926a15ffb0e3cf54a50ce5164da2f9916e236227eae5a4bd07893206"
+        ],
+        "feature_diff": 0.001219630241394043,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5346708297729492,
+          "three_vs_one": -0.2361736297607422
+        }
+      },
+      "2201-e39": {
+        "source_sha256": [
+          "8f3e06f3926a15ffb0e3cf54a50ce5164da2f9916e236227eae5a4bd07893206",
+          "8f3e06f3926a15ffb0e3cf54a50ce5164da2f9916e236227eae5a4bd07893206",
+          "31dbfab608c334be445a01c6be80eb174f3d134dbdded6a81a13a1a2d9213a4a"
+        ],
+        "feature_diff": 0.0027866363525390625,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5340099334716797,
+          "three_vs_one": -0.23752212524414062
+        }
+      },
+      "2202-e35": {
+        "source_sha256": [
+          "789193eae6208cf8bc3b5c7df95910d2800c65719ddae24d32262ceb359c3026",
+          "2eca87162452fc70c4773cf9b7ca8ca8b199b08d8fd3eeb86368428b28a5405f",
+          "07b94e3520ad1dbab742ced94049a212db614ec8a7a5c04bb61d6105850739bc"
+        ],
+        "feature_diff": 0.0016422271728515625,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5348033905029297,
+          "three_vs_one": -0.23566246032714844
+        }
+      },
+      "2202-e38": {
+        "source_sha256": [
+          "1333bd8915386896a24d5706c88ae82ef0c5e55a18bd018849cd2de11a5ec1a7",
+          "05b0d823d2c52cbf764c2f4933ffa32dfa723c9ee6841b42b7a88258c2e35485",
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e39": {
+        "source_sha256": [
+          "05b0d823d2c52cbf764c2f4933ffa32dfa723c9ee6841b42b7a88258c2e35485",
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263",
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e40": {
+        "source_sha256": [
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263",
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263",
+          "47bc7a106840a9ce946836306f5a67bf41158d845da9345e769e39647fff2263"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e48": {
+        "source_sha256": [
+          "d888634ac5d7cad53d00635bdd6dc4bad741f62be9616a8ee0edffd34483071d",
+          "d1c048c02a0c19dc8c38e014f84d03e3a6d4918caee6f74673d2e5cd3d88eeb2",
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63"
+        ],
+        "feature_diff": 0.0016728639602661133,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5351953506469727,
+          "three_vs_one": -0.2355213165283203
+        }
+      },
+      "2202-e49": {
+        "source_sha256": [
+          "d1c048c02a0c19dc8c38e014f84d03e3a6d4918caee6f74673d2e5cd3d88eeb2",
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63",
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63"
+        ],
+        "feature_diff": 0.0016728639602661133,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5351953506469727,
+          "three_vs_one": -0.2355213165283203
+        }
+      },
+      "2202-e50": {
+        "source_sha256": [
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63",
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63",
+          "7713ae0f2fa8d9ef4a48eadf50a462a73843470a904c1e2932aaa93c78900bb1"
+        ],
+        "feature_diff": 0.0010923966765403748,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5341453552246094,
+          "three_vs_one": -0.2373027801513672
+        }
+      },
+      "2202-e51": {
+        "source_sha256": [
+          "09ec023ad446c676ffd338efc8a75070ecc488d9bf9a9e77e19e2487ef934a63",
+          "7713ae0f2fa8d9ef4a48eadf50a462a73843470a904c1e2932aaa93c78900bb1",
+          "a1fcdbc7565c45678995ce4669ac843e92755d03bb88971966fb9b5be0c6fe19"
+        ],
+        "feature_diff": 0.0019860267639160156,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5344581604003906,
+          "three_vs_one": -0.23691940307617188
+        }
+      }
+    },
+    "third_camera": {
+      "high-0-release": {
+        "source_sha256": [
+          "1480270cb8c14ef774be594f58da338321f9e790e36fc9bf00dde0cff5584f0b",
+          "fd2000e70858d139d875a1c05eef4973822e06050c2a4d98d93814829799f570",
+          "12c0a80a32a6948a809dcb9b57457ca88253e1be8e934bfbaff168890d495217"
+        ],
+        "feature_diff": 0.0008347034454345703,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.534316062927246,
+          "three_vs_one": -0.23628997802734375
+        }
+      },
+      "high-0-high": {
+        "source_sha256": [
+          "a4a0f35e26380f2bf696594a11b139dd4b4cd40e3740988ec14e5dd02f9c2355",
+          "431d837b03736bfdd4327afd03923c57bc0467cdd7608f3032712c6d2bb5f753",
+          "d7118a18b546fd83371a0dd9b8b4ee0ff915e21fc76c732927e11b302abefaf7"
+        ],
+        "feature_diff": 0.0005757808685302734,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.534428596496582,
+          "three_vs_one": -0.23646926879882812
+        }
+      },
+      "high-7-release": {
+        "source_sha256": [
+          "a3142d6c8f8418d8ac800672a54532f23e694a5e9f7793d359cebe4685384949",
+          "1469431bc6334b108d60ed8ca8715de95e3c8e6d741cec2882d46eb9b7640800",
+          "60a9616b13ccacb612c44a58998b606a0f6a3ec8b17176f9c8fc12b618a7e519"
+        ],
+        "feature_diff": 0.004528522491455078,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5372648239135742,
+          "three_vs_one": -0.23698806762695312
+        }
+      },
+      "high-7-high": {
+        "source_sha256": [
+          "9cdb71742beb5a3fc30d2d831b4837c000d309b08fcb1daaa7965f52a38da767",
+          "a4f811bb099a85d3657c1a6813517b9abbfd8c3fc192125d1f0e82b9280e8519",
+          "5435acbe1441385232b4a40223506bc6c9c80ba8ba30d878d5e970b547c782b5"
+        ],
+        "feature_diff": 0.005677461624145508,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.537053108215332,
+          "three_vs_one": -0.23634910583496094
+        }
+      },
+      "high-12-release": {
+        "source_sha256": [
+          "4377df737d9d5ce822112c4e629b9fd6186a9fdbe0b43fdf9b8b45f051467ced",
+          "350888255d6b9ccf8c60fa851a55996a7cd4e57acd0e8d8303590a9ebdc156d2",
+          "7f7d11e95caf01b46e7e2cfb755620b6a9529197976bc74b2945c5f2afceaf53"
+        ],
+        "feature_diff": 0.01705312728881836,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.533473014831543,
+          "three_vs_one": -0.24354934692382812
+        }
+      },
+      "high-12-high": {
+        "source_sha256": [
+          "149004f1d18bd74652b80ab8b7bfefa76a5481e5e917e927e3fd6ed4bc5f7328",
+          "83d790d452f521daf3580b2050f9dd5069bf147977e1ec83674c964e3c137f56",
+          "06a78ad9752d1b82ee77d01f711262fa1aa1d1cdd66060a50990b6a1bfe8de3a"
+        ],
+        "feature_diff": 0.01752758026123047,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5332832336425781,
+          "three_vs_one": -0.24328231811523438
+        }
+      },
+      "native-1-release": {
+        "source_sha256": [
+          "073aa40362752d87eb5783862ca6c99f515cd9fd326a4ca559d42cf3d4491b7c",
+          "073aa40362752d87eb5783862ca6c99f515cd9fd326a4ca559d42cf3d4491b7c",
+          "07e4015a595344f9576f12a27e1301425b2e574c329994f5f4597c6659fd32e1"
+        ],
+        "feature_diff": 0.001643441617488861,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5344676971435547,
+          "three_vs_one": -0.2380352020263672
+        }
+      },
+      "native-7-release": {
+        "source_sha256": [
+          "c5aa05618595babfa8cab7831535b403f3ab3ac4f0749ec882dbebac5c02d75f",
+          "c5aa05618595babfa8cab7831535b403f3ab3ac4f0749ec882dbebac5c02d75f",
+          "2d9af59b65efda4260757a40a179db3c35aca8b93ec6de66b140bf650fc3db92"
+        ],
+        "feature_diff": 0.005997180938720703,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5372686386108398,
+          "three_vs_one": -0.23626136779785156
+        }
+      },
+      "native-10-archive-release": {
+        "source_sha256": [
+          "dc3040f84123469b5c9f6bd5dca8055ecfa08a7d4f5dead672cee662f7e78fd3",
+          "dc3040f84123469b5c9f6bd5dca8055ecfa08a7d4f5dead672cee662f7e78fd3",
+          "0e2e42d1d262d80712450525db6cda0a174fbf2465f8db3f3ae86577d31a5566"
+        ],
+        "feature_diff": 0.010564327239990234,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5342731475830078,
+          "three_vs_one": -0.23676681518554688
+        }
+      },
+      "2201-e37": {
+        "source_sha256": [
+          "b55c9bbd8599bdb0d80f39a3d2173fd81ce7cf9b3e65f9424bcabeab6dacfa92",
+          "b795ec6ad67c7e2db37b6ca65f7f96e8b8e46a561a2b0886a9f756c41212f269",
+          "0512e0eb76a0ee48f33f053a899a3f0c2b34dc8080144ce67eaef02c3905ee57"
+        ],
+        "feature_diff": 0.0006070137023925781,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.535141944885254,
+          "three_vs_one": -0.2358989715576172
+        }
+      },
+      "2201-e38": {
+        "source_sha256": [
+          "b795ec6ad67c7e2db37b6ca65f7f96e8b8e46a561a2b0886a9f756c41212f269",
+          "0512e0eb76a0ee48f33f053a899a3f0c2b34dc8080144ce67eaef02c3905ee57",
+          "0512e0eb76a0ee48f33f053a899a3f0c2b34dc8080144ce67eaef02c3905ee57"
+        ],
+        "feature_diff": 0.0006070137023925781,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.535141944885254,
+          "three_vs_one": -0.2358989715576172
+        }
+      },
+      "2201-e39": {
+        "source_sha256": [
+          "0512e0eb76a0ee48f33f053a899a3f0c2b34dc8080144ce67eaef02c3905ee57",
+          "0512e0eb76a0ee48f33f053a899a3f0c2b34dc8080144ce67eaef02c3905ee57",
+          "fae874376acd8e5d72307826a414f3a59448292e0dd4aa500d053f1575ce50bf"
+        ],
+        "feature_diff": 0.001020193099975586,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.534560203552246,
+          "three_vs_one": -0.23534393310546875
+        }
+      },
+      "2202-e35": {
+        "source_sha256": [
+          "e7fc5ee8a4e1db0fb8366bc535b7cdf2fffe88f5a3c05c0359d82f48fa3aefab",
+          "54f13002bcff4ff6958b376dcae88ce565fd62c0a28767b35f47c306f5ecdd6a",
+          "f0cdde03179459ff6a4b127877e733d376c25d79bddf1fdcb9b3348823b2cbff"
+        ],
+        "feature_diff": 0.0004677101969718933,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5343694686889648,
+          "three_vs_one": -0.23564720153808594
+        }
+      },
+      "2202-e38": {
+        "source_sha256": [
+          "442bb5b116225bd427c5de0d67943df698338b1e896437618b280d2724169323",
+          "cc76319b926eebe4ca73e8af449fcb6a0c8abbe2b7f6b1bdb6247f851a47f6bf",
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e39": {
+        "source_sha256": [
+          "cc76319b926eebe4ca73e8af449fcb6a0c8abbe2b7f6b1bdb6247f851a47f6bf",
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859",
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e40": {
+        "source_sha256": [
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859",
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859",
+          "489fd5c4746907c51fe97bfe7822c3306e8cc5942beb8ddf156711e069ae4859"
+        ],
+        "feature_diff": 0.0,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345458984375,
+          "three_vs_one": -0.23602867126464844
+        }
+      },
+      "2202-e48": {
+        "source_sha256": [
+          "a6bcff7d867ee986482b5bc95c5a33256c1b1d57496a5c950aa21a6289b1f978",
+          "4c728343f071e0a1de0f7b288080af753205e63b43b689e01c363355d49b1391",
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4"
+        ],
+        "feature_diff": 0.0013303756713867188,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5347137451171875,
+          "three_vs_one": -0.23659896850585938
+        }
+      },
+      "2202-e49": {
+        "source_sha256": [
+          "4c728343f071e0a1de0f7b288080af753205e63b43b689e01c363355d49b1391",
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4",
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4"
+        ],
+        "feature_diff": 0.0013303756713867188,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5347137451171875,
+          "three_vs_one": -0.23659896850585938
+        }
+      },
+      "2202-e50": {
+        "source_sha256": [
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4",
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4",
+          "10182b2d17af79b199edc40f37d5b10f92e4c284b162820129626073414b32e0"
+        ],
+        "feature_diff": 0.0007352828979492188,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5342578887939453,
+          "three_vs_one": -0.2361583709716797
+        }
+      },
+      "2202-e51": {
+        "source_sha256": [
+          "fb6346bd371561bf36de222d774063d9d376a233849b4eadf3de9916d60768a4",
+          "10182b2d17af79b199edc40f37d5b10f92e4c284b162820129626073414b32e0",
+          "947a73834cf252e6c29984d582eb1c3b0053cea2e7dafd91b0f84d12b85d9966"
+        ],
+        "feature_diff": 0.0004439353942871094,
+        "score": {
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "release_vs_best_move": -1.5345144271850586,
+          "three_vs_one": -0.23607254028320312
+        }
+      }
+    }
+  },
+  "repetition": {
+    "high-0-release": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -0.19899272918701172,
+        "three_vs_one": 4.738781929016113
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 1.2281928062438965,
+        "three_vs_one": 2.9716196060180664
+      },
+      "past_images_equal": false
+    },
+    "high-0-high": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -3.077139735221863,
+        "three_vs_one": 3.592926025390625
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -9.651851773262024,
+        "three_vs_one": 5.663922309875488
+      },
+      "past_images_equal": false
+    },
+    "high-7-release": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 4.639405369758606,
+        "three_vs_one": -5.140717506408691
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 5.0239222049713135,
+        "three_vs_one": -4.7112345695495605
+      },
+      "past_images_equal": false
+    },
+    "high-7-high": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -0.8006916046142578,
+        "three_vs_one": 0.8400516510009766
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -14.170737862586975,
+        "three_vs_one": 12.379810333251953
+      },
+      "past_images_equal": false
+    },
+    "high-12-release": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -1.667872667312622,
+        "three_vs_one": 1.8661956787109375
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -2.117173910140991,
+        "three_vs_one": 2.433605194091797
+      },
+      "past_images_equal": false
+    },
+    "high-12-high": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -4.242272853851318,
+        "three_vs_one": 3.4513721466064453
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -6.849999561905861,
+        "three_vs_one": 5.922971725463867
+      },
+      "past_images_equal": false
+    },
+    "native-1-release": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 2.395885467529297,
+        "three_vs_one": -2.9921417236328125
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 2.395885467529297,
+        "three_vs_one": -2.9921417236328125
+      },
+      "past_images_equal": true
+    },
+    "native-7-release": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 2.1928858757019043,
+        "three_vs_one": -1.8676567077636719
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 2.1928858757019043,
+        "three_vs_one": -1.8676567077636719
+      },
+      "past_images_equal": true
+    },
+    "native-10-archive-release": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 3.914690852165222,
+        "three_vs_one": -3.5048179626464844
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 3.914690852165222,
+        "three_vs_one": -3.5048179626464844
+      },
+      "past_images_equal": true
+    },
+    "2201-e37": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 0.3375282287597656,
+        "three_vs_one": 1.8164081573486328
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -2.2891926765441895,
+        "three_vs_one": 6.781776428222656
+      },
+      "past_images_equal": false
+    },
+    "2201-e38": {
+      "first_equals_middle": {
+        "kind": 1,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -10.369297623634338,
+        "three_vs_one": 10.77199935913086
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 1.6916089057922363,
+        "three_vs_one": 2.387798309326172
+      },
+      "past_images_equal": false
+    },
+    "2201-e39": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -8.813092947006226,
+        "three_vs_one": 7.7663116455078125
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -8.813092947006226,
+        "three_vs_one": 7.7663116455078125
+      },
+      "past_images_equal": true
+    },
+    "2202-e35": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -7.947159647941589,
+        "three_vs_one": 8.066261291503906
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -12.901513814926147,
+        "three_vs_one": 9.680540084838867
+      },
+      "past_images_equal": false
+    },
+    "2202-e38": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -2.4542360305786133,
+        "three_vs_one": -2.8918514251708984
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -6.224682569503784,
+        "three_vs_one": 0.40825462341308594
+      },
+      "past_images_equal": false
+    },
+    "2202-e39": {
+      "first_equals_middle": {
+        "kind": 1,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -4.814262866973877,
+        "three_vs_one": 1.055908203125
+      },
+      "middle_equals_first": {
+        "kind": 1,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -4.198818683624268,
+        "three_vs_one": 0.0186767578125
+      },
+      "past_images_equal": false
+    },
+    "2202-e40": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -1.6347088813781738,
+        "three_vs_one": 1.6782760620117188
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -1.6347088813781738,
+        "three_vs_one": 1.6782760620117188
+      },
+      "past_images_equal": true
+    },
+    "2202-e48": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -9.010846376419067,
+        "three_vs_one": 10.752511978149414
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -2.0054690837860107,
+        "three_vs_one": -0.7089481353759766
+      },
+      "past_images_equal": false
+    },
+    "2202-e49": {
+      "first_equals_middle": {
+        "kind": 1,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -12.011781215667725,
+        "three_vs_one": 4.794748306274414
+      },
+      "middle_equals_first": {
+        "kind": 1,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -10.728126287460327,
+        "three_vs_one": 13.098550796508789
+      },
+      "past_images_equal": false
+    },
+    "2202-e50": {
+      "first_equals_middle": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -1.9164280891418457,
+        "three_vs_one": 1.7682075500488281
+      },
+      "middle_equals_first": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": -1.9164280891418457,
+        "three_vs_one": 1.7682075500488281
+      },
+      "past_images_equal": true
+    },
+    "2202-e51": {
+      "first_equals_middle": {
+        "kind": 6,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 6.193406581878662,
+        "three_vs_one": 2.210855484008789
+      },
+      "middle_equals_first": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_vs_best_move": 14.217836856842041,
+        "three_vs_one": -2.053129196166992
+      },
+      "past_images_equal": false
+    }
+  }
+}
