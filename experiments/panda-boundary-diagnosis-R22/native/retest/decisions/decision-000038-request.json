@@ -1,0 +1,35 @@
+{
+  "observation": {
+    "instruction": "Stack blue, then red, then green at the specified world XY; return all arms home.",
+    "sim_step": 8715,
+    "sim_time": 34.86000165576115,
+    "physics_dt": 0.004000000189989805,
+    "contact": {
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "gripper_targets": {
+        "arm_0": 0.5776100791990757,
+        "arm_1": 0.5775710102170706,
+        "arm_2": 0.5776121746748686
+      },
+      "pending": null,
+      "release_adjustment": null
+    },
+    "previous_result": {
+      "accepted": true,
+      "executed_steps": 114,
+      "sim_step": 8715,
+      "sim_time": 34.86000165576115,
+      "safety_abort": false,
+      "reason": null
+    },
+    "goal_xy_m": [
+      0.004,
+      -0.083
+    ]
+  },
+  "captured_before_decode": true
+}

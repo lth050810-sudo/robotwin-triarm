@@ -1,0 +1,4610 @@
+{
+  "2201-R21__horizontal-1-a": {
+    "red_pixel_fraction": 0.13319010416666666,
+    "xor_fraction": 0.006184895833333333,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.474411010742188,
+        "release_ee": 6.412530958652496,
+        "three_one": -17.386592864990234,
+        "ee_q": 13.06188052892685,
+        "raw_support": [
+          21.12820053100586,
+          -41.03736877441406,
+          -51.30231857299805
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.473190307617188,
+        "release_ee": 6.414627194404602,
+        "three_one": -17.392189025878906,
+        "ee_q": 13.058562159538269,
+        "raw_support": [
+          21.125986099243164,
+          -41.0385856628418,
+          -51.311527252197266
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.873491287231445,
+        "release_ee": 8.056035280227661,
+        "three_one": 0.8251514434814453,
+        "ee_q": 3.817456007003784,
+        "raw_support": [
+          25.892919540405273,
+          -60.61214065551758,
+          -44.899906158447266
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.864843368530273,
+        "release_ee": 7.976515889167786,
+        "three_one": 0.8649730682373047,
+        "ee_q": 3.888327956199646,
+        "raw_support": [
+          25.872303009033203,
+          -60.551578521728516,
+          -44.8763313293457
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.48284339904785,
+        "release_ee": 6.404142498970032,
+        "three_one": -17.37697410583496,
+        "ee_q": 13.078700423240662,
+        "raw_support": [
+          21.130109786987305,
+          -41.038368225097656,
+          -51.28539276123047
+        ]
+      }
+    }
+  },
+  "horizontal-1-a__2201-R21": {
+    "red_pixel_fraction": 0.13319010416666666,
+    "xor_fraction": 0.006184895833333333,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.5130462646484375,
+        "release_ee": 6.745142579078674,
+        "three_one": -2.660951614379883,
+        "ee_q": -4.232096195220947,
+        "raw_support": [
+          6.6518754959106445,
+          -10.133755683898926,
+          -48.083885192871094
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.9868736267089844,
+        "release_ee": 7.8087477684021,
+        "three_one": 3.6918163299560547,
+        "ee_q": -8.795621395111084,
+        "raw_support": [
+          19.503530502319336,
+          -15.710848808288574,
+          -40.55656433105469
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.9901530742645264,
+        "release_ee": 7.8375890254974365,
+        "three_one": 3.6884536743164062,
+        "ee_q": -8.827742099761963,
+        "raw_support": [
+          19.524396896362305,
+          -15.738677024841309,
+          -40.566226959228516
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.510159969329834,
+        "release_ee": 6.74332869052887,
+        "three_one": -2.661153793334961,
+        "ee_q": -4.233168601989746,
+        "raw_support": [
+          6.648216247558594,
+          -10.136877059936523,
+          -48.092308044433594
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.5156826972961426,
+        "release_ee": 6.741401791572571,
+        "three_one": -2.6485843658447266,
+        "ee_q": -4.225718975067139,
+        "raw_support": [
+          6.658709526062012,
+          -10.127098083496094,
+          -48.059226989746094
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.9847514629364014,
+        "release_ee": 7.823096513748169,
+        "three_one": 3.691011428833008,
+        "ee_q": -8.80784797668457,
+        "raw_support": [
+          19.495899200439453,
+          -15.707728385925293,
+          -40.56507873535156
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-1-b": {
+    "red_pixel_fraction": 0.1331857638888889,
+    "xor_fraction": 0.006137152777777778,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.47450828552246,
+        "release_ee": 6.412561893463135,
+        "three_one": -17.386463165283203,
+        "ee_q": 13.061946392059326,
+        "raw_support": [
+          21.128225326538086,
+          -41.03717041015625,
+          -51.3020133972168
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.473613739013672,
+        "release_ee": 6.41433972120285,
+        "three_one": -17.39206314086914,
+        "ee_q": 13.059273064136505,
+        "raw_support": [
+          21.1259765625,
+          -41.0384407043457,
+          -51.31101608276367
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.873491287231445,
+        "release_ee": 8.05632758140564,
+        "three_one": 0.8248996734619141,
+        "ee_q": 3.8171639442443848,
+        "raw_support": [
+          25.892776489257812,
+          -60.61197280883789,
+          -44.899658203125
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.863039016723633,
+        "release_ee": 7.975140929222107,
+        "three_one": 0.8668327331542969,
+        "ee_q": 3.8878978490829468,
+        "raw_support": [
+          25.872007369995117,
+          -60.5518684387207,
+          -44.87641143798828
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.48361587524414,
+        "release_ee": 6.406675636768341,
+        "three_one": -17.37885284423828,
+        "ee_q": 13.076940715312958,
+        "raw_support": [
+          21.129947662353516,
+          -41.03857421875,
+          -51.28715515136719
+        ]
+      }
+    }
+  },
+  "horizontal-1-b__2201-R21": {
+    "red_pixel_fraction": 0.1331857638888889,
+    "xor_fraction": 0.006137152777777778,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.995512962341309,
+        "release_ee": 12.681561470031738,
+        "three_one": -10.928449630737305,
+        "ee_q": -2.6860485076904297,
+        "raw_support": [
+          16.013856887817383,
+          -13.816841125488281,
+          -53.70225524902344
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.792903900146484,
+        "release_ee": 9.311824083328247,
+        "three_one": 1.0930557250976562,
+        "ee_q": 1.4810796976089478,
+        "raw_support": [
+          41.77656555175781,
+          -17.853160858154297,
+          -41.27179718017578
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.804235458374023,
+        "release_ee": 9.344812154769897,
+        "three_one": 1.0706024169921875,
+        "ee_q": 1.4594236612319946,
+        "raw_support": [
+          41.80964660644531,
+          -17.872142791748047,
+          -41.27939224243164
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.99415397644043,
+        "release_ee": 12.681347846984863,
+        "three_one": -10.931249618530273,
+        "ee_q": -2.6871938705444336,
+        "raw_support": [
+          16.010704040527344,
+          -13.820018768310547,
+          -53.71274948120117
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.995941162109375,
+        "release_ee": 12.670267105102539,
+        "three_one": -10.910354614257812,
+        "ee_q": -2.674325466156006,
+        "raw_support": [
+          16.023950576782227,
+          -13.811393737792969,
+          -53.67269515991211
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.799181938171387,
+        "release_ee": 9.327904462814331,
+        "three_one": 1.07818603515625,
+        "ee_q": 1.4712778329849243,
+        "raw_support": [
+          41.76187515258789,
+          -17.835777282714844,
+          -41.28148651123047
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-12-a": {
+    "red_pixel_fraction": 0.13321180555555556,
+    "xor_fraction": 0.006935763888888889,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.474409103393555,
+        "release_ee": 6.4139933586120605,
+        "three_one": -17.3886775970459,
+        "ee_q": 13.060415744781494,
+        "raw_support": [
+          21.126726150512695,
+          -41.03634262084961,
+          -51.302921295166016
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.47205352783203,
+        "release_ee": 6.418964385986328,
+        "three_one": -17.397615432739258,
+        "ee_q": 13.053088665008545,
+        "raw_support": [
+          21.123445510864258,
+          -41.03738021850586,
+          -51.31777572631836
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.878223419189453,
+        "release_ee": 8.0604807138443,
+        "three_one": 0.8182086944580078,
+        "ee_q": 3.817742943763733,
+        "raw_support": [
+          25.89122772216797,
+          -60.611228942871094,
+          -44.897666931152344
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.848783493041992,
+        "release_ee": 7.974357008934021,
+        "three_one": 0.8819999694824219,
+        "ee_q": 3.874426007270813,
+        "raw_support": [
+          25.873313903808594,
+          -60.568119049072266,
+          -44.883670806884766
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.48887825012207,
+        "release_ee": 6.398644030094147,
+        "three_one": -17.371109008789062,
+        "ee_q": 13.090234696865082,
+        "raw_support": [
+          21.133289337158203,
+          -41.037445068359375,
+          -51.27179718017578
+        ]
+      }
+    }
+  },
+  "horizontal-12-a__2201-R21": {
+    "red_pixel_fraction": 0.13321180555555556,
+    "xor_fraction": 0.006935763888888889,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.5176336765289307,
+        "release_ee": 11.939586162567139,
+        "three_one": -3.540689468383789,
+        "ee_q": -8.421952426433563,
+        "raw_support": [
+          22.955270767211914,
+          -34.15145492553711,
+          -34.107723236083984
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.590261936187744,
+        "release_ee": 12.331486701965332,
+        "three_one": 2.8017501831054688,
+        "ee_q": -15.921748638153076,
+        "raw_support": [
+          18.295093536376953,
+          -51.835182189941406,
+          -31.848228454589844
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.5784244537353516,
+        "release_ee": 12.385880947113037,
+        "three_one": 2.7728347778320312,
+        "ee_q": -15.964305400848389,
+        "raw_support": [
+          18.31012725830078,
+          -51.85755920410156,
+          -31.883892059326172
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.5177342891693115,
+        "release_ee": 11.947550296783447,
+        "three_one": -3.5464000701904297,
+        "ee_q": -8.42981606721878,
+        "raw_support": [
+          22.954578399658203,
+          -34.15815734863281,
+          -34.12262725830078
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.521942138671875,
+        "release_ee": 11.910512208938599,
+        "three_one": -3.521921157836914,
+        "ee_q": -8.388570129871368,
+        "raw_support": [
+          22.954118728637695,
+          -34.135597229003906,
+          -34.059349060058594
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.585411548614502,
+        "release_ee": 12.332805633544922,
+        "three_one": 2.792560577392578,
+        "ee_q": -15.918217182159424,
+        "raw_support": [
+          18.301225662231445,
+          -51.83295822143555,
+          -31.86884880065918
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-12-b": {
+    "red_pixel_fraction": 0.13319010416666666,
+    "xor_fraction": 0.0069140625,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.47378158569336,
+        "release_ee": 6.414701879024506,
+        "three_one": -17.388826370239258,
+        "ee_q": 13.059079706668854,
+        "raw_support": [
+          21.12662124633789,
+          -41.03611755371094,
+          -51.3033332824707
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.471927642822266,
+        "release_ee": 6.419180512428284,
+        "three_one": -17.397830963134766,
+        "ee_q": 13.052748084068298,
+        "raw_support": [
+          21.123441696166992,
+          -41.037322998046875,
+          -51.31800842285156
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.878692626953125,
+        "release_ee": 8.060986757278442,
+        "three_one": 0.8175201416015625,
+        "ee_q": 3.817706346511841,
+        "raw_support": [
+          25.8909854888916,
+          -60.61115646362305,
+          -44.897647857666016
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.849109649658203,
+        "release_ee": 7.975028038024902,
+        "three_one": 0.8816719055175781,
+        "ee_q": 3.8740811347961426,
+        "raw_support": [
+          25.873231887817383,
+          -60.57005310058594,
+          -44.883506774902344
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.489376068115234,
+        "release_ee": 6.399267792701721,
+        "three_one": -17.371929168701172,
+        "ee_q": 13.090107321739197,
+        "raw_support": [
+          21.133350372314453,
+          -41.037681579589844,
+          -51.27243423461914
+        ]
+      }
+    }
+  },
+  "horizontal-12-b__2201-R21": {
+    "red_pixel_fraction": 0.13319010416666666,
+    "xor_fraction": 0.0069140625,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.03484582901001,
+        "release_ee": 11.21650743484497,
+        "three_one": -5.069828033447266,
+        "ee_q": -6.181661423295736,
+        "raw_support": [
+          28.735502243041992,
+          -23.616352081298828,
+          -34.54182815551758
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.9742836952209473,
+        "release_ee": 7.3213605880737305,
+        "three_one": 1.0789337158203125,
+        "ee_q": -9.295644283294678,
+        "raw_support": [
+          32.10083770751953,
+          -35.66378402709961,
+          -27.466672897338867
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.9619221687316895,
+        "release_ee": 7.376711487770081,
+        "three_one": 1.0556526184082031,
+        "ee_q": -9.33863365650177,
+        "raw_support": [
+          32.10884094238281,
+          -35.68947982788086,
+          -27.47107696533203
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.034330368041992,
+        "release_ee": 11.221381187438965,
+        "three_one": -5.07481575012207,
+        "ee_q": -6.187050998210907,
+        "raw_support": [
+          28.729434967041016,
+          -23.621906280517578,
+          -34.55439758300781
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.035922050476074,
+        "release_ee": 11.19138765335083,
+        "three_one": -5.046443939208984,
+        "ee_q": -6.15546565875411,
+        "raw_support": [
+          28.757186889648438,
+          -23.60401725769043,
+          -34.50526428222656
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.9650840759277344,
+        "release_ee": 7.3291285037994385,
+        "three_one": 1.0841140747070312,
+        "ee_q": -9.294212579727173,
+        "raw_support": [
+          32.09782028198242,
+          -35.665409088134766,
+          -27.47371482849121
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-4-a": {
+    "red_pixel_fraction": 0.13303385416666666,
+    "xor_fraction": 0.004722222222222222,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.489839553833008,
+        "release_ee": 6.406041324138641,
+        "three_one": -17.38994598388672,
+        "ee_q": 13.083798229694366,
+        "raw_support": [
+          21.13141632080078,
+          -41.04218673706055,
+          -51.29685592651367
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.480506896972656,
+        "release_ee": 6.415372669696808,
+        "three_one": -17.392650604248047,
+        "ee_q": 13.065134704113007,
+        "raw_support": [
+          21.128530502319336,
+          -41.0400505065918,
+          -51.30533218383789
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.887319564819336,
+        "release_ee": 8.085039138793945,
+        "three_one": 0.7991218566894531,
+        "ee_q": 3.8022804260253906,
+        "raw_support": [
+          25.89745330810547,
+          -60.616661071777344,
+          -44.902801513671875
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.89302921295166,
+        "release_ee": 8.26288104057312,
+        "three_one": 0.6327323913574219,
+        "ee_q": 3.630147933959961,
+        "raw_support": [
+          26.16332244873047,
+          -60.298301696777344,
+          -44.5850715637207
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": 8.156003952026367,
+        "release_ee": 1.8611364364624023,
+        "three_one": 4.615909576416016,
+        "ee_q": 6.294867992401123,
+        "raw_support": [
+          33.72285461425781,
+          -53.34971618652344,
+          -57.3559684753418
+        ]
+      }
+    }
+  },
+  "horizontal-4-a__2201-R21": {
+    "red_pixel_fraction": 0.13303385416666666,
+    "xor_fraction": 0.004722222222222222,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.1356496810913086,
+        "release_ee": 4.709381103515625,
+        "three_one": -3.8995628356933594,
+        "ee_q": -1.5737314783036709,
+        "raw_support": [
+          21.725875854492188,
+          -13.608016967773438,
+          -24.15106964111328
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.426767349243164,
+        "release_ee": -3.3226213455200195,
+        "three_one": 8.11624526977539,
+        "ee_q": -14.104145526885986,
+        "raw_support": [
+          29.646562576293945,
+          -36.686676025390625,
+          -13.736685752868652
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.409509658813477,
+        "release_ee": -3.3070883750915527,
+        "three_one": 8.099336624145508,
+        "ee_q": -14.102420806884766,
+        "raw_support": [
+          29.659513473510742,
+          -36.69306564331055,
+          -13.715578079223633
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.1330747604370117,
+        "release_ee": 4.719223737716675,
+        "three_one": -3.9013729095458984,
+        "ee_q": -1.5861490331590176,
+        "raw_support": [
+          21.72199249267578,
+          -13.611438751220703,
+          -24.159988403320312
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -19.1024112701416,
+        "release_ee": -0.18291282653808594,
+        "three_one": 5.069765090942383,
+        "ee_q": -18.919498920440674,
+        "raw_support": [
+          14.369600296020508,
+          -64.3516616821289,
+          -31.86107635498047
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.293678283691406,
+        "release_ee": -3.1904244422912598,
+        "three_one": 7.2465667724609375,
+        "ee_q": -14.103253841400146,
+        "raw_support": [
+          30.339506149291992,
+          -36.94682693481445,
+          -14.388933181762695
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-4-b": {
+    "red_pixel_fraction": 0.13303385416666666,
+    "xor_fraction": 0.0047309027777777775,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.489816665649414,
+        "release_ee": 6.405303001403809,
+        "three_one": -17.389461517333984,
+        "ee_q": 13.084514141082764,
+        "raw_support": [
+          21.13153076171875,
+          -41.04235076904297,
+          -51.296390533447266
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.480295181274414,
+        "release_ee": 6.415267705917358,
+        "three_one": -17.392438888549805,
+        "ee_q": 13.065027475357056,
+        "raw_support": [
+          21.12854766845703,
+          -41.040077209472656,
+          -51.30525207519531
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.887317657470703,
+        "release_ee": 8.084296345710754,
+        "three_one": 0.7994747161865234,
+        "ee_q": 3.803021550178528,
+        "raw_support": [
+          25.896753311157227,
+          -60.61632537841797,
+          -44.9023551940918
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 12.086446762084961,
+        "release_ee": 8.25170612335205,
+        "three_one": 0.581695556640625,
+        "ee_q": 3.8347408771514893,
+        "raw_support": [
+          25.95212173461914,
+          -60.12957763671875,
+          -44.6769905090332
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": 7.136581897735596,
+        "release_ee": 1.6440820693969727,
+        "three_one": 5.2281494140625,
+        "ee_q": 5.492499828338623,
+        "raw_support": [
+          33.591556549072266,
+          -54.4910774230957,
+          -57.72169494628906
+        ]
+      }
+    }
+  },
+  "horizontal-4-b__2201-R21": {
+    "red_pixel_fraction": 0.13303385416666666,
+    "xor_fraction": 0.0047309027777777775,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.7186474800109863,
+        "release_ee": 19.867828607559204,
+        "three_one": -4.563346862792969,
+        "ee_q": -16.149181187152863,
+        "raw_support": [
+          17.8853702545166,
+          -19.57688331604004,
+          -24.915557861328125
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.411888122558594,
+        "release_ee": -9.331661581993103,
+        "three_one": 8.274576187133789,
+        "ee_q": -12.080225586891174,
+        "raw_support": [
+          31.256410598754883,
+          -42.85224914550781,
+          -13.27647876739502
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.425521850585938,
+        "release_ee": -9.29918384552002,
+        "three_one": 8.277883529663086,
+        "ee_q": -12.126337051391602,
+        "raw_support": [
+          31.23612403869629,
+          -42.885337829589844,
+          -13.321746826171875
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.717146396636963,
+        "release_ee": 19.880204439163208,
+        "three_one": -4.563510894775391,
+        "ee_q": -16.1630579829216,
+        "raw_support": [
+          17.879867553710938,
+          -19.57849884033203,
+          -24.922880172729492
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -30.806251525878906,
+        "release_ee": -6.662654876708984,
+        "three_one": 7.4818878173828125,
+        "ee_q": -24.143595695495605,
+        "raw_support": [
+          11.006233215332031,
+          -78.72335052490234,
+          -40.0516242980957
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.10230255126953,
+        "release_ee": -9.092998027801514,
+        "three_one": 7.764925003051758,
+        "ee_q": -12.009305477142334,
+        "raw_support": [
+          31.40841293334961,
+          -42.96723175048828,
+          -13.341409683227539
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-7-a": {
+    "red_pixel_fraction": 0.13281684027777776,
+    "xor_fraction": 0.004079861111111111,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.487079620361328,
+        "release_ee": 6.407443940639496,
+        "three_one": -17.393598556518555,
+        "ee_q": 13.079636633396149,
+        "raw_support": [
+          21.13277244567871,
+          -41.04298782348633,
+          -51.30429458618164
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.479625701904297,
+        "release_ee": 6.4163734912872314,
+        "three_one": -17.394920349121094,
+        "ee_q": 13.063252210617065,
+        "raw_support": [
+          21.130266189575195,
+          -41.04032516479492,
+          -51.30912780761719
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.88364315032959,
+        "release_ee": 8.079480648040771,
+        "three_one": 0.8051300048828125,
+        "ee_q": 3.8041627407073975,
+        "raw_support": [
+          25.89708137512207,
+          -60.616214752197266,
+          -44.90281677246094
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 12.077530860900879,
+        "release_ee": 6.839433908462524,
+        "three_one": 1.5557594299316406,
+        "ee_q": 5.238097310066223,
+        "raw_support": [
+          28.559436798095703,
+          -59.31425476074219,
+          -43.316505432128906
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": 13.109777450561523,
+        "release_ee": 2.394669532775879,
+        "three_one": 3.3022079467773438,
+        "ee_q": 10.715108394622803,
+        "raw_support": [
+          31.73801612854004,
+          -48.48341369628906,
+          -46.58293914794922
+        ]
+      }
+    }
+  },
+  "horizontal-7-a__2201-R21": {
+    "red_pixel_fraction": 0.13281684027777776,
+    "xor_fraction": 0.004079861111111111,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.165675163269043,
+        "release_ee": 8.670370101928711,
+        "three_one": -3.605012893676758,
+        "ee_q": -6.504694938659668,
+        "raw_support": [
+          25.976789474487305,
+          -14.149322509765625,
+          -26.099159240722656
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.2828798294067383,
+        "release_ee": 10.027805149555206,
+        "three_one": 5.3157958984375,
+        "ee_q": -13.310684978961945,
+        "raw_support": [
+          34.100250244140625,
+          -36.19065856933594,
+          -29.635761260986328
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.267674446105957,
+        "release_ee": 10.106665849685669,
+        "three_one": 5.275712966918945,
+        "ee_q": -13.374340295791626,
+        "raw_support": [
+          34.10452651977539,
+          -36.22115707397461,
+          -29.668516159057617
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.160122871398926,
+        "release_ee": 8.68018788099289,
+        "three_one": -3.607715606689453,
+        "ee_q": -6.520065009593964,
+        "raw_support": [
+          25.97570037841797,
+          -14.150259017944336,
+          -26.10441017150879
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": -2.303943634033203,
+        "release_ee": -0.3789072036743164,
+        "three_one": 6.6399688720703125,
+        "ee_q": -1.9250364303588867,
+        "raw_support": [
+          21.68503761291504,
+          -28.179969787597656,
+          -32.87273406982422
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.8076934814453125,
+        "release_ee": 7.220252513885498,
+        "three_one": 5.1012725830078125,
+        "ee_q": -9.02794599533081,
+        "raw_support": [
+          38.946685791015625,
+          -33.420589447021484,
+          -26.589553833007812
+        ]
+      }
+    }
+  },
+  "2201-R21__horizontal-7-b": {
+    "red_pixel_fraction": 0.13281684027777776,
+    "xor_fraction": 0.004110243055555555,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.858381271362305,
+        "release_ee": 8.008573293685913,
+        "three_one": 0.8579521179199219,
+        "ee_q": 3.8498082160949707,
+        "raw_support": [
+          25.87383460998535,
+          -60.59323501586914,
+          -44.8846435546875
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.48666763305664,
+        "release_ee": 6.40807843208313,
+        "three_one": -17.393672943115234,
+        "ee_q": 13.078590154647827,
+        "raw_support": [
+          21.132577896118164,
+          -41.04273223876953,
+          -51.304622650146484
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 19.47953224182129,
+        "release_ee": 6.416849970817566,
+        "three_one": -17.394840240478516,
+        "ee_q": 13.062682271003723,
+        "raw_support": [
+          21.130033493041992,
+          -41.039920806884766,
+          -51.30888366699219
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 11.883618354797363,
+        "release_ee": 8.079099893569946,
+        "three_one": 0.8052730560302734,
+        "ee_q": 3.804518699645996,
+        "raw_support": [
+          25.897106170654297,
+          -60.615753173828125,
+          -44.90275192260742
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 12.608530044555664,
+        "release_ee": 7.345110654830933,
+        "three_one": 1.1379470825195312,
+        "ee_q": 5.26341986656189,
+        "raw_support": [
+          27.406551361083984,
+          -58.87522888183594,
+          -43.89408874511719
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": 11.848180770874023,
+        "release_ee": 1.0187463760375977,
+        "three_one": 4.348804473876953,
+        "ee_q": 10.829434394836426,
+        "raw_support": [
+          32.595306396484375,
+          -49.708683013916016,
+          -47.46508026123047
+        ]
+      }
+    }
+  },
+  "horizontal-7-b__2201-R21": {
+    "red_pixel_fraction": 0.13281684027777776,
+    "xor_fraction": 0.004110243055555555,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.195852279663086,
+        "release_ee": 10.74973440170288,
+        "three_one": -4.6460723876953125,
+        "ee_q": -8.553882122039795,
+        "raw_support": [
+          24.930768966674805,
+          -12.94349193572998,
+          -22.663089752197266
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.686893463134766,
+        "release_ee": 12.693108081817627,
+        "three_one": 5.915868759155273,
+        "ee_q": -17.380001544952393,
+        "raw_support": [
+          33.505435943603516,
+          -34.34379959106445,
+          -30.199716567993164
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.693759918212891,
+        "release_ee": 12.756474018096924,
+        "three_one": 5.891551971435547,
+        "ee_q": -17.450233936309814,
+        "raw_support": [
+          33.50483703613281,
+          -34.36914825439453,
+          -30.229591369628906
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.1929783821105957,
+        "release_ee": 10.762530088424683,
+        "three_one": -4.650019645690918,
+        "ee_q": -8.569551706314087,
+        "raw_support": [
+          24.928443908691406,
+          -12.94584846496582,
+          -22.668689727783203
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": -3.6094818115234375,
+        "release_ee": 5.09649133682251,
+        "three_one": 7.071540832519531,
+        "ee_q": -8.705973148345947,
+        "raw_support": [
+          27.019346237182617,
+          -33.768699645996094,
+          -32.923091888427734
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.4985952377319336,
+        "release_ee": 12.330617904663086,
+        "three_one": 5.356163024902344,
+        "ee_q": -15.82921314239502,
+        "raw_support": [
+          34.43289566040039,
+          -33.55584716796875,
+          -27.412525177001953
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-1-a": {
+    "red_pixel_fraction": 0.1331640625,
+    "xor_fraction": 0.006163194444444444,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4824564456939697,
+        "release_ee": 9.48983108997345,
+        "three_one": -4.100887298583984,
+        "ee_q": -8.007374584674835,
+        "raw_support": [
+          8.934247016906738,
+          -36.128170013427734,
+          -32.39537811279297
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4846317768096924,
+        "release_ee": 9.496002554893494,
+        "three_one": -4.108182907104492,
+        "ee_q": -8.011370718479156,
+        "raw_support": [
+          8.929330825805664,
+          -36.13612747192383,
+          -32.41324996948242
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.359910488128662,
+        "release_ee": 16.366386890411377,
+        "three_one": -2.4554309844970703,
+        "ee_q": -20.72629737854004,
+        "raw_support": [
+          4.9841814041137695,
+          -55.164306640625,
+          -36.94635772705078
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.3691277503967285,
+        "release_ee": 16.258290767669678,
+        "three_one": -2.4206905364990234,
+        "ee_q": -20.627418518066406,
+        "raw_support": [
+          4.968224048614502,
+          -55.08784484863281,
+          -36.91343688964844
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4900188446044922,
+        "release_ee": 9.472922205924988,
+        "three_one": -4.095819473266602,
+        "ee_q": -7.982903301715851,
+        "raw_support": [
+          8.942712783813477,
+          -36.12660217285156,
+          -32.39104080200195
+        ]
+      }
+    }
+  },
+  "horizontal-1-a__2202-R21": {
+    "red_pixel_fraction": 0.1331640625,
+    "xor_fraction": 0.006163194444444444,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.5130462646484375,
+        "release_ee": 6.745142579078674,
+        "three_one": -2.660951614379883,
+        "ee_q": -4.232096195220947,
+        "raw_support": [
+          6.6518754959106445,
+          -10.133755683898926,
+          -48.083885192871094
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.98818039894104,
+        "release_ee": 7.807972192764282,
+        "three_one": 3.6930923461914062,
+        "ee_q": -8.796152591705322,
+        "raw_support": [
+          19.50492286682129,
+          -15.714858055114746,
+          -40.55438232421875
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.9911620616912842,
+        "release_ee": 7.83951210975647,
+        "three_one": 3.6891651153564453,
+        "ee_q": -8.830674171447754,
+        "raw_support": [
+          19.526866912841797,
+          -15.743748664855957,
+          -40.56672668457031
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.51009464263916,
+        "release_ee": 6.740366816520691,
+        "three_one": -2.661083221435547,
+        "ee_q": -4.23027229309082,
+        "raw_support": [
+          6.647824764251709,
+          -10.137627601623535,
+          -48.099510192871094
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.516364097595215,
+        "release_ee": 6.741081237792969,
+        "three_one": -2.648611068725586,
+        "ee_q": -4.224717140197754,
+        "raw_support": [
+          6.6598429679870605,
+          -10.126982688903809,
+          -48.05942916870117
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.9854421615600586,
+        "release_ee": 7.825250148773193,
+        "three_one": 3.690967559814453,
+        "ee_q": -8.810692310333252,
+        "raw_support": [
+          19.498886108398438,
+          -15.712428092956543,
+          -40.563838958740234
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-1-b": {
+    "red_pixel_fraction": 0.13315972222222222,
+    "xor_fraction": 0.006115451388888889,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4825420379638672,
+        "release_ee": 9.489503860473633,
+        "three_one": -4.100748062133789,
+        "ee_q": -8.00696176290512,
+        "raw_support": [
+          8.934406280517578,
+          -36.12809371948242,
+          -32.39505386352539
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4848766326904297,
+        "release_ee": 9.495294690132141,
+        "three_one": -4.107919692993164,
+        "ee_q": -8.010417997837067,
+        "raw_support": [
+          8.929521560668945,
+          -36.13605880737305,
+          -32.412879943847656
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.360225200653076,
+        "release_ee": 16.366777896881104,
+        "three_one": -2.455472946166992,
+        "ee_q": -20.72700309753418,
+        "raw_support": [
+          4.983814239501953,
+          -55.16423416137695,
+          -36.94624710083008
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.3695831298828125,
+        "release_ee": 16.257076263427734,
+        "three_one": -2.4205284118652344,
+        "ee_q": -20.626659393310547,
+        "raw_support": [
+          4.9672064781188965,
+          -55.08713912963867,
+          -36.913108825683594
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4906110763549805,
+        "release_ee": 9.476819157600403,
+        "three_one": -4.097541809082031,
+        "ee_q": -7.986208021640778,
+        "raw_support": [
+          8.94217586517334,
+          -36.126949310302734,
+          -32.392452239990234
+        ]
+      }
+    }
+  },
+  "horizontal-1-b__2202-R21": {
+    "red_pixel_fraction": 0.13315972222222222,
+    "xor_fraction": 0.006115451388888889,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.995512962341309,
+        "release_ee": 12.681561470031738,
+        "three_one": -10.928449630737305,
+        "ee_q": -2.6860485076904297,
+        "raw_support": [
+          16.013856887817383,
+          -13.816841125488281,
+          -53.70225524902344
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.794025421142578,
+        "release_ee": 9.30861496925354,
+        "three_one": 1.0930213928222656,
+        "ee_q": 1.4854106903076172,
+        "raw_support": [
+          41.777610778808594,
+          -17.855953216552734,
+          -41.26886749267578
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.805975914001465,
+        "release_ee": 9.345362186431885,
+        "three_one": 1.0690803527832031,
+        "ee_q": 1.460613489151001,
+        "raw_support": [
+          41.81338882446289,
+          -17.875713348388672,
+          -41.27942657470703
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.995343208312988,
+        "release_ee": 12.679173469543457,
+        "three_one": -10.933221817016602,
+        "ee_q": -2.6838302612304688,
+        "raw_support": [
+          16.0112361907959,
+          -13.821701049804688,
+          -53.72098159790039
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 9.99637508392334,
+        "release_ee": 12.66959524154663,
+        "three_one": -10.910133361816406,
+        "ee_q": -2.673220157623291,
+        "raw_support": [
+          16.02472496032715,
+          -13.811803817749023,
+          -53.672889709472656
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 10.801132202148438,
+        "release_ee": 9.328251600265503,
+        "three_one": 1.0757064819335938,
+        "ee_q": 1.472880244255066,
+        "raw_support": [
+          41.7650260925293,
+          -17.83863067626953,
+          -41.279964447021484
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-12-a": {
+    "red_pixel_fraction": 0.1331814236111111,
+    "xor_fraction": 0.006905381944444444,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4821503162384033,
+        "release_ee": 9.491176128387451,
+        "three_one": -4.1020355224609375,
+        "ee_q": -8.009025752544403,
+        "raw_support": [
+          8.931600570678711,
+          -36.12873077392578,
+          -32.39586639404297
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4834201335906982,
+        "release_ee": 9.502972841262817,
+        "three_one": -4.111200332641602,
+        "ee_q": -8.019552648067474,
+        "raw_support": [
+          8.925288200378418,
+          -36.13808059692383,
+          -32.4178581237793
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.357637405395508,
+        "release_ee": 16.370652198791504,
+        "three_one": -2.4581165313720703,
+        "ee_q": -20.72828960418701,
+        "raw_support": [
+          4.982584476470947,
+          -55.165443420410156,
+          -36.94558334350586
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.376327991485596,
+        "release_ee": 16.265278339385986,
+        "three_one": -2.4162731170654297,
+        "ee_q": -20.641606330871582,
+        "raw_support": [
+          4.966107368469238,
+          -55.09983825683594,
+          -36.915077209472656
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4946298599243164,
+        "release_ee": 9.458464503288269,
+        "three_one": -4.0925750732421875,
+        "ee_q": -7.963834583759308,
+        "raw_support": [
+          8.946928977966309,
+          -36.12277603149414,
+          -32.381465911865234
+        ]
+      }
+    }
+  },
+  "horizontal-12-a__2202-R21": {
+    "red_pixel_fraction": 0.1331814236111111,
+    "xor_fraction": 0.006905381944444444,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.5176336765289307,
+        "release_ee": 11.939586162567139,
+        "three_one": -3.540689468383789,
+        "ee_q": -8.421952426433563,
+        "raw_support": [
+          22.955270767211914,
+          -34.15145492553711,
+          -34.107723236083984
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.591827869415283,
+        "release_ee": 12.336859703063965,
+        "three_one": 2.8025245666503906,
+        "ee_q": -15.928687572479248,
+        "raw_support": [
+          18.291908264160156,
+          -51.84050369262695,
+          -31.84873390197754
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.5787734985351562,
+        "release_ee": 12.393330097198486,
+        "three_one": 2.771402359008789,
+        "ee_q": -15.972103595733643,
+        "raw_support": [
+          18.309999465942383,
+          -51.8621711730957,
+          -31.887617111206055
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.521592140197754,
+        "release_ee": 11.945672273635864,
+        "three_one": -3.5499725341796875,
+        "ee_q": -8.424080073833466,
+        "raw_support": [
+          22.955474853515625,
+          -34.16136169433594,
+          -34.12834548950195
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.5226075649261475,
+        "release_ee": 11.911553621292114,
+        "three_one": -3.5226001739501953,
+        "ee_q": -8.388945996761322,
+        "raw_support": [
+          22.954973220825195,
+          -34.135887145996094,
+          -34.06050109863281
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.5853524208068848,
+        "release_ee": 12.34099531173706,
+        "three_one": 2.7903060913085938,
+        "ee_q": -15.926347732543945,
+        "raw_support": [
+          18.302663803100586,
+          -51.837791442871094,
+          -31.872915267944336
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-12-b": {
+    "red_pixel_fraction": 0.13315972222222222,
+    "xor_fraction": 0.006883680555555555,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4818329811096191,
+        "release_ee": 9.492344617843628,
+        "three_one": -4.102304458618164,
+        "ee_q": -8.010511696338654,
+        "raw_support": [
+          8.931286811828613,
+          -36.12879943847656,
+          -32.39594650268555
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4834156036376953,
+        "release_ee": 9.503398299217224,
+        "three_one": -4.111410140991211,
+        "ee_q": -8.019982635974884,
+        "raw_support": [
+          8.925117492675781,
+          -36.13814926147461,
+          -32.41809844970703
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.357382297515869,
+        "release_ee": 16.371327877044678,
+        "three_one": -2.458425521850586,
+        "ee_q": -20.728710174560547,
+        "raw_support": [
+          4.982547283172607,
+          -55.16587448120117,
+          -36.945701599121094
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.37670373916626,
+        "release_ee": 16.26649236679077,
+        "three_one": -2.416034698486328,
+        "ee_q": -20.64319610595703,
+        "raw_support": [
+          4.96661376953125,
+          -55.101566314697266,
+          -36.914337158203125
+        ]
+      },
+      "red_xor": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.495032548904419,
+        "release_ee": 9.459705710411072,
+        "three_one": -4.093423843383789,
+        "ee_q": -7.964673221111298,
+        "raw_support": [
+          8.946686744689941,
+          -36.12295913696289,
+          -32.38216018676758
+        ]
+      }
+    }
+  },
+  "horizontal-12-b__2202-R21": {
+    "red_pixel_fraction": 0.13315972222222222,
+    "xor_fraction": 0.006883680555555555,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.03484582901001,
+        "release_ee": 11.21650743484497,
+        "three_one": -5.069828033447266,
+        "ee_q": -6.181661423295736,
+        "raw_support": [
+          28.735502243041992,
+          -23.616352081298828,
+          -34.54182815551758
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.975968360900879,
+        "release_ee": 7.325453877449036,
+        "three_one": 1.0774955749511719,
+        "ee_q": -9.301422238349915,
+        "raw_support": [
+          32.0993537902832,
+          -35.66807174682617,
+          -27.465253829956055
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.9623198509216309,
+        "release_ee": 7.383275032043457,
+        "three_one": 1.0539512634277344,
+        "ee_q": -9.345594882965088,
+        "raw_support": [
+          32.109397888183594,
+          -35.69429397583008,
+          -27.471921920776367
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.036563396453857,
+        "release_ee": 11.216095924377441,
+        "three_one": -5.075408935546875,
+        "ee_q": -6.179532706737518,
+        "raw_support": [
+          28.729326248168945,
+          -23.62355613708496,
+          -34.56208801269531
+        ]
+      },
+      "both_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 5.036548137664795,
+        "release_ee": 11.19189167022705,
+        "three_one": -5.046911239624023,
+        "ee_q": -6.155343469232321,
+        "raw_support": [
+          28.75815773010254,
+          -23.603939056396484,
+          -34.50646209716797
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -1.9652204513549805,
+        "release_ee": 7.3359763622283936,
+        "three_one": 1.0812492370605469,
+        "ee_q": -9.301196813583374,
+        "raw_support": [
+          32.09901809692383,
+          -35.67082214355469,
+          -27.473087310791016
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-4-a": {
+    "red_pixel_fraction": 0.13300347222222222,
+    "xor_fraction": 0.004691840277777777,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4921176433563232,
+        "release_ee": 9.472938895225525,
+        "three_one": -4.101524353027344,
+        "ee_q": -7.980821311473846,
+        "raw_support": [
+          8.939297676086426,
+          -36.12895584106445,
+          -32.397308349609375
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4885730743408203,
+        "release_ee": 9.488743424415588,
+        "three_one": -4.107065200805664,
+        "ee_q": -8.000170290470123,
+        "raw_support": [
+          8.933490753173828,
+          -36.13398361206055,
+          -32.4083251953125
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.352395057678223,
+        "release_ee": 16.39440631866455,
+        "three_one": -2.471036911010742,
+        "ee_q": -20.746801376342773,
+        "raw_support": [
+          4.986152648925781,
+          -55.179256439208984,
+          -36.96000671386719
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.203688621520996,
+        "release_ee": 16.118473052978516,
+        "three_one": -2.8195934295654297,
+        "ee_q": -20.32216167449951,
+        "raw_support": [
+          5.368844509124756,
+          -54.80729293823242,
+          -37.00033187866211
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.522876262664795,
+        "release_ee": 6.954564809799194,
+        "three_one": -1.5595016479492188,
+        "ee_q": -11.47744107246399,
+        "raw_support": [
+          14.578885078430176,
+          -64.59346008300781,
+          -62.53764343261719
+        ]
+      }
+    }
+  },
+  "horizontal-4-a__2202-R21": {
+    "red_pixel_fraction": 0.13300347222222222,
+    "xor_fraction": 0.004691840277777777,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.1356496810913086,
+        "release_ee": 4.709381103515625,
+        "three_one": -3.8995628356933594,
+        "ee_q": -1.5737314783036709,
+        "raw_support": [
+          21.725875854492188,
+          -13.608016967773438,
+          -24.15106964111328
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.424579620361328,
+        "release_ee": -3.319490909576416,
+        "three_one": 8.11312484741211,
+        "ee_q": -14.105089664459229,
+        "raw_support": [
+          29.64639663696289,
+          -36.68484115600586,
+          -13.730629920959473
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.408178329467773,
+        "release_ee": -3.304259777069092,
+        "three_one": 8.097639083862305,
+        "ee_q": -14.10391902923584,
+        "raw_support": [
+          29.66061782836914,
+          -36.69329071044922,
+          -13.71207046508789
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.131720781326294,
+        "release_ee": 4.7156171798706055,
+        "three_one": -3.9001026153564453,
+        "ee_q": -1.583896454423666,
+        "raw_support": [
+          21.721134185791016,
+          -13.614631652832031,
+          -24.164487838745117
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -18.957767486572266,
+        "release_ee": -0.10368680953979492,
+        "three_one": 4.981842041015625,
+        "ee_q": -18.854081630706787,
+        "raw_support": [
+          14.33413314819336,
+          -63.97583770751953,
+          -31.584941864013672
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -17.385238647460938,
+        "release_ee": -3.035637378692627,
+        "three_one": 7.42692756652832,
+        "ee_q": -14.349600315093994,
+        "raw_support": [
+          30.01715660095215,
+          -36.88002014160156,
+          -14.217249870300293
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-4-b": {
+    "red_pixel_fraction": 0.13300347222222222,
+    "xor_fraction": 0.0047005208333333335,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4919805526733398,
+        "release_ee": 9.471762537956238,
+        "three_one": -4.100946426391602,
+        "ee_q": -7.979782044887543,
+        "raw_support": [
+          8.939558029174805,
+          -36.128868103027344,
+          -32.39689254760742
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4884274005889893,
+        "release_ee": 9.48856258392334,
+        "three_one": -4.106828689575195,
+        "ee_q": -8.000135123729706,
+        "raw_support": [
+          8.933638572692871,
+          -36.13392639160156,
+          -32.40807342529297
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.352444171905518,
+        "release_ee": 16.393690586090088,
+        "three_one": -2.470857620239258,
+        "ee_q": -20.746134757995605,
+        "raw_support": [
+          4.98576545715332,
+          -55.1787109375,
+          -36.95906066894531
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.295248031616211,
+        "release_ee": 16.446274757385254,
+        "three_one": -2.6348609924316406,
+        "ee_q": -20.741522789001465,
+        "raw_support": [
+          4.9482011795043945,
+          -55.030086517333984,
+          -36.999183654785156
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.1160712242126465,
+        "release_ee": 6.537955775856972,
+        "three_one": -1.779754638671875,
+        "ee_q": -10.654027000069618,
+        "raw_support": [
+          15.343600273132324,
+          -64.9631576538086,
+          -62.700313568115234
+        ]
+      }
+    }
+  },
+  "horizontal-4-b__2202-R21": {
+    "red_pixel_fraction": 0.13300347222222222,
+    "xor_fraction": 0.0047005208333333335,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.7186474800109863,
+        "release_ee": 19.867828607559204,
+        "three_one": -4.563346862792969,
+        "ee_q": -16.149181187152863,
+        "raw_support": [
+          17.8853702545166,
+          -19.57688331604004,
+          -24.915557861328125
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.41241455078125,
+        "release_ee": -9.32707154750824,
+        "three_one": 8.273441314697266,
+        "ee_q": -12.085342049598694,
+        "raw_support": [
+          31.25572395324707,
+          -42.852420806884766,
+          -13.273402214050293
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.426021575927734,
+        "release_ee": -9.293749213218689,
+        "three_one": 8.276817321777344,
+        "ee_q": -12.132272362709045,
+        "raw_support": [
+          31.234888076782227,
+          -42.88801193237305,
+          -13.323921203613281
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 3.7180604934692383,
+        "release_ee": 19.878294706344604,
+        "three_one": -4.565212249755859,
+        "ee_q": -16.16023427248001,
+        "raw_support": [
+          17.878459930419922,
+          -19.580272674560547,
+          -24.929595947265625
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -30.665069580078125,
+        "release_ee": -6.5565595626831055,
+        "three_one": 7.353809356689453,
+        "ee_q": -24.10851001739502,
+        "raw_support": [
+          11.021415710449219,
+          -78.50536346435547,
+          -39.916603088378906
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -21.13051414489746,
+        "release_ee": -8.953786969184875,
+        "three_one": 7.790172576904297,
+        "ee_q": -12.176727175712585,
+        "raw_support": [
+          31.27707862854004,
+          -42.96849060058594,
+          -13.335128784179688
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-7-a": {
+    "red_pixel_fraction": 0.13278645833333333,
+    "xor_fraction": 0.0040494791666666665,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4910216331481934,
+        "release_ee": 9.473736882209778,
+        "three_one": -4.10417366027832,
+        "ee_q": -7.98271518945694,
+        "raw_support": [
+          8.938699722290039,
+          -36.13203048706055,
+          -32.40400314331055
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4887325763702393,
+        "release_ee": 9.487637042999268,
+        "three_one": -4.108856201171875,
+        "ee_q": -7.998904526233673,
+        "raw_support": [
+          8.933531761169434,
+          -36.135475158691406,
+          -32.41224670410156
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.3544182777404785,
+        "release_ee": 16.38866090774536,
+        "three_one": -2.468069076538086,
+        "ee_q": -20.74307918548584,
+        "raw_support": [
+          4.98566198348999,
+          -55.17645263671875,
+          -36.95854568481445
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.809486389160156,
+        "release_ee": 14.399555206298828,
+        "three_one": -2.4027252197265625,
+        "ee_q": -19.209041595458984,
+        "raw_support": [
+          6.36989688873291,
+          -54.669612884521484,
+          -37.61007308959961
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -5.1445183753967285,
+        "release_ee": 5.759264707565308,
+        "three_one": -0.37772369384765625,
+        "ee_q": -10.903783082962036,
+        "raw_support": [
+          9.000433921813965,
+          -57.792327880859375,
+          -51.74271011352539
+        ]
+      }
+    }
+  },
+  "horizontal-7-a__2202-R21": {
+    "red_pixel_fraction": 0.13278645833333333,
+    "xor_fraction": 0.0040494791666666665,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.165675163269043,
+        "release_ee": 8.670370101928711,
+        "three_one": -3.605012893676758,
+        "ee_q": -6.504694938659668,
+        "raw_support": [
+          25.976789474487305,
+          -14.149322509765625,
+          -26.099159240722656
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.28131103515625,
+        "release_ee": 10.032655596733093,
+        "three_one": 5.313249588012695,
+        "ee_q": -13.313966631889343,
+        "raw_support": [
+          34.099483489990234,
+          -36.193939208984375,
+          -29.63243293762207
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -3.267230987548828,
+        "release_ee": 10.11501955986023,
+        "three_one": 5.273365020751953,
+        "ee_q": -13.382250547409058,
+        "raw_support": [
+          34.10456085205078,
+          -36.22752380371094,
+          -29.670263290405273
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.1627979278564453,
+        "release_ee": 8.675736367702484,
+        "three_one": -3.6094017028808594,
+        "ee_q": -6.512938439846039,
+        "raw_support": [
+          25.9742488861084,
+          -14.15483570098877,
+          -26.109790802001953
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": -1.9880828857421875,
+        "release_ee": 0.020150184631347656,
+        "three_one": 6.353752136230469,
+        "ee_q": -2.008233070373535,
+        "raw_support": [
+          21.247156143188477,
+          -27.825462341308594,
+          -32.64768600463867
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -0.6835260391235352,
+        "release_ee": 8.882390260696411,
+        "three_one": 4.627386093139648,
+        "ee_q": -9.565916299819946,
+        "raw_support": [
+          37.48596954345703,
+          -32.37816619873047,
+          -26.56741714477539
+        ]
+      }
+    }
+  },
+  "2202-R21__horizontal-7-b": {
+    "red_pixel_fraction": 0.13278645833333333,
+    "xor_fraction": 0.004079861111111111,
+    "masks": {
+      "none": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.370046615600586,
+        "release_ee": 16.315070152282715,
+        "three_one": -2.4309654235839844,
+        "ee_q": -20.6851167678833,
+        "raw_support": [
+          4.967992305755615,
+          -55.131675720214844,
+          -36.91508102416992
+        ]
+      },
+      "all": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4908108711242676,
+        "release_ee": 9.475128293037415,
+        "three_one": -4.104536056518555,
+        "ee_q": -7.984317481517792,
+        "raw_support": [
+          8.938411712646484,
+          -36.131954193115234,
+          -32.404048919677734
+        ]
+      },
+      "red_union": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 1.4885494709014893,
+        "release_ee": 9.48843789100647,
+        "three_one": -4.108808517456055,
+        "ee_q": -7.999888479709625,
+        "raw_support": [
+          8.93340015411377,
+          -36.13532257080078,
+          -32.411895751953125
+        ]
+      },
+      "outside_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.354409217834473,
+        "release_ee": 16.38841152191162,
+        "three_one": -2.4680118560791016,
+        "ee_q": -20.742820739746094,
+        "raw_support": [
+          4.985676288604736,
+          -55.17625045776367,
+          -36.958465576171875
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.859269618988037,
+        "release_ee": 15.498350620269775,
+        "three_one": -2.0755081176757812,
+        "ee_q": -20.357620239257812,
+        "raw_support": [
+          4.8686699867248535,
+          -55.19385528564453,
+          -37.5946044921875
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.781355381011963,
+        "release_ee": 4.709982633590698,
+        "three_one": -0.3848381042480469,
+        "ee_q": -9.491338014602661,
+        "raw_support": [
+          10.708518028259277,
+          -58.39781188964844,
+          -53.00011444091797
+        ]
+      }
+    }
+  },
+  "horizontal-7-b__2202-R21": {
+    "red_pixel_fraction": 0.13278645833333333,
+    "xor_fraction": 0.004079861111111111,
+    "masks": {
+      "none": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.195852279663086,
+        "release_ee": 10.74973440170288,
+        "three_one": -4.6460723876953125,
+        "ee_q": -8.553882122039795,
+        "raw_support": [
+          24.930768966674805,
+          -12.94349193572998,
+          -22.663089752197266
+        ]
+      },
+      "all": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.683765411376953,
+        "release_ee": 12.69840955734253,
+        "three_one": 5.913002014160156,
+        "ee_q": -17.382174968719482,
+        "raw_support": [
+          33.50433349609375,
+          -34.345218658447266,
+          -30.19562339782715
+        ]
+      },
+      "red_union": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -4.69327449798584,
+        "release_ee": 12.764081954956055,
+        "three_one": 5.889629364013672,
+        "ee_q": -17.457356452941895,
+        "raw_support": [
+          33.50433349609375,
+          -34.37417984008789,
+          -30.229869842529297
+        ]
+      },
+      "outside_red": {
+        "kind": "begin_release",
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": 2.1951041221618652,
+        "release_ee": 10.758299350738525,
+        "three_one": -4.651622772216797,
+        "ee_q": -8.56319522857666,
+        "raw_support": [
+          24.927387237548828,
+          -12.949390411376953,
+          -22.674455642700195
+        ]
+      },
+      "both_red": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 200,
+        "release_q": -3.376697540283203,
+        "release_ee": 5.415165901184082,
+        "three_one": 6.856315612792969,
+        "ee_q": -8.791863441467285,
+        "raw_support": [
+          26.67530632019043,
+          -33.470401763916016,
+          -32.707759857177734
+        ]
+      },
+      "red_xor": {
+        "kind": "move_qpos",
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_q": -2.8330869674682617,
+        "release_ee": 13.060092449188232,
+        "three_one": 5.15473747253418,
+        "ee_q": -15.893179416656494,
+        "raw_support": [
+          33.35955810546875,
+          -33.05711364746094,
+          -27.15850830078125
+        ]
+      }
+    }
+  }
+}

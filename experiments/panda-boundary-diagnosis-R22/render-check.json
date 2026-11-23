@@ -1,0 +1,122 @@
+{
+  "34": {
+    "head_camera": {
+      "max_abs": 1.0,
+      "different": 7354
+    },
+    "right_camera": {
+      "max_abs": 2.0,
+      "different": 6401
+    },
+    "left_camera": {
+      "max_abs": 2.0,
+      "different": 6704
+    },
+    "third_camera": {
+      "max_abs": 9.0,
+      "different": 7642
+    },
+    "state": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "control_target": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "ee": {
+      "max_abs": 0.0,
+      "different": 0
+    }
+  },
+  "35": {
+    "head_camera": {
+      "max_abs": 1.0,
+      "different": 6629
+    },
+    "right_camera": {
+      "max_abs": 2.0,
+      "different": 6168
+    },
+    "left_camera": {
+      "max_abs": 1.0,
+      "different": 2769
+    },
+    "third_camera": {
+      "max_abs": 6.0,
+      "different": 6171
+    },
+    "state": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "control_target": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "ee": {
+      "max_abs": 0.0,
+      "different": 0
+    }
+  },
+  "36": {
+    "head_camera": {
+      "max_abs": 3.0,
+      "different": 6848
+    },
+    "right_camera": {
+      "max_abs": 1.0,
+      "different": 6661
+    },
+    "left_camera": {
+      "max_abs": 1.0,
+      "different": 6559
+    },
+    "third_camera": {
+      "max_abs": 1.0,
+      "different": 5960
+    },
+    "state": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "control_target": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "ee": {
+      "max_abs": 3.8139178794305284e-10,
+      "different": 7
+    }
+  },
+  "37": {
+    "head_camera": {
+      "max_abs": 11.0,
+      "different": 9392
+    },
+    "right_camera": {
+      "max_abs": 26.0,
+      "different": 9307
+    },
+    "left_camera": {
+      "max_abs": 2.0,
+      "different": 9447
+    },
+    "third_camera": {
+      "max_abs": 3.0,
+      "different": 8152
+    },
+    "state": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "control_target": {
+      "max_abs": 0.0,
+      "different": 0
+    },
+    "ee": {
+      "max_abs": 1.193124196108286e-07,
+      "different": 8
+    }
+  }
+}

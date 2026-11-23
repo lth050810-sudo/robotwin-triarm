@@ -1,0 +1,18 @@
+{
+  "verified_prefix_requests": 38,
+  "verified_prefix_observations": 38,
+  "issued_at_target": false,
+  "method": "rendered",
+  "exact_online_scores": false,
+  "sim_step": 8715,
+  "original_physics_sha": "0536168551e39dbe6dfcd4b7a1957da3ca124e1efea0f8b914cdcdb448e3d19c",
+  "replay_physics_sha": null,
+  "replayed_public_sha": "2febdfc36144e77d498734794e147ee23c7cecaf6ff12fe602acc2e8e09d9c5a",
+  "replayed_npz_sha": "3a2a4a27cef3d015baa24f9478a1f77fa92676d6ace716486ec4e6f903b2b291",
+  "original_online_log_max_abs_error": {
+    "kind": 0.015325307846069336,
+    "members": 0.012944221496582031,
+    "support": 0.009906768798828125,
+    "history": 0.0
+  }
+}
