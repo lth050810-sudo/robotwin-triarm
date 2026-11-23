@@ -1,0 +1,1072 @@
+{
+  "focus": {
+    "horizontal-1-a": {
+      "R23": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 2.4669876098632812,
+        "three_minus_one": -12.822175979614258
+      },
+      "R21": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 3.854278564453125,
+        "three_minus_one": -15.421041488647461
+      },
+      "R24": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": -2.864365577697754,
+        "three_minus_one": 2.223480224609375
+      }
+    },
+    "horizontal-1-b": {
+      "R23": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 1.7792978286743164,
+        "three_minus_one": -9.289520263671875
+      },
+      "R21": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 1.6417169570922852,
+        "three_minus_one": -8.513469696044922
+      },
+      "R24": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": -3.027043342590332,
+        "three_minus_one": 2.8064231872558594
+      }
+    },
+    "horizontal-4-b": {
+      "R23": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 4.06434440612793,
+        "three_minus_one": -1.3049430847167969
+      },
+      "R21": {
+        "kind": 6,
+        "members": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": 7.51431941986084,
+        "three_minus_one": -5.656606674194336
+      },
+      "R24": {
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "release_minus_move": -1.4514198303222656,
+        "three_minus_one": 1.9956321716308594
+      }
+    }
+  },
+  "layouts": {
+    "2026112201": {
+      "prefix": {
+        "prefix_length": 33,
+        "gate": true,
+        "sim_step": 8171,
+        "physical_hash": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+        "tensors_history_rng_equal": true,
+        "first_discrete_difference_from_R21": {
+          "event": 37,
+          "fields": [
+            "kind",
+            "submitted",
+            "accepted"
+          ],
+          "control": {
+            "kind": 1,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": true
+          },
+          "candidate": {
+            "kind": 6,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": false,
+            "accepted": null
+          }
+        },
+        "first_discrete_difference_from_R23": {
+          "event": 37,
+          "fields": [
+            "kind",
+            "submitted",
+            "accepted"
+          ],
+          "control": {
+            "kind": 1,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": true
+          },
+          "candidate": {
+            "kind": 6,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": false,
+            "accepted": null
+          }
+        }
+      },
+      "versions": {
+        "R21": {
+          "requests": 38,
+          "predictions": 39,
+          "terminal": "ValueError: Release requires explicit support",
+          "last_event": 38,
+          "first_rejection": null,
+          "release_accepted": null,
+          "counts": {
+            "eligible": 6,
+            "ready": 0,
+            "missed": 0,
+            "early": 1,
+            "wrong_members": 1,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 1,
+            "release_chosen": 1,
+            "release_submitted": 0,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 5,
+          "omitted": [],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8601,
+              "kind": 1,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 7.309277905151235,
+              "xy_mm": 16.893222298341264,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": true,
+              "reason": null,
+              "begin_score": 8.548253059387207,
+              "move_score": 9.702539443969727
+            },
+            {
+              "event": 38,
+              "step": 8715,
+              "kind": 6,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 1.0921230912208646,
+              "xy_mm": 2.0808232341971777,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": false,
+              "accepted": null,
+              "reason": "ValueError: Release requires explicit support",
+              "begin_score": 9.7449951171875,
+              "move_score": -2.112305164337158
+            }
+          ]
+        },
+        "R23": {
+          "requests": 43,
+          "predictions": 43,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 42,
+          "first_rejection": {
+            "event": 38,
+            "reason": "Release needs client approach: gap_m=0.0010805528925266206"
+          },
+          "release_accepted": null,
+          "counts": {
+            "eligible": 10,
+            "ready": 0,
+            "missed": 0,
+            "early": 1,
+            "wrong_members": 0,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 0,
+            "release_chosen": 1,
+            "release_submitted": 1,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 9,
+          "omitted": [],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8601,
+              "kind": 1,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 7.309277905151235,
+              "xy_mm": 16.893222298341264,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": true,
+              "reason": null,
+              "begin_score": 9.157796859741211,
+              "move_score": 9.30087947845459
+            },
+            {
+              "event": 38,
+              "step": 8715,
+              "kind": 6,
+              "members": [
+                true,
+                false,
+                false
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 1.0805528925266206,
+              "xy_mm": 2.0859326326912266,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Release needs client approach: gap_m=0.0010805528925266206",
+              "begin_score": 13.272625923156738,
+              "move_score": -5.342104911804199
+            },
+            {
+              "event": 39,
+              "step": 8715,
+              "kind": 1,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 1.0805528925266206,
+              "xy_mm": 2.0859326326912266,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Release adjustment target or cumulative budget exceeded",
+              "begin_score": 6.286012649536133,
+              "move_score": 1.7405664920806885
+            }
+          ]
+        },
+        "R24": {
+          "requests": 37,
+          "predictions": 38,
+          "terminal": "ValueError: Release requires explicit support",
+          "last_event": 37,
+          "first_rejection": null,
+          "release_accepted": null,
+          "counts": {
+            "eligible": 5,
+            "ready": 0,
+            "missed": 0,
+            "early": 1,
+            "wrong_members": 1,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 1,
+            "release_chosen": 1,
+            "release_submitted": 0,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 4,
+          "omitted": [],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8601,
+              "kind": 6,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 7.309277905151235,
+              "xy_mm": 16.893222298341264,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": false,
+              "accepted": null,
+              "reason": "ValueError: Release requires explicit support",
+              "begin_score": 10.995011329650879,
+              "move_score": 7.664735317230225
+            }
+          ]
+        }
+      }
+    },
+    "2026112202": {
+      "prefix": {
+        "prefix_length": 33,
+        "gate": true,
+        "sim_step": 8171,
+        "physical_hash": "7129751f8ce916d1de46f93998880bf1e3c6db2f80c190767d08a173e4871969",
+        "tensors_history_rng_equal": true,
+        "first_difference_from_R21": 35,
+        "first_difference_from_R23": 35,
+        "first_discrete_difference_from_R21": {
+          "event": 35,
+          "fields": [
+            "members",
+            "accepted"
+          ],
+          "control": {
+            "kind": 0,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": true
+          },
+          "candidate": {
+            "kind": 0,
+            "members": [
+              true,
+              false,
+              false
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": false
+          }
+        },
+        "first_discrete_difference_from_R23": {
+          "event": 35,
+          "fields": [
+            "members",
+            "accepted"
+          ],
+          "control": {
+            "kind": 0,
+            "members": [
+              true,
+              true,
+              true
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": true
+          },
+          "candidate": {
+            "kind": 0,
+            "members": [
+              true,
+              false,
+              false
+            ],
+            "support": [
+              true,
+              false,
+              false
+            ],
+            "ticks": 100,
+            "submitted": true,
+            "accepted": false
+          }
+        }
+      },
+      "versions": {
+        "R21": {
+          "requests": 40,
+          "predictions": 40,
+          "terminal": "ValueError: Safety stop",
+          "last_event": 39,
+          "first_rejection": {
+            "event": 38,
+            "reason": "Move must identify every held object"
+          },
+          "release_accepted": null,
+          "counts": {
+            "eligible": 7,
+            "ready": 2,
+            "missed": 2,
+            "early": 0,
+            "wrong_members": 0,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 0,
+            "release_chosen": 0,
+            "release_submitted": 0,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 7,
+          "omitted": [
+            {
+              "event": 38,
+              "kind": 0,
+              "omitted": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8706,
+              "kind": 0,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 19.126683208160134,
+              "xy_mm": 40.06238035478478,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": true,
+              "reason": null,
+              "begin_score": 3.0407960414886475,
+              "move_score": 11.698626518249512
+            },
+            {
+              "event": 38,
+              "step": 8871,
+              "kind": 0,
+              "members": [
+                true,
+                false,
+                false
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": true,
+              "gap_mm": -0.0038446485995935475,
+              "xy_mm": 1.8329137486467515,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Move must identify every held object",
+              "begin_score": 6.566903114318848,
+              "move_score": 10.936949729919434
+            },
+            {
+              "event": 39,
+              "step": 8871,
+              "kind": 1,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": true,
+              "gap_mm": -0.0038446485995935475,
+              "xy_mm": 1.8329137486467515,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Support approach too fast",
+              "begin_score": 7.844491481781006,
+              "move_score": 6.653432846069336
+            }
+          ]
+        },
+        "R23": {
+          "requests": 40,
+          "predictions": 40,
+          "terminal": "ValueError: Safety stop",
+          "last_event": 39,
+          "first_rejection": {
+            "event": 38,
+            "reason": "Move must identify every held object"
+          },
+          "release_accepted": null,
+          "counts": {
+            "eligible": 7,
+            "ready": 2,
+            "missed": 2,
+            "early": 0,
+            "wrong_members": 0,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 0,
+            "release_chosen": 0,
+            "release_submitted": 0,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 7,
+          "omitted": [
+            {
+              "event": 38,
+              "kind": 0,
+              "omitted": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8706,
+              "kind": 0,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": false,
+              "gap_mm": 19.126683208160134,
+              "xy_mm": 40.06238035478478,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": true,
+              "reason": null,
+              "begin_score": 0.7526113986968994,
+              "move_score": 13.805753707885742
+            },
+            {
+              "event": 38,
+              "step": 8871,
+              "kind": 0,
+              "members": [
+                true,
+                false,
+                false
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": true,
+              "gap_mm": -0.0038446485995935475,
+              "xy_mm": 1.8329137486467515,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Move must identify every held object",
+              "begin_score": 7.153334140777588,
+              "move_score": 10.625656127929688
+            },
+            {
+              "event": 39,
+              "step": 8871,
+              "kind": 1,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": true,
+              "gap_mm": -0.0038446485995935475,
+              "xy_mm": 1.8329137486467515,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Support approach too fast",
+              "begin_score": 8.316081047058105,
+              "move_score": 6.784770965576172
+            }
+          ]
+        },
+        "R24": {
+          "requests": 38,
+          "predictions": 38,
+          "terminal": "ValueError: Safety stop",
+          "last_event": 37,
+          "first_rejection": {
+            "event": 35,
+            "reason": "Move must identify every held object"
+          },
+          "release_accepted": null,
+          "counts": {
+            "eligible": 5,
+            "ready": 1,
+            "missed": 1,
+            "early": 0,
+            "wrong_members": 0,
+            "wrong_support": 0,
+            "missing_support_for_named_arm": 0,
+            "release_chosen": 0,
+            "release_submitted": 0,
+            "release_accepted": 0,
+            "premature_continue": 0
+          },
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 5,
+          "omitted": [
+            {
+              "event": 35,
+              "kind": 0,
+              "omitted": [
+                1,
+                2
+              ]
+            }
+          ],
+          "focus": [
+            {
+              "event": 37,
+              "step": 8533,
+              "kind": 0,
+              "members": [
+                true,
+                true,
+                true
+              ],
+              "support": [
+                true,
+                false,
+                false
+              ],
+              "ticks": 100,
+              "eligible": true,
+              "ready": true,
+              "gap_mm": 0.08219066890891025,
+              "xy_mm": 8.009058522449978,
+              "state": "HELD",
+              "states": [
+                "HELD",
+                "HELD",
+                "HELD"
+              ],
+              "submitted": true,
+              "accepted": false,
+              "reason": "Support penetration",
+              "begin_score": 3.7595643997192383,
+              "move_score": 15.29366397857666
+            }
+          ]
+        }
+      }
+    },
+    "2026112203": {
+      "prefix": {
+        "prefix_length": 20,
+        "gate": false
+      },
+      "versions": {
+        "R21": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        },
+        "R23": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        },
+        "R24": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        }
+      }
+    },
+    "2026112204": {
+      "prefix": {
+        "prefix_length": 20,
+        "gate": false
+      },
+      "versions": {
+        "R21": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        },
+        "R23": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        },
+        "R24": {
+          "requests": 20,
+          "predictions": 20,
+          "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+          "last_event": 19,
+          "first_rejection": {
+            "event": 15,
+            "reason": "Invalid or uncentered cube closing geometry"
+          },
+          "release_accepted": null,
+          "counts": null,
+          "blue_stable": false,
+          "complete": false,
+          "home": false,
+          "move_predictions": 0,
+          "omitted": [],
+          "focus": []
+        }
+      }
+    }
+  }
+}

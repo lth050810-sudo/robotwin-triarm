@@ -1,0 +1,54 @@
+{
+  "zero_added_loss_reproduced_R23": 415,
+  "frozen_R23_sha": "a8ac074bf3b458282522068d0805d2193345091dd2428b831746bda342a71312",
+  "native_context_max_errors": {
+    "horizontal-1-a": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-1-b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-12-a": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-12-b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-4-a": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-4-b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-7-a": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "horizontal-7-b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
