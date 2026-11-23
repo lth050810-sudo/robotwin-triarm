@@ -1,0 +1,2662 @@
+{
+  "summary": {
+    "R26": {
+      "move": 13,
+      "release": 23,
+      "pair": 11,
+      "early": 12,
+      "move_kind": 16,
+      "release_kind": 24,
+      "kind_pair": 14,
+      "three_on_move": 16,
+      "one_on_release": 24,
+      "original_releases_retained": 23
+    },
+    "timing": {
+      "move": 11,
+      "release": 14,
+      "pair": 4,
+      "early": 10,
+      "move_kind": 16,
+      "release_kind": 16,
+      "kind_pair": 8,
+      "three_on_move": 16,
+      "one_on_release": 24,
+      "original_releases_retained": 14
+    },
+    "members": {
+      "move": 13,
+      "release": 11,
+      "pair": 5,
+      "early": 12,
+      "move_kind": 16,
+      "release_kind": 24,
+      "kind_pair": 14,
+      "three_on_move": 20,
+      "one_on_release": 13,
+      "original_releases_retained": 11
+    },
+    "combined": {
+      "move": 12,
+      "release": 11,
+      "pair": 4,
+      "early": 10,
+      "move_kind": 16,
+      "release_kind": 16,
+      "kind_pair": 8,
+      "three_on_move": 20,
+      "one_on_release": 13,
+      "original_releases_retained": 10
+    }
+  },
+  "rows": {
+    "R26": [
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      }
+    ],
+    "timing": [
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      }
+    ],
+    "members": [
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      }
+    ],
+    "combined": [
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          1,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": true,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          0
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          7,
+          7
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": true,
+        "one_on_release": false
+      },
+      {
+        "kind": [
+          6,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": true,
+        "move_kind": false,
+        "release_kind": true,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          0,
+          0
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": false,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": false,
+        "kind_pair": false,
+        "three_on_move": false,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          7,
+          1
+        ],
+        "move": true,
+        "release": true,
+        "pair": true,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": true,
+        "one_on_release": true
+      },
+      {
+        "kind": [
+          1,
+          6
+        ],
+        "members": [
+          1,
+          1
+        ],
+        "move": false,
+        "release": true,
+        "pair": false,
+        "early": false,
+        "move_kind": true,
+        "release_kind": true,
+        "kind_pair": true,
+        "three_on_move": false,
+        "one_on_release": true
+      }
+    ]
+  },
+  "folds": {
+    "layout-1a0caff409d32b132d3d307d": {
+      "train": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "test": [
+        2,
+        3
+      ],
+      "base": {
+        "move": 13,
+        "release": 23,
+        "pair": 11,
+        "early": 10,
+        "move_kind": 16,
+        "release_kind": 24,
+        "kind_pair": 14,
+        "three_on_move": 16,
+        "one_on_release": 23
+      },
+      "timing": {
+        "move": 13,
+        "release": 19,
+        "pair": 11,
+        "early": 8,
+        "move_kind": 17,
+        "release_kind": 22,
+        "kind_pair": 13,
+        "three_on_move": 16,
+        "one_on_release": 23
+      },
+      "members": {
+        "move": 13,
+        "release": 20,
+        "pair": 11,
+        "early": 10,
+        "move_kind": 16,
+        "release_kind": 24,
+        "kind_pair": 14,
+        "three_on_move": 19,
+        "one_on_release": 20
+      }
+    },
+    "layout-29767fe6491772a90d64e0f5": {
+      "train": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        24,
+        25,
+        27
+      ],
+      "test": [
+        1,
+        5,
+        9,
+        13,
+        20,
+        21,
+        23,
+        26
+      ],
+      "base": {
+        "move": 8,
+        "release": 16,
+        "pair": 7,
+        "early": 9,
+        "move_kind": 11,
+        "release_kind": 17,
+        "kind_pair": 10,
+        "three_on_move": 9,
+        "one_on_release": 17
+      },
+      "timing": {
+        "move": 8,
+        "release": 12,
+        "pair": 5,
+        "early": 4,
+        "move_kind": 15,
+        "release_kind": 15,
+        "kind_pair": 10,
+        "three_on_move": 9,
+        "one_on_release": 17
+      },
+      "members": {
+        "move": 9,
+        "release": 13,
+        "pair": 7,
+        "early": 9,
+        "move_kind": 11,
+        "release_kind": 17,
+        "kind_pair": 10,
+        "three_on_move": 14,
+        "one_on_release": 15
+      }
+    },
+    "layout-32794b712f347934753bce44": {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "test": [
+        8,
+        12,
+        18,
+        19
+      ],
+      "base": {
+        "move": 11,
+        "release": 19,
+        "pair": 9,
+        "early": 11,
+        "move_kind": 13,
+        "release_kind": 20,
+        "kind_pair": 11,
+        "three_on_move": 14,
+        "one_on_release": 20
+      },
+      "timing": {
+        "move": 14,
+        "release": 15,
+        "pair": 9,
+        "early": 3,
+        "move_kind": 20,
+        "release_kind": 18,
+        "kind_pair": 14,
+        "three_on_move": 14,
+        "one_on_release": 20
+      },
+      "members": {
+        "move": 10,
+        "release": 14,
+        "pair": 6,
+        "early": 11,
+        "move_kind": 13,
+        "release_kind": 20,
+        "kind_pair": 11,
+        "three_on_move": 17,
+        "one_on_release": 16
+      }
+    },
+    "layout-711246e2dc8d86fef0811b43": {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27
+      ],
+      "test": [
+        7,
+        11,
+        16,
+        17,
+        24
+      ],
+      "base": {
+        "move": 11,
+        "release": 19,
+        "pair": 10,
+        "early": 9,
+        "move_kind": 14,
+        "release_kind": 20,
+        "kind_pair": 13,
+        "three_on_move": 13,
+        "one_on_release": 20
+      },
+      "timing": {
+        "move": 12,
+        "release": 14,
+        "pair": 7,
+        "early": 7,
+        "move_kind": 16,
+        "release_kind": 17,
+        "kind_pair": 11,
+        "three_on_move": 13,
+        "one_on_release": 20
+      },
+      "members": {
+        "move": 11,
+        "release": 11,
+        "pair": 5,
+        "early": 9,
+        "move_kind": 14,
+        "release_kind": 20,
+        "kind_pair": 13,
+        "three_on_move": 14,
+        "one_on_release": 13
+      }
+    },
+    "layout-c2e9801aee6cb8f0c1e67942": {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "test": [
+        27
+      ],
+      "base": {
+        "move": 13,
+        "release": 22,
+        "pair": 11,
+        "early": 11,
+        "move_kind": 16,
+        "release_kind": 23,
+        "kind_pair": 14,
+        "three_on_move": 16,
+        "one_on_release": 23
+      },
+      "timing": {
+        "move": 15,
+        "release": 15,
+        "pair": 9,
+        "early": 6,
+        "move_kind": 20,
+        "release_kind": 19,
+        "kind_pair": 12,
+        "three_on_move": 16,
+        "one_on_release": 23
+      },
+      "members": {
+        "move": 11,
+        "release": 15,
+        "pair": 7,
+        "early": 11,
+        "move_kind": 16,
+        "release_kind": 23,
+        "kind_pair": 14,
+        "three_on_move": 18,
+        "one_on_release": 18
+      }
+    },
+    "layout-e6b4182604ea5f7d8646f331": {
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ],
+      "test": [
+        0,
+        4,
+        6,
+        10,
+        14,
+        15,
+        25
+      ],
+      "base": {
+        "move": 9,
+        "release": 16,
+        "pair": 7,
+        "early": 11,
+        "move_kind": 10,
+        "release_kind": 17,
+        "kind_pair": 8,
+        "three_on_move": 12,
+        "one_on_release": 17
+      },
+      "timing": {
+        "move": 11,
+        "release": 12,
+        "pair": 6,
+        "early": 6,
+        "move_kind": 14,
+        "release_kind": 16,
+        "kind_pair": 9,
+        "three_on_move": 12,
+        "one_on_release": 17
+      },
+      "members": {
+        "move": 9,
+        "release": 10,
+        "pair": 4,
+        "early": 11,
+        "move_kind": 10,
+        "release_kind": 17,
+        "kind_pair": 8,
+        "three_on_move": 14,
+        "one_on_release": 14
+      }
+    },
+    "layout-e9edc3db09e0a282bd637f08": {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "test": [
+        22
+      ],
+      "base": {
+        "move": 13,
+        "release": 23,
+        "pair": 11,
+        "early": 11,
+        "move_kind": 16,
+        "release_kind": 23,
+        "kind_pair": 14,
+        "three_on_move": 16,
+        "one_on_release": 24
+      },
+      "timing": {
+        "move": 15,
+        "release": 19,
+        "pair": 10,
+        "early": 5,
+        "move_kind": 21,
+        "release_kind": 21,
+        "kind_pair": 16,
+        "three_on_move": 16,
+        "one_on_release": 24
+      },
+      "members": {
+        "move": 13,
+        "release": 18,
+        "pair": 8,
+        "early": 11,
+        "move_kind": 16,
+        "release_kind": 23,
+        "kind_pair": 14,
+        "three_on_move": 19,
+        "one_on_release": 20
+      }
+    }
+  },
+  "eligible": []
+}

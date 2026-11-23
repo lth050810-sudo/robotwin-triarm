@@ -1,0 +1,1118 @@
+{
+  "admitted": [
+    {
+      "name": "panda-arrival-R15/anchor-2026111701-46",
+      "folder": "panda-arrival-R15/anchor-2026111701-46/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        116,
+        117
+      ],
+      "start": {
+        "gap_mm": 78.94565169350243,
+        "xy_mm": 0.8682838386736129,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.006565288058535401,
+        "xy_mm": 8.192309954820466,
+        "state": "HELD"
+      },
+      "stable": 284,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "901fb6af64522c7480fea38a5b443be081048d6702d9c070b259de8a25240d82",
+        "7ee7759499399a429cf7c71e9b02b856ca60143d679d1b8472852e4f18474f26",
+        "f8b1c189fa71369c2a76fc7fdafaf0543422a2b0474a05c93869cd152f373434",
+        "ffc1f33457c82c050abad1e7f137e374951bab5636feb5828d698f96318abd51",
+        "c8c4144b3a50b963be081738810f2107004d93ad9a614ed32c4fc049c961ea16",
+        "029df1817d2718fd2191e687c963ebe418a89dc6ebb764c028f0b44e4fc78152",
+        "f8b1c189fa71369c2a76fc7fdafaf0543422a2b0474a05c93869cd152f373434",
+        "ffc1f33457c82c050abad1e7f137e374951bab5636feb5828d698f96318abd51",
+        "c8c4144b3a50b963be081738810f2107004d93ad9a614ed32c4fc049c961ea16",
+        "029df1817d2718fd2191e687c963ebe418a89dc6ebb764c028f0b44e4fc78152",
+        "1b0625bad5fc31e5522bf46f3b59b5e670c1551fa69e6c265cbf84d2fb344a84",
+        "8fdc97aa28b4a087b933002696c2515b8a00b5a69495fe76ac0a7c278e71ad35"
+      ]
+    },
+    {
+      "name": "panda-arrival-R15/anchor-2026111707-46",
+      "folder": "panda-arrival-R15/anchor-2026111707-46/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        42,
+        43
+      ],
+      "start": {
+        "gap_mm": 68.49655936763155,
+        "xy_mm": 41.62181213345663,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.27293400140482316,
+        "xy_mm": 20.072879131706,
+        "state": "HELD"
+      },
+      "stable": 283,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "382de0752274e095bd0173ea040aa0339cf177dccfe8ae73e98171d54b577b6c",
+        "880d4d9e057dedabd61e86d54b7b75d5395f2c3f96a0d17a4a8002c28150108e",
+        "c60562d24e1b2c8fbf3c5d754de31ba3996aa53468fa4345692e6f324889796d",
+        "4d743b07a88da06efd2b3b43083827803580bf2c4ee970b3786035d303b8cd08",
+        "a785d3d0227fd14b815e50bdaab1ba4881edf4a9c60ec9ffd68bd591dacea080",
+        "4be01c2ce4b403136f95953a70a90a1b33d3025469479737a8fb342e602d6c52",
+        "c60562d24e1b2c8fbf3c5d754de31ba3996aa53468fa4345692e6f324889796d",
+        "4d743b07a88da06efd2b3b43083827803580bf2c4ee970b3786035d303b8cd08",
+        "a785d3d0227fd14b815e50bdaab1ba4881edf4a9c60ec9ffd68bd591dacea080",
+        "4be01c2ce4b403136f95953a70a90a1b33d3025469479737a8fb342e602d6c52",
+        "3932d529d118f63c3e4ea5583b9d7f1c52e3367fec0c92e96a1fc3271ea65261",
+        "17ad049ffe94ad02378a042a2feb88f575887807a2ecbf5b048cab388318a2b6"
+      ]
+    },
+    {
+      "name": "panda-arrival-R15/anchor-2026111714-46",
+      "folder": "panda-arrival-R15/anchor-2026111714-46/retest",
+      "layout": "layout-1a0caff409d32b132d3d307d",
+      "events": [
+        89,
+        90
+      ],
+      "start": {
+        "gap_mm": 78.04290313739327,
+        "xy_mm": 2.5095286322425197,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.0013586040585877868,
+        "xy_mm": 3.084330187320089,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "38d36a5899b9b4857280354a5e7dc37930756535ab8617c735174a9b091c6130",
+        "44dd9b994dd9d7c6e9302ffa33995dc62d03c9dab3edfdd086cda686f5d102c4",
+        "59af74d29cdd3512430c5ce6f97023bf3bb5c433121905c0c114a0d016b30afa",
+        "4120c0cedcc67664e13d0138c7425cf68261c04ae1acfe44189fd8bc6e9e15e1",
+        "4394bf4c538129349866aacc668d4d808ef4f34ca965cc2d931e139d7ca2f6d1",
+        "27d94a2aafdda81835cb670266b19ca3d7f64eb0f5c6c206d26b108b67230ebe",
+        "59af74d29cdd3512430c5ce6f97023bf3bb5c433121905c0c114a0d016b30afa",
+        "4120c0cedcc67664e13d0138c7425cf68261c04ae1acfe44189fd8bc6e9e15e1",
+        "4394bf4c538129349866aacc668d4d808ef4f34ca965cc2d931e139d7ca2f6d1",
+        "27d94a2aafdda81835cb670266b19ca3d7f64eb0f5c6c206d26b108b67230ebe",
+        "a475fbbab15b937d6bf3362862e16b41f4f992b7f597df4e503efd786cbdfc7d",
+        "8916729c6166ff8176591a80fa713d56bebb60fe1a510bbd405f131341918871"
+      ]
+    },
+    {
+      "name": "panda-arrival-R15/target-2026111714-49",
+      "folder": "panda-arrival-R15/target-2026111714-49/retest",
+      "layout": "layout-1a0caff409d32b132d3d307d",
+      "events": [
+        39,
+        40
+      ],
+      "start": {
+        "gap_mm": 59.903813982382424,
+        "xy_mm": 4.2199816118344655,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.0020658387802630074,
+        "xy_mm": 15.809121627035607,
+        "state": "HELD"
+      },
+      "stable": 280,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "f25235d379c324534b813bced449598fc16dc15a89d018b667e0a44dfa33c6cc",
+        "25c1100f77f5860f0318c5cb799a659acf7ab6de2e66ed8684851255999b91f3",
+        "96545b81fc3d8febb7eeba92e39233d457c99e001a7fcd3e1369001e6ede52ea",
+        "a5b66e2382734fd2c99544de91023462ccf206e87a25a0f9545399643a4fa08f",
+        "514e35fcfd653af1f245956ff5053d74eaa576f7ebaebe641619bec23a94736b",
+        "92571307ca56251311237446579b89b25e7aa4359e41fcb133e68f1f3dd5daaa",
+        "96545b81fc3d8febb7eeba92e39233d457c99e001a7fcd3e1369001e6ede52ea",
+        "a5b66e2382734fd2c99544de91023462ccf206e87a25a0f9545399643a4fa08f",
+        "514e35fcfd653af1f245956ff5053d74eaa576f7ebaebe641619bec23a94736b",
+        "92571307ca56251311237446579b89b25e7aa4359e41fcb133e68f1f3dd5daaa",
+        "f09e8de25f3f51cc4ce876c32549f1b540af042c995b0f9d06b42ed35dd867ce",
+        "eee035477cbedc1f30d394a5851c3a754deb2edfafc9d2799bcb13dc2a4d6327"
+      ]
+    },
+    {
+      "name": "panda-arrival-R15/warm-2026111701-44",
+      "folder": "panda-arrival-R15/warm-2026111701-44/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        146,
+        147
+      ],
+      "start": {
+        "gap_mm": 31.754095487995126,
+        "xy_mm": 21.078715908045996,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -1.5770947325854934e-05,
+        "xy_mm": 3.265740092951011,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "09119361bb00341339f092172dbbf144312c7be1ec0b9f842821ffa846a1ab5c",
+        "af968ca5c32bfdb4cc751fb214459fdd8a2a088e49d9686464008c99d9220388",
+        "c3866ba5d9fa7a24fe9e3f6791059ed8dd3ec53d32346909c4751011beb9126f",
+        "8e001c5b745a182661a81c769ec1bd266a1380c52191308e407b18da267d7e33",
+        "68a654a10e07e14794709a98e90495fbf8b64476d5dc951dacff79ad69e673a2",
+        "af0309f3565463b3a7f51d71061cf1cfa372de0fbac6fa9cb1911e92c40015ce",
+        "c3866ba5d9fa7a24fe9e3f6791059ed8dd3ec53d32346909c4751011beb9126f",
+        "8e001c5b745a182661a81c769ec1bd266a1380c52191308e407b18da267d7e33",
+        "68a654a10e07e14794709a98e90495fbf8b64476d5dc951dacff79ad69e673a2",
+        "af0309f3565463b3a7f51d71061cf1cfa372de0fbac6fa9cb1911e92c40015ce",
+        "3298697b153ed052e4a5e2c659445f7cd757ebf4be4d6483fc39c65c6b4fe84e",
+        "e8fc7375724e2fb9ea24d9e61d5d1ab137fe48971c4a9abed9896463c31b4ad0"
+      ]
+    },
+    {
+      "name": "panda-arrival-R15/warm-2026111707-42",
+      "folder": "panda-arrival-R15/warm-2026111707-42/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        137,
+        138
+      ],
+      "start": {
+        "gap_mm": 18.680255478248032,
+        "xy_mm": 13.986368026088124,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.005262664635630188,
+        "xy_mm": 7.87732810625286,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "965e3069b971bf237ae053bba4a57ceed724cab0de86b738cae5a9946816e64a",
+        "50657975b9d7db418fdc30a9198435f080d767e68f346d6d3e423cfbfece1b17",
+        "676d26ddf551afad1603890076ae668fa37f3ed49da73f84fefa837367e54e2d",
+        "8e440fd96e5a2944f72432a212b0f58c143be48c08bf9f8c45128bc5cf5f6415",
+        "49754a459b526ebf62175f6b2cbc8fe90b2d81bcdf6fc48688af1d410383cc3d",
+        "c6eda0b1029601ed8ebbccf2c6a28dcd2473977b761db16da8a3743c0b3c98f8",
+        "676d26ddf551afad1603890076ae668fa37f3ed49da73f84fefa837367e54e2d",
+        "8e440fd96e5a2944f72432a212b0f58c143be48c08bf9f8c45128bc5cf5f6415",
+        "49754a459b526ebf62175f6b2cbc8fe90b2d81bcdf6fc48688af1d410383cc3d",
+        "c6eda0b1029601ed8ebbccf2c6a28dcd2473977b761db16da8a3743c0b3c98f8",
+        "2b93838d36f4d0793420a2d3c52e34c3c5e858c5b824f0a40fd835051d9d9c49",
+        "f92a7155b637fb74767bb9fdcd8dacdd3c8f0677acc5f1dc185b84a7e8640680"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-1-a",
+      "folder": "panda-teacher-release-R19/horizontal-1-a/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 22.00417070649563,
+        "xy_mm": 44.60718996867174,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.000580713551689982,
+        "xy_mm": 2.9519641706673103,
+        "state": "HELD"
+      },
+      "stable": 279,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "ff738f2aa1e8191ef1862d096f41d552bafe9535d0c4287239c6c9b2442d9ef1",
+        "1460372a400e0f4341aca0945ec7c8f661c1d44660831e7b8c3f1c83119d6ffb",
+        "747be47b94695ba069e6fe516a4567bd57e47700101189f8da63de77128062d4",
+        "4530afdbfe0041f28881e61cd2584e846730aeff9db9f9ce4512efdc34f61db5",
+        "a4b091acd7ec6660fe88f6f1faacc4c0ee0990c3261b00d3387b767d8d70a279",
+        "2c12f1b8b3951c7fc62cf5d7addf1168cfc9494c6623c829cccb1e5b3445ddcf",
+        "747be47b94695ba069e6fe516a4567bd57e47700101189f8da63de77128062d4",
+        "4530afdbfe0041f28881e61cd2584e846730aeff9db9f9ce4512efdc34f61db5",
+        "a4b091acd7ec6660fe88f6f1faacc4c0ee0990c3261b00d3387b767d8d70a279",
+        "2c12f1b8b3951c7fc62cf5d7addf1168cfc9494c6623c829cccb1e5b3445ddcf",
+        "99aebd7ebf17a8e42a73b83ad93605cf66adbd1c1b623b9850c55d1368011431",
+        "4a55a09db705e63b5ad140700735e2d4b562da5b6c4e8d46b70ad8b696c83676"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-12-a",
+      "folder": "panda-teacher-release-R19/horizontal-12-a/retest",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "events": [
+        42,
+        43
+      ],
+      "start": {
+        "gap_mm": 22.037302867975118,
+        "xy_mm": 43.29261277721632,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.00037291110799309024,
+        "xy_mm": 2.798607124891979,
+        "state": "HELD"
+      },
+      "stable": 279,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "6ea7a3bd4f4b8c80e6573f0ffebbf3dddcadb2c84d069e9ff7e6f981e56d4f73",
+        "20700b4f72353771e465c612c1a84a4d73fe281b26372bf71fc33f9c1b4507e4",
+        "8104e39eb2fa999d7f7c6ae3cbda4753777d3e9c5aeb327b09e705c61f11430d",
+        "2f51e2c6104f76cdc61d0bbfcd331c07df268f55cac07613bcba0ecd75f6acfb",
+        "e8a3a111d9ae053ec20c13c1360e07880cba026b1d824843bb7302c988f70af5",
+        "2ff329ebea7ea732e7b7626dcce3bb64a35e9d96489ae0c6e3fd10e7bf442dfa",
+        "8104e39eb2fa999d7f7c6ae3cbda4753777d3e9c5aeb327b09e705c61f11430d",
+        "2f51e2c6104f76cdc61d0bbfcd331c07df268f55cac07613bcba0ecd75f6acfb",
+        "e8a3a111d9ae053ec20c13c1360e07880cba026b1d824843bb7302c988f70af5",
+        "2ff329ebea7ea732e7b7626dcce3bb64a35e9d96489ae0c6e3fd10e7bf442dfa",
+        "9cb3cf13628293fb952e9fe84031f86bc1b7574df032cbb29d8bb6b19c8d269e",
+        "e5a20ed282a8668fe9f2fd2acd9a99415f0604a23e84a2ec919ef03e71f6d993"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-4-b",
+      "folder": "panda-teacher-release-R19/horizontal-4-b/retest",
+      "layout": "layout-32794b712f347934753bce44",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 21.99935567128708,
+        "xy_mm": 43.375089633064775,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.0016267985665230356,
+        "xy_mm": 3.1323052710542933,
+        "state": "HELD"
+      },
+      "stable": 278,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "2bd632d3c59531adff7919272bb01d54fb9e3a70ec2382e4940ddeff029980b3",
+        "7e01e244d0f641a9e7006d498ff399d8020ec248b4f33306524204ee8625c4bf",
+        "c3ec60640c316a57af95ab43071b1d628cdbbdfbecb87131bae527bf761e3136",
+        "ade996c1fdd0053779281f80b829e9467cb41fe09516223a0828669329bfc019",
+        "2823014bdf1ee2b26c0d068e46aaa48f2c04170f26b44bbbb44c3d1bb5c5d397",
+        "a24c41bb43595ffcf487a0e64393932f9cdac6efbdc87a24156d766206483aa1",
+        "c3ec60640c316a57af95ab43071b1d628cdbbdfbecb87131bae527bf761e3136",
+        "ade996c1fdd0053779281f80b829e9467cb41fe09516223a0828669329bfc019",
+        "2823014bdf1ee2b26c0d068e46aaa48f2c04170f26b44bbbb44c3d1bb5c5d397",
+        "a24c41bb43595ffcf487a0e64393932f9cdac6efbdc87a24156d766206483aa1",
+        "470f0358c0ba81f14b7a53d755fb2acf7fe011cc9b62163cbb85bcae6847b012",
+        "acf1e34b53a61b842b3a299b01b9f34c3b69953d495f4ba79c378ba30ec4b930"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/horizontal-7-b",
+      "folder": "panda-teacher-release-R19/horizontal-7-b/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        42,
+        43
+      ],
+      "start": {
+        "gap_mm": 22.08069559652359,
+        "xy_mm": 46.73207736062042,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.0015635351156007005,
+        "xy_mm": 2.706864009205531,
+        "state": "HELD"
+      },
+      "stable": 280,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "3444afaf5ba548ef5c224bc4bd525f71ce81dcc2d917d7b3ca0496a3a3b7ecde",
+        "7008647a3c5a28ee2c3d7e6e28e77865020d97bf2aa6e5239ae38b548e255bd0",
+        "578c60faeb88687390aaea387c6227a163b9c0eb9016d1bc10556656ce66504d",
+        "d240eb8e5ff0788718fad858b4d89c6299e5c8d310a5226df1492346e5c0c65e",
+        "de9d2db8827d5855b6aa635a912d21759ae8557a4ea31ec66a9b8f7e89201fe0",
+        "b905400afbabe4e73f0eed66090544eddd0a87ca6bdb61578a5faaa39fea72db",
+        "578c60faeb88687390aaea387c6227a163b9c0eb9016d1bc10556656ce66504d",
+        "d240eb8e5ff0788718fad858b4d89c6299e5c8d310a5226df1492346e5c0c65e",
+        "de9d2db8827d5855b6aa635a912d21759ae8557a4ea31ec66a9b8f7e89201fe0",
+        "b905400afbabe4e73f0eed66090544eddd0a87ca6bdb61578a5faaa39fea72db",
+        "f31ed38084bab3a3e543005bdadda706d692b1a79f3e2372d7cdc7561c9b9d1f",
+        "06912a5ee86d78fe5b4ede41ff5886dca5993c12b11d9c3cb6784e188907c418"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-1-a",
+      "folder": "panda-teacher-release-R19/ee-1-a/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 37.067268005339436,
+        "xy_mm": 3.4945928440510454,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.0025675084907028634,
+        "xy_mm": 3.6339970507956405,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "ff738f2aa1e8191ef1862d096f41d552bafe9535d0c4287239c6c9b2442d9ef1",
+        "5b116108ca52065cc7948062431d6bec9d235ccdf3ab16d6d5a97d2bbbea1c14",
+        "e876f612977b04830520a4bd3fa49dd59115487665783d30f1f85ef54e08fd7a",
+        "b0f385ecb03d48298c27bac79198db403e693a30e3be1732a1d7705f2e3d4bd4",
+        "2a8e8de6362d67bd76c74be8dcd4141595696e53f8f9bd3349211357b1656fa8",
+        "4fb05054debbaad2cad1d63e908466346a33b4d2327df58d02bdf4a06254d2e6",
+        "e876f612977b04830520a4bd3fa49dd59115487665783d30f1f85ef54e08fd7a",
+        "b0f385ecb03d48298c27bac79198db403e693a30e3be1732a1d7705f2e3d4bd4",
+        "2a8e8de6362d67bd76c74be8dcd4141595696e53f8f9bd3349211357b1656fa8",
+        "4fb05054debbaad2cad1d63e908466346a33b4d2327df58d02bdf4a06254d2e6",
+        "2d4c71b5bddf83c0860163610e561064aec3426ab2780b9f83ea118f38121886",
+        "0b768ea6c45af6a5e2a390bb48377e55a6c3e53189209fd69cd0ed6dd789c128"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-12-a",
+      "folder": "panda-teacher-release-R19/ee-12-a/retest",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "events": [
+        42,
+        43
+      ],
+      "start": {
+        "gap_mm": 36.085333025548614,
+        "xy_mm": 4.116786277989369,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.000652214512175675,
+        "xy_mm": 3.6072134399379583,
+        "state": "HELD"
+      },
+      "stable": 284,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "6ea7a3bd4f4b8c80e6573f0ffebbf3dddcadb2c84d069e9ff7e6f981e56d4f73",
+        "3a9980f10773ad3f82f7602637829bd604cce2a0d15ac490a40135ef36624af5",
+        "a4d3f4401f2f5191aec2ddae49ecb9a584091add4ecfe812612fd1a721dfe56b",
+        "5c2f830eff2c322c9bb13bdad1a277ac55b80a5508f56a77e361653b7d9af113",
+        "e3fd06363dd1c8615e2b44ae996fc37c182905c6a1b4fb84836fb19db41455c2",
+        "51405f213bc0cf96ba9019a674ded71969b2b32270baa76f1336a64eb44dbd52",
+        "a4d3f4401f2f5191aec2ddae49ecb9a584091add4ecfe812612fd1a721dfe56b",
+        "5c2f830eff2c322c9bb13bdad1a277ac55b80a5508f56a77e361653b7d9af113",
+        "e3fd06363dd1c8615e2b44ae996fc37c182905c6a1b4fb84836fb19db41455c2",
+        "51405f213bc0cf96ba9019a674ded71969b2b32270baa76f1336a64eb44dbd52",
+        "b7e910d65f82cf06a9e159fb760458756ccfd661133caee20746deb85403969b",
+        "6627a0e59c184bbf1eb0602d12900d595789accba936dca34fb5a1ef54fdd9c4"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-4-a",
+      "folder": "panda-teacher-release-R19/ee-4-a/retest",
+      "layout": "layout-32794b712f347934753bce44",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 36.30491700547278,
+        "xy_mm": 4.277908553578796,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.004774262051809863,
+        "xy_mm": 3.6779088480821627,
+        "state": "HELD"
+      },
+      "stable": 283,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "2bd632d3c59531adff7919272bb01d54fb9e3a70ec2382e4940ddeff029980b3",
+        "46ccf58a963393ff20098f61c85fe270c4504e1e877a0ac33cc42f06a28f4cd7",
+        "9bc7beb7f2de94c6ff1d8c1dc937c0b68afe0d726fee97300920bad7898be751",
+        "578789f7eb4dc734451c2ab9b293f18129c4985e04df539a43e516fd5047b634",
+        "a5eda149a3dd1307f9fa3906578eb00332423812e82bbd5baf2c24c91f79e1e8",
+        "1b926974cfb3f7580851e36a0fcf78fc8445d680f5dded50c10057cfdde678d2",
+        "9bc7beb7f2de94c6ff1d8c1dc937c0b68afe0d726fee97300920bad7898be751",
+        "578789f7eb4dc734451c2ab9b293f18129c4985e04df539a43e516fd5047b634",
+        "a5eda149a3dd1307f9fa3906578eb00332423812e82bbd5baf2c24c91f79e1e8",
+        "1b926974cfb3f7580851e36a0fcf78fc8445d680f5dded50c10057cfdde678d2",
+        "355dd12695f2c968421a4777267333dffe8c215cafd5890f7f170c40faba6d79",
+        "f866e640cbc46ec8d0c8f77bad7b69594560d61b8f1ef6818a22798068cc9418"
+      ]
+    },
+    {
+      "name": "panda-teacher-release-R19/ee-7-a",
+      "folder": "panda-teacher-release-R19/ee-7-a/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        42,
+        43
+      ],
+      "start": {
+        "gap_mm": 41.27000303938988,
+        "xy_mm": 2.71636430314484,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.0020120735280126922,
+        "xy_mm": 4.761197476560862,
+        "state": "HELD"
+      },
+      "stable": 283,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "3444afaf5ba548ef5c224bc4bd525f71ce81dcc2d917d7b3ca0496a3a3b7ecde",
+        "2e2382e93517c618f861c896f69b46ff98a0912dcd88391681f9e4def4006ccd",
+        "c8f085d93ce122dfd737718cbdc72140a2ffe37f318bf7179fe54c0b083976ca",
+        "e2660f9c95bac3f7cedb6592543c149750c7ab109276d75b536a48d6cd052a7e",
+        "61e5038c3481ea9b974762ee5835a562dbf3be41a5cc1083ecd0cf305301c10b",
+        "55f1f2adc46c42d06881bdffd4de4932edd6143a4c283f27b20d9eec58f95a17",
+        "c8f085d93ce122dfd737718cbdc72140a2ffe37f318bf7179fe54c0b083976ca",
+        "e2660f9c95bac3f7cedb6592543c149750c7ab109276d75b536a48d6cd052a7e",
+        "61e5038c3481ea9b974762ee5835a562dbf3be41a5cc1083ecd0cf305301c10b",
+        "55f1f2adc46c42d06881bdffd4de4932edd6143a4c283f27b20d9eec58f95a17",
+        "4c3c48b75af4358efecfafcead2bce01fab9f5b47529eb5deeeda6a24a233bd9",
+        "f37cb1fa968de566fa4dbaff62eb08857522b4dec7bf01f96c99b51fe15a1faa"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-1-a",
+      "folder": "panda-direction-R21/horizontal-1-a/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        46,
+        47
+      ],
+      "start": {
+        "gap_mm": 16.477678558439955,
+        "xy_mm": 42.614096775311644,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.2198935073102204,
+        "xy_mm": 3.002922804057722,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "ed5a028aebf644f3b01e8d92d70d1a6ea3a8a3d7766c3161208e4169680dc04b",
+        "abbcad257e249a6f4c3bc9fb075fe03ed36fe47398fec444b77fd5c758bec88c",
+        "7c68cc72d4ebdc9bf3fead85e0668cb7d8448a3a86937b7b728456da13da407c",
+        "f1f0a433fce56bd6bd8a726b3b0ca5d72e7fc5f38d4ae4a7bba1f62d6f2b8b55",
+        "a3fff8cdd3818cd21c3044567fca30e41e1755e41bbf94f9bb7576bc30862d89",
+        "5ec791ed53772f85b021e2a02fbb0b06e9e2224b8762a38d629cd59b96c4ef32",
+        "7c68cc72d4ebdc9bf3fead85e0668cb7d8448a3a86937b7b728456da13da407c",
+        "f1f0a433fce56bd6bd8a726b3b0ca5d72e7fc5f38d4ae4a7bba1f62d6f2b8b55",
+        "a3fff8cdd3818cd21c3044567fca30e41e1755e41bbf94f9bb7576bc30862d89",
+        "5ec791ed53772f85b021e2a02fbb0b06e9e2224b8762a38d629cd59b96c4ef32",
+        "8a44f79d1a68b3e345cdcd2ca28b21e176e01dbffd8e39ea36bdbb40c8151c22",
+        "de736bc690036a6603c54367d226d3b92fa24bd9f3ec1584f9e0db2cc6ea881e"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-1-b",
+      "folder": "panda-direction-R21/horizontal-1-b/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        46,
+        47
+      ],
+      "start": {
+        "gap_mm": 20.876596983871455,
+        "xy_mm": 47.44681394843815,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.26386027398983547,
+        "xy_mm": 3.0647464752616425,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "368a382b4b0e32fdc914309d8584459aec5ab4cfb6a7e0fd978a50f5648aed84",
+        "4a50c35a5ebde0e1368ca66683994486fee5d6dee7ccd5dac4df6662068101be",
+        "5a6e42df465250c1bced07d5dc982dd112af3b3b8ecf00c71496452e0146abc5",
+        "13962fcf992dea9ad811a778ba6e4326bf9b200f5491f4476c49a71528dac75b",
+        "aae8328afba4ae6dd927d5b95b88050df955c02eddc19f432db25f7496159ac5",
+        "1f326b83689e010f144836757bc1c934bc0827a19f4cb74818e1921ec2010efc",
+        "5a6e42df465250c1bced07d5dc982dd112af3b3b8ecf00c71496452e0146abc5",
+        "13962fcf992dea9ad811a778ba6e4326bf9b200f5491f4476c49a71528dac75b",
+        "aae8328afba4ae6dd927d5b95b88050df955c02eddc19f432db25f7496159ac5",
+        "1f326b83689e010f144836757bc1c934bc0827a19f4cb74818e1921ec2010efc",
+        "76a56513c687995414f4c810ead16dd81f5597470655ef3765e33350165892f8",
+        "8d050e95f6ed0adc53aa3abb61e80f2b1dc7536287c0fcee46d5afc8af5a1cdf"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-12-a",
+      "folder": "panda-direction-R21/horizontal-12-a/retest",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "events": [
+        45,
+        46
+      ],
+      "start": {
+        "gap_mm": 16.694681348744744,
+        "xy_mm": 42.57908079499702,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.23225967539475256,
+        "xy_mm": 2.9308154572030167,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "2525c0c87ac5922897a89fd8d8b708133751dbaa2cfca7fcc3150547c03c9f7a",
+        "174d16ad7a6696ca94a239bdfa0c4a45645837dc1face8e225d70800d0847059",
+        "73ebcfcd0895153ce6dcfd2167c2f7fd7088e74d8b1502c445d1069e5fd1cceb",
+        "24834d2faa9515b51bd95f2e8a526ef68859ff76502dbc9ea2dea572cdaa2ea7",
+        "a392328f4e5d45e407bcfd07a75bbbfe62b7518695b415acc851c299462a0bf8",
+        "dc1905458fe2076ebf1a8b89aa69fd6ee66e50401cbfffcffea0235cb26f799f",
+        "73ebcfcd0895153ce6dcfd2167c2f7fd7088e74d8b1502c445d1069e5fd1cceb",
+        "24834d2faa9515b51bd95f2e8a526ef68859ff76502dbc9ea2dea572cdaa2ea7",
+        "a392328f4e5d45e407bcfd07a75bbbfe62b7518695b415acc851c299462a0bf8",
+        "dc1905458fe2076ebf1a8b89aa69fd6ee66e50401cbfffcffea0235cb26f799f",
+        "3c16fc5356c4bfdb7b3cd37af5a6bb6117858f413844260519b9a5526267a421",
+        "1e52999958f4e0fd20844456c461879ddc2ffe2390793afb56ef9680d66ba4ac"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-12-b",
+      "folder": "panda-direction-R21/horizontal-12-b/retest",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "events": [
+        45,
+        46
+      ],
+      "start": {
+        "gap_mm": 20.78955194680021,
+        "xy_mm": 47.429886294566266,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.28465530136601025,
+        "xy_mm": 2.9863726207512737,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "07d3f4cb6729b3ec4c478fdee5d2e36f136807336af2d96b2a367dc0133ff5fb",
+        "0ab87375991ea7bbd11e11910bf14ad39fc9cfcd70934a54d76b7eaf7ac640ff",
+        "4d79e6ae29475d371b6cf7773574d9c57680cb3ffb8ea6e537dd3fb044a5fa69",
+        "e7d841f572130a0137809c7a4515b033096e035b217a9e3acffbd2ee3ecbdbd2",
+        "6a27f0811926cd40ce0d47f228cdecd6147721c0a3938f71731b113c70a5263b",
+        "57ac6e34d83c3a6483807c5f9be4b49744d98cf24a2ebed094f998928b8139f7",
+        "4d79e6ae29475d371b6cf7773574d9c57680cb3ffb8ea6e537dd3fb044a5fa69",
+        "e7d841f572130a0137809c7a4515b033096e035b217a9e3acffbd2ee3ecbdbd2",
+        "6a27f0811926cd40ce0d47f228cdecd6147721c0a3938f71731b113c70a5263b",
+        "57ac6e34d83c3a6483807c5f9be4b49744d98cf24a2ebed094f998928b8139f7",
+        "42425d9900eceb0e2517abfb2558c1e0f792da227385bc764534a7b01cfc2779",
+        "302e5798e76de75014e1b84c0775ab89841016483f8c3326478d0ef6567820da"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-4-a",
+      "folder": "panda-direction-R21/horizontal-4-a/retest",
+      "layout": "layout-32794b712f347934753bce44",
+      "events": [
+        46,
+        47
+      ],
+      "start": {
+        "gap_mm": 16.38090650318191,
+        "xy_mm": 42.375493058074696,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.17962532525417352,
+        "xy_mm": 2.685329515714345,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "65e202fcdac0dd8c7c6169a0580f9d2435a544a990575ad9f746c6234cee1688",
+        "3f636ebf19d320351f18ab14993a799770e87876cccbdcb39cb424032009c5ac",
+        "67c0042458662284939e05c9289e13dabb2f3a8e4de4aa97503f809b339df87b",
+        "32f703ce0d94015e186ca99ca64283ba39d355d988eba31f3abc31a146b0b773",
+        "be14355a8cbe9eafbd0b3b31512b9a0ac3eb023d6e450a668fb63329f9baac4d",
+        "4c5f5b04acac8db2c4129f479b4229a022a2a6b83988dcfed22926b09d193985",
+        "67c0042458662284939e05c9289e13dabb2f3a8e4de4aa97503f809b339df87b",
+        "32f703ce0d94015e186ca99ca64283ba39d355d988eba31f3abc31a146b0b773",
+        "be14355a8cbe9eafbd0b3b31512b9a0ac3eb023d6e450a668fb63329f9baac4d",
+        "4c5f5b04acac8db2c4129f479b4229a022a2a6b83988dcfed22926b09d193985",
+        "eaa851a2685e5e615be8b71f88cc0506a31b35f8d1e3a0b89d01c5af9801c960",
+        "48d2271c5aab0f65c999108df67f81e0955b2cd4f94d6342a143edcac2e3f207"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-4-b",
+      "folder": "panda-direction-R21/horizontal-4-b/retest",
+      "layout": "layout-32794b712f347934753bce44",
+      "events": [
+        46,
+        47
+      ],
+      "start": {
+        "gap_mm": 20.875872260658124,
+        "xy_mm": 47.3164724636189,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.24309580854608992,
+        "xy_mm": 2.792700662914195,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "f8f9d4382611ffe5e93a638d0d2f2f54db4ccd7325f9ef4054466d6137a9a9e8",
+        "15df221532470d27f5d098525451d93a6d663d8a09d3ce4b9412d71f195439e8",
+        "646fbe6175cf566e381b435a00effa95d2c39256e74a308d7359ac2ad0ef53e6",
+        "14d4ee9130b85c7b414be18df8e3cea88e759038fb9a3dce533ca6453f84586d",
+        "2a378cb8a3004cf68effdee318247892b4e658f8669d4b8997b0bf9fb8b7bb35",
+        "7014835d784735f669b8470e774a408e5c15e3ba90fc8798a1057ca03b3aae27",
+        "646fbe6175cf566e381b435a00effa95d2c39256e74a308d7359ac2ad0ef53e6",
+        "14d4ee9130b85c7b414be18df8e3cea88e759038fb9a3dce533ca6453f84586d",
+        "2a378cb8a3004cf68effdee318247892b4e658f8669d4b8997b0bf9fb8b7bb35",
+        "7014835d784735f669b8470e774a408e5c15e3ba90fc8798a1057ca03b3aae27",
+        "b0bf085d15b8c08f4d0824d7e04fd0859eece5ded32d6ab255d8ba383e942d9d",
+        "0b029781b2f3febbbdd97def54bb82e043fa333a30e2c3804201a7b65a1cd7e1"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-7-a",
+      "folder": "panda-direction-R21/horizontal-7-a/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        45,
+        46
+      ],
+      "start": {
+        "gap_mm": 16.67983229504899,
+        "xy_mm": 42.39343745192629,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.2221407042816148,
+        "xy_mm": 2.6694707963279045,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "f8804219fc228a60bdd13a15e2d4f30cc8ad3c84b352829141ae55462705a40b",
+        "4e16e4a9328cf3541376fb97376af6c73105291bbeb3d43aa3ac9766ee7a4ef6",
+        "38aa8ba95467d823f78ba53b419f504b04dd51864cf15ec88d77fbc6a110de94",
+        "7c2e6f62cd6932121e1609ef3dd0d85807f667f5874f1739ad4a34f92c79cd52",
+        "f4ec8657dd23fd599bdbe636dca98000e5184381bb7b2d57d8695af16507dd0b",
+        "5d23b30584904061af16c4ca690d708fbf2b9c74a1cb11dd8fd7f120f8736d1c",
+        "38aa8ba95467d823f78ba53b419f504b04dd51864cf15ec88d77fbc6a110de94",
+        "7c2e6f62cd6932121e1609ef3dd0d85807f667f5874f1739ad4a34f92c79cd52",
+        "f4ec8657dd23fd599bdbe636dca98000e5184381bb7b2d57d8695af16507dd0b",
+        "5d23b30584904061af16c4ca690d708fbf2b9c74a1cb11dd8fd7f120f8736d1c",
+        "14fcc0e2154de697dae3b52183f474f65f4923ef15ffcfb22af3c183a82fea5e",
+        "b1990575ed5afd93c68bc52774364ac79ac9a1bbd9bf7967bd9644276a2b9639"
+      ]
+    },
+    {
+      "name": "panda-direction-R21/horizontal-7-b",
+      "folder": "panda-direction-R21/horizontal-7-b/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        45,
+        46
+      ],
+      "start": {
+        "gap_mm": 20.78344747656957,
+        "xy_mm": 47.33871414520715,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.2757514966651442,
+        "xy_mm": 2.7621102063292993,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "08939539b94567ebc0854577e5eb47d801ad7e4f4ed92ad69d4782bdb520f67f",
+        "65408500ad85c34be1a9a58f598d6c981ef130e21f513a0b9bda39e7e5ac0028",
+        "3da35f566d5aeed54711dd0fc7a966d9f581ff317e5a6c0a5534df99683215d0",
+        "ace8bfa1a31df6fe6557d58be7575a62f54068f205ff0d63ab46a239f964a733",
+        "3b9b6857f0fcfdea08c2489237481bc42479a1642334d281c82258ef90e4838c",
+        "f1fae457f7e02d0e13c522da4fa706fb0d1935ffb7af8af25e183278179537ad",
+        "3da35f566d5aeed54711dd0fc7a966d9f581ff317e5a6c0a5534df99683215d0",
+        "ace8bfa1a31df6fe6557d58be7575a62f54068f205ff0d63ab46a239f964a733",
+        "3b9b6857f0fcfdea08c2489237481bc42479a1642334d281c82258ef90e4838c",
+        "f1fae457f7e02d0e13c522da4fa706fb0d1935ffb7af8af25e183278179537ad",
+        "360bd4da2dc9b47f9f8dfe9949cbed5e61f65364451481c0448150c0a00b7f26",
+        "e10959c7ebc1aacc159f7e0968482c208c31a33fd8c9f0071930d55026e92563"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/high-0",
+      "folder": "panda-takeover-R26/high-0/retest",
+      "layout": "layout-e9edc3db09e0a282bd637f08",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 0.33098400104791814,
+        "xy_mm": 0.18495843012496077,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.21269876975571478,
+        "xy_mm": 0.13206782451833574,
+        "state": "HELD"
+      },
+      "stable": 283,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "d5f5f3ad7971293b120d0b96eedb419bec4767b6d1b16aeff423307f443aa7fe",
+        "359c095325cdfc22afbc4f1274cbd674412476d212cb61b29982189c868210b1",
+        "e881aa7914bf86d676b148bf803d7f4ba4cd256ca0677db48e4d88e5e2b1bca0",
+        "fac951becece0c92e4e94b949e08ba7d594156dd0cf49503ed21fa81042cb802",
+        "630ec364bde98c64922b3b4b1dc2c2b9814aa047f0f3438133be3db39bc8dacd",
+        "eeda598832ae5ce764a162c8c07986ff8bfa516079dfd3c9c49cda71f617aaee",
+        "e881aa7914bf86d676b148bf803d7f4ba4cd256ca0677db48e4d88e5e2b1bca0",
+        "fac951becece0c92e4e94b949e08ba7d594156dd0cf49503ed21fa81042cb802",
+        "630ec364bde98c64922b3b4b1dc2c2b9814aa047f0f3438133be3db39bc8dacd",
+        "eeda598832ae5ce764a162c8c07986ff8bfa516079dfd3c9c49cda71f617aaee",
+        "93374954af37dcbe3e254429eafec9fb679fd49ae30ef614a2c92e476263c9e3",
+        "204dc55085cfc67fe5c378b3af52f3d8432574280cf56960697eb1800561b79d"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/high-7",
+      "folder": "panda-takeover-R26/high-7/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        46,
+        47
+      ],
+      "start": {
+        "gap_mm": 0.3639024239965316,
+        "xy_mm": 0.24067360342143945,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.2139687575981597,
+        "xy_mm": 0.16511284101009405,
+        "state": "HELD"
+      },
+      "stable": 284,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "65584eced6fc723132e4275328153019a198ed3d5a10b80c5fb49561f273b116",
+        "2b68331752d2deb7c101024a2af6bc7b5815e06f373186e4f7e88887c029df94",
+        "0dfee611a63895c23cb65cc38cb3481ae906e6fb49dc6e1259d9472c06edb393",
+        "d035af544f82d1f75c09371b0a8ee7d6ed0695508169c4c5ee4bc2296e0d247e",
+        "2f14bdbabe754db87b3513011af7f1f59354e7dbc968389bcb8e9f7d3ea74d7c",
+        "d68232ee0a43bbaff7d82a641dd83a4a0e3c78beecfe9750196279ec4bf6de48",
+        "0dfee611a63895c23cb65cc38cb3481ae906e6fb49dc6e1259d9472c06edb393",
+        "d035af544f82d1f75c09371b0a8ee7d6ed0695508169c4c5ee4bc2296e0d247e",
+        "2f14bdbabe754db87b3513011af7f1f59354e7dbc968389bcb8e9f7d3ea74d7c",
+        "d68232ee0a43bbaff7d82a641dd83a4a0e3c78beecfe9750196279ec4bf6de48",
+        "4480e9544978666199c5f88f21b7448c5ab5ef6e237ec50839c86f611d06df83",
+        "627b9564da39b2356c8451b5463eef596889b9a10d46f6ea8a98e336b8bcf4f7"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/high-12",
+      "folder": "panda-takeover-R26/high-12/retest",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "events": [
+        47,
+        48
+      ],
+      "start": {
+        "gap_mm": 0.36607619054851437,
+        "xy_mm": 0.2217512905537833,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.24738235530097352,
+        "xy_mm": 0.1655452333418364,
+        "state": "HELD"
+      },
+      "stable": 284,
+      "move_kind": 0,
+      "duration": 100,
+      "hashes": [
+        "aab4c4991c9c55a643258a6ae47555856f7ce33956ab6b28e694f18f3ddbc891",
+        "ae2a9cfaa046313d2d9fa825539a59af53731d8e6353d69f048eeca7f03ef415",
+        "1ef9b2ccc5ee5502986852962ed65843e6c648f99bc459fe4461b5fb003163c7",
+        "3b91b5ceee69fc301bd392f8230c8d759c81a25921dddb1e4be6fc47f647bac6",
+        "feb3a18d6df1198790db96267117df3f408d788abdc745ea2401d1cef2eb881b",
+        "f4fdc86d9b61c663ddf83ff1a62a86104122515b53962e6f82299a7dcbf53602",
+        "1ef9b2ccc5ee5502986852962ed65843e6c648f99bc459fe4461b5fb003163c7",
+        "3b91b5ceee69fc301bd392f8230c8d759c81a25921dddb1e4be6fc47f647bac6",
+        "feb3a18d6df1198790db96267117df3f408d788abdc745ea2401d1cef2eb881b",
+        "f4fdc86d9b61c663ddf83ff1a62a86104122515b53962e6f82299a7dcbf53602",
+        "3bce60fbe6ce8ce60d6feec17434b0ecc412a4af9d3ec3f5b59d612059660337",
+        "41ea90b099baec89dc9b14d4e4b2adcf51f3a132b0c0741095b3a1ca8db826f8"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/native-1",
+      "folder": "panda-takeover-R26/native-1/retest",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "events": [
+        43,
+        44
+      ],
+      "start": {
+        "gap_mm": 23.725095384870663,
+        "xy_mm": 41.851169932670494,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.0002541849971615662,
+        "xy_mm": 10.79164894462796,
+        "state": "HELD"
+      },
+      "stable": 277,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "085e935996636d2560deea07923086ff97ceaef66d1c2c09bbd83fec06594275",
+        "e8d5dbb2ddf8d70195ea1fe0247e6da897455e3d2e7c2b14e1b9af23ab7b81d1",
+        "085e935996636d2560deea07923086ff97ceaef66d1c2c09bbd83fec06594275",
+        "b5a7dfc4ee3c8c14d5dd4b7a6bd11b9a37471094c51126f8a65ad57a028567ac",
+        "085e935996636d2560deea07923086ff97ceaef66d1c2c09bbd83fec06594275",
+        "9061a409d4038e1742c6e91738e4ffbe3a0199a0b0885c112e153c27bb16ddde",
+        "085e935996636d2560deea07923086ff97ceaef66d1c2c09bbd83fec06594275",
+        "b5a7dfc4ee3c8c14d5dd4b7a6bd11b9a37471094c51126f8a65ad57a028567ac",
+        "085e935996636d2560deea07923086ff97ceaef66d1c2c09bbd83fec06594275",
+        "9061a409d4038e1742c6e91738e4ffbe3a0199a0b0885c112e153c27bb16ddde",
+        "77e267c923f22a728bbfc1a059fb65abd89e59329f4ed3772bc8f853bc3544e6",
+        "62c922953256461fa5541a9d3876b199d48b2808d0f3b34ab87c905a32da22e2"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/native-7",
+      "folder": "panda-takeover-R26/native-7/retest",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "events": [
+        47,
+        48
+      ],
+      "start": {
+        "gap_mm": 35.081936491187626,
+        "xy_mm": 10.247263432408852,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": -0.0011074391659260385,
+        "xy_mm": 8.230015569101349,
+        "state": "HELD"
+      },
+      "stable": 281,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "9f4bbdeebd9eb1ea54fc67af4a44b9f7f740cd534d7117bd1c2ff08f4168f651",
+        "69c3e2356077633fdfd345323af2442948a11831e2f680d601dbaac09a01d725",
+        "be52feab89e7ef959c6c8c7258dc90fec0b62255a9cea81a6b4c806e34cb97b7",
+        "731cde8361978a51e4610fe1b937eea6dc1d8221f64ce2a2eff3ce917b79cd7c",
+        "be52feab89e7ef959c6c8c7258dc90fec0b62255a9cea81a6b4c806e34cb97b7",
+        "2ae8844c64dd1f8d008ba4a7f159845aa2502f7b329a26a50627bd9b195c2ca5",
+        "be52feab89e7ef959c6c8c7258dc90fec0b62255a9cea81a6b4c806e34cb97b7",
+        "731cde8361978a51e4610fe1b937eea6dc1d8221f64ce2a2eff3ce917b79cd7c",
+        "be52feab89e7ef959c6c8c7258dc90fec0b62255a9cea81a6b4c806e34cb97b7",
+        "2ae8844c64dd1f8d008ba4a7f159845aa2502f7b329a26a50627bd9b195c2ca5",
+        "347b6daf99ffe84323ae818318932965c7895a89e636299410d321f6bd004d67",
+        "01e6565ab3f5299ec0008d8a46bd711ca5449ba6fcaf9db3bc0fe6ea75fda2f2"
+      ]
+    },
+    {
+      "name": "panda-takeover-R26/native-10-archive",
+      "folder": "panda-takeover-R26/native-10-archive/retest",
+      "layout": "layout-c2e9801aee6cb8f0c1e67942",
+      "events": [
+        119,
+        120
+      ],
+      "start": {
+        "gap_mm": 20.808571032248423,
+        "xy_mm": 18.427070272947955,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.22273237351333464,
+        "xy_mm": 11.9534080740194,
+        "state": "HELD"
+      },
+      "stable": 282,
+      "move_kind": 1,
+      "duration": 100,
+      "hashes": [
+        "2d955aa6357719e4e4c921a9115845a96e2a33200a510796b0045d50c4db3ecc",
+        "328104eebd43bd2d9b1165825c123b77b6a468e27ddbfd699f22d8a6826e0e31",
+        "727be2531211b117e4a1f54eca373f581b70c915c473a61cdb4ba05f770acb7c",
+        "5b569aea698fa036ef00ee44818892d5e54e57c7cfd05d1025826d988e1be487",
+        "727be2531211b117e4a1f54eca373f581b70c915c473a61cdb4ba05f770acb7c",
+        "807f9f28ff2d4975fec365884cfc4ea48e6af2f628165ffa8f46f13c5a340d8e",
+        "727be2531211b117e4a1f54eca373f581b70c915c473a61cdb4ba05f770acb7c",
+        "5b569aea698fa036ef00ee44818892d5e54e57c7cfd05d1025826d988e1be487",
+        "727be2531211b117e4a1f54eca373f581b70c915c473a61cdb4ba05f770acb7c",
+        "807f9f28ff2d4975fec365884cfc4ea48e6af2f628165ffa8f46f13c5a340d8e",
+        "f3740cf574389ccccfdd7a2631d42f0b4f8508d7419cf5c044498d18b62e02cf",
+        "7341ae793347615368a20fbe555f578b1e04cb64d19efd15efe624dd8ddfbff0"
+      ]
+    }
+  ],
+  "excluded": {
+    "panda-blue-correction-R10/branch-11-retry": {
+      "start": {
+        "gap_mm": 0.2493335597683055,
+        "xy_mm": 0.38630692314932114,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.24196917307561794,
+        "xy_mm": 0.40159615084408673,
+        "state": "HELD"
+      },
+      "stable": 1089
+    },
+    "panda-blue-correction-R10/branch-12": {
+      "start": {
+        "gap_mm": 0.12626831536177718,
+        "xy_mm": 0.38517183395913257,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.1221587148029224,
+        "xy_mm": 0.37558800190471203,
+        "state": "HELD"
+      },
+      "stable": 1069
+    },
+    "panda-blue-correction-R10/branch-13": {
+      "start": {
+        "gap_mm": 0.10984979104255999,
+        "xy_mm": 0.23074489791518057,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.11091935681184495,
+        "xy_mm": 0.17215366369558038,
+        "state": "HELD"
+      },
+      "stable": 1089
+    },
+    "panda-blue-correction-R10/branch-4": {
+      "start": {
+        "gap_mm": 0.06966900778937468,
+        "xy_mm": 0.07160284931163409,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.07947013014930615,
+        "xy_mm": 0.09244676026578429,
+        "state": "HELD"
+      },
+      "stable": 1086
+    },
+    "panda-blue-correction-R10/branch-7": {
+      "start": {
+        "gap_mm": 0.2682129701133684,
+        "xy_mm": 0.49244468583255596,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.26488444651473486,
+        "xy_mm": 0.5104776743652789,
+        "state": "HELD"
+      },
+      "stable": 1083
+    },
+    "panda-onpolicy-R13/teach-0-36-v2": {
+      "start": {
+        "gap_mm": 0.11630045133648181,
+        "xy_mm": 0.5662488373061931,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.11250145267693856,
+        "xy_mm": 0.5497487551707617,
+        "state": "HELD"
+      },
+      "stable": 284
+    },
+    "panda-onpolicy-R13/teach-16-43-v2": {
+      "start": {
+        "gap_mm": 0.22877365350726375,
+        "xy_mm": 3.605714139112871,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.22714807651935676,
+        "xy_mm": 3.5226996243211772,
+        "state": "HELD"
+      },
+      "stable": 282
+    },
+    "panda-onpolicy-R13/teach-16-44-v2": {
+      "start": {
+        "gap_mm": 0.051832346944169494,
+        "xy_mm": 0.673433335731164,
+        "state": "HELD"
+      },
+      "arrival": {
+        "gap_mm": 0.06980713165827268,
+        "xy_mm": 0.6147694803077072,
+        "state": "HELD"
+      },
+      "stable": 284
+    }
+  }
+}
