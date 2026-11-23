@@ -1,0 +1,21 @@
+{
+  "sha256": "f251e6bec1fed5eda8f76cdd6a50513c80c6e0dd7474fea6a27ed2121d9f48e7",
+  "training_pairs": 28,
+  "layouts": [
+    "layout-1a0caff409d32b132d3d307d",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-32794b712f347934753bce44",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-c2e9801aee6cb8f0c1e67942",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-e9edc3db09e0a282bd637f08"
+  ],
+  "cpu_single_window_max_logit_error": 2.1010637283325195e-06,
+  "files": {
+    "study.py": "ce90ac39b239c58e3ddc3f4b2ee02d5879622342576d706ceb4ffcd5433f2cf9",
+    "dataset.json": "027677bebc4d35a3672d6e092b9026d157a674f7a4f10ea22f6635fcc9ec6afb",
+    "xyz-grid.npy": "1518cee00e530788d44f200f0263241790ded683f5ef583c6a08347a621e1c29",
+    "r26.npz": "4e2467e54fd0dd3f4a0f654c4203177261a5cd8c4eab0d2a6fef95d034c3d00e",
+    "results.json": "e89c5eb4baa56fd6ffe49489a9ed3a59c398b5af792151d4027a94992d071099"
+  }
+}

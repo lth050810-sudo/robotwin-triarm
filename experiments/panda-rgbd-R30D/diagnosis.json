@@ -1,0 +1,41 @@
+{
+  "2026112201": {
+    "event": 37,
+    "same_public_geometry_and_grid": true,
+    "physical_hash": "4c6183e9eb9fbd97ef7fdd70d72b9c812a7d62dc7d3bd736566ed5b4842e7a06",
+    "clean_base_logits_equal": true,
+    "member_logits_equal": true
+  },
+  "2026112202": {
+    "event": 38,
+    "same_public_geometry_and_grid": true,
+    "physical_hash": "95cfe0d1dfbcb3d728136c4b16c2e35081bc691b4a27591bb399c7d3ffcd316e",
+    "clean_base_logits_equal": true,
+    "member_logits_equal": true,
+    "accepted_pending": {
+      "kind": "release",
+      "cursor": 100,
+      "budget": 300,
+      "arms": [
+        "arm_0"
+      ]
+    },
+    "first_release_stability": {
+      "start": {
+        "step": 8871,
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ],
+        "xy_mm": 1.8329137486467515,
+        "gap_mm": -0.0038446485995935475
+      },
+      "minimum_held_gap_in_zone_mm": -0.0038446485995935475,
+      "first_geometry_ready_step": 8871,
+      "stable_steps": 30,
+      "first_100_step": null,
+      "boundaries": {}
+    }
+  }
+}

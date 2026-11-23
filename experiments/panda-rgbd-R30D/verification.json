@@ -1,0 +1,176 @@
+{
+  "checks": [
+    {
+      "seed": 2026112201,
+      "model": "R26",
+      "decisions": 8,
+      "max_replayed_delta_error": 0.0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 33,
+        "mismatches": [],
+        "gate_fields": {
+          "index": true,
+          "inputs": true,
+          "history": true,
+          "rng": true
+        },
+        "physical_equal": true,
+        "steps": [
+          8171,
+          8171
+        ],
+        "xyz_window_equal": true,
+        "first_execution_divergence": 37
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112201,
+      "model": "R30",
+      "decisions": 8,
+      "max_replayed_delta_error": 0.0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 33,
+        "mismatches": [],
+        "gate_fields": {
+          "index": true,
+          "inputs": true,
+          "history": true,
+          "rng": true
+        },
+        "physical_equal": true,
+        "steps": [
+          8171,
+          8171
+        ],
+        "xyz_window_equal": true,
+        "first_execution_divergence": 37
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112202,
+      "model": "R26",
+      "decisions": 20,
+      "max_replayed_delta_error": 0.0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 33,
+        "mismatches": [],
+        "gate_fields": {
+          "index": true,
+          "inputs": true,
+          "history": true,
+          "rng": true
+        },
+        "physical_equal": true,
+        "steps": [
+          8171,
+          8171
+        ],
+        "xyz_window_equal": true,
+        "first_execution_divergence": 38
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112202,
+      "model": "R30",
+      "decisions": 11,
+      "max_replayed_delta_error": 0.0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 33,
+        "mismatches": [],
+        "gate_fields": {
+          "index": true,
+          "inputs": true,
+          "history": true,
+          "rng": true
+        },
+        "physical_equal": true,
+        "steps": [
+          8171,
+          8171
+        ],
+        "xyz_window_equal": true,
+        "first_execution_divergence": 38
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112203,
+      "model": "R26",
+      "decisions": 0,
+      "max_replayed_delta_error": 0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 20,
+        "mismatches": []
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112203,
+      "model": "R30",
+      "decisions": 0,
+      "max_replayed_delta_error": 0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 20,
+        "mismatches": []
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112204,
+      "model": "R26",
+      "decisions": 0,
+      "max_replayed_delta_error": 0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 20,
+        "mismatches": []
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    },
+    {
+      "seed": 2026112204,
+      "model": "R30",
+      "decisions": 0,
+      "max_replayed_delta_error": 0,
+      "prefix_evidence": {
+        "equal_length": true,
+        "compared": 20,
+        "mismatches": []
+      },
+      "stack": false,
+      "home": false,
+      "timing_passed": true
+    }
+  ],
+  "weights_and_offline_baseline": {
+    "panda-rgbd-R30D/fusion.pt": "f251e6bec1fed5eda8f76cdd6a50513c80c6e0dd7474fea6a27ed2121d9f48e7",
+    "panda-takeover-R26/trained.pt": "6fe2abc2a97a59177e334cf7db434e40cfe0c287609d3f91dde635d506f6199b",
+    "panda-onpolicy-R13/trained.pt": "c9dae831393b08c2beb2818da353e5f395f4d99f7a19204b67329560242297fa",
+    "panda-history-20261120-R2/candidate/qpos.pt": "6cc681f33cd8150631b68831cbea10e121cf189aa123e6a0faa375b7e93ff807",
+    "panda-immediate-R8/history.npz": "687b22abd0a9b6a1329bfc8d3c2457a4a4691f6c78ef21028e82dacd9b912535",
+    "panda-rgbd-R30BC/results.json": "e89c5eb4baa56fd6ffe49489a9ed3a59c398b5af792151d4027a94992d071099"
+  }
+}
