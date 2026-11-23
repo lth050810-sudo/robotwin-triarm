@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 import numpy as np
 import sapien
+from replay_receipt import finish_record
 
 J = Path(__file__).resolve().parent
 B = J.parent
@@ -94,13 +95,11 @@ def main():
                 assert step==task._sim_step
             guard.step(rec,row["payload"])
             new=rec.rows[-1]
-            record["receipt_diff"]=[k for k in ("accepted","executed_steps","reason","policy_contact","safety_abort","sim_step","sim_time") if new["feedback"].get(k)!=row["feedback"].get(k)]
-            record["request_equal"]=new["request"]==row["request"]
-            record["steps"]=new["feedback"]["executed_steps"]
-            record["accepted"]=new["returned_accepted"]
-            record["end_equal"]=new["end_step"]==row["end_step"] and new["end_time"]==row["end_time"]
+            stopped=finish_record(record,new,row)
             records.append(record)
             save(out/"alignment.json",records)
+            if stopped:
+                break
     finally:
         task.close_env(clear_cache=True)
 

@@ -1,0 +1,9 @@
+test_accepted_action (__main__.HistoricalReceipts) ... ok
+test_missing_fresh_receipt (__main__.HistoricalReceipts) ... ok
+test_safety_stop (__main__.HistoricalReceipts) ... ok
+test_zero_step_rejection_can_continue (__main__.HistoricalReceipts) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

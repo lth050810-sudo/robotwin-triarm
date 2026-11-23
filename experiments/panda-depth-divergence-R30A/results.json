@@ -1,0 +1,4572 @@
+{
+  "runs": {
+    "c": {
+      "input": {
+        "start": 8495,
+        "seed": 2026111701,
+        "torch_seed": 2026111701,
+        "torch_threads": 84,
+        "gpu": "2",
+        "environment": {
+          "OMP_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "PYTHONHASHSEED": null,
+          "CUBLAS_WORKSPACE_CONFIG": null
+        },
+        "actual_planners": {
+          "left": "<class 'envs.robot.planner.CuroboPlanner'>",
+          "right": "<class 'envs.robot.planner.CuroboPlanner'>",
+          "third": "<class 'envs.robot.planner.CuroboPlanner'>"
+        }
+      },
+      "end": {
+        "event": 43,
+        "step": 8495,
+        "max_diff": {
+          "head_camera": 0.0,
+          "left_camera": 0.0,
+          "right_camera": 0.0,
+          "third_camera": 0.0,
+          "state": 0.0,
+          "control_target": 0.0,
+          "ee": 0.0
+        },
+        "public_equal": true,
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ],
+        "public_diff": [],
+        "request_equal": false,
+        "end_equal": false,
+        "receipt_diff": [
+          "accepted",
+          "executed_steps",
+          "reason",
+          "policy_contact",
+          "safety_abort",
+          "sim_step",
+          "sim_time"
+        ],
+        "steps": 107,
+        "accepted": false,
+        "stop_reason": "safety_abort",
+        "detail": "Support approach too fast"
+      },
+      "receipt43": {
+        "event": 43,
+        "step": 8495,
+        "max_diff": {
+          "head_camera": 0.0,
+          "left_camera": 0.0,
+          "right_camera": 0.0,
+          "third_camera": 0.0,
+          "state": 0.0,
+          "control_target": 0.0,
+          "ee": 0.0
+        },
+        "public_equal": true,
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ],
+        "public_diff": [],
+        "request_equal": false,
+        "end_equal": false,
+        "receipt_diff": [
+          "accepted",
+          "executed_steps",
+          "reason",
+          "policy_contact",
+          "safety_abort",
+          "sim_step",
+          "sim_time"
+        ],
+        "steps": 107,
+        "accepted": false,
+        "stop_reason": "safety_abort",
+        "detail": "Support approach too fast"
+      },
+      "support_errors": [
+        {
+          "step": 8602,
+          "kind": "placement",
+          "limit": 0.1,
+          "speed": -0.10680774599313736,
+          "contact": true,
+          "gap": 0.0004856212029699103,
+          "error": "Support approach too fast"
+        }
+      ],
+      "pre43_matches": true
+    },
+    "d": {
+      "input": {
+        "start": 8495,
+        "seed": 2026111701,
+        "torch_seed": 2026111701,
+        "torch_threads": 84,
+        "gpu": "3",
+        "environment": {
+          "OMP_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "PYTHONHASHSEED": null,
+          "CUBLAS_WORKSPACE_CONFIG": null
+        },
+        "actual_planners": {
+          "left": "<class 'envs.robot.planner.CuroboPlanner'>",
+          "right": "<class 'envs.robot.planner.CuroboPlanner'>",
+          "third": "<class 'envs.robot.planner.CuroboPlanner'>"
+        }
+      },
+      "end": {
+        "event": 44,
+        "step": 8606,
+        "max_diff": {
+          "head_camera": 21.0,
+          "left_camera": 1.0,
+          "right_camera": 2.0,
+          "third_camera": 14.0,
+          "state": 5.122274160385132e-07,
+          "control_target": 0.0,
+          "ee": 2.9802251333421736e-07
+        },
+        "public_equal": true,
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ],
+        "public_diff": [],
+        "request_equal": false,
+        "end_equal": true,
+        "receipt_diff": [
+          "policy_contact"
+        ],
+        "steps": 100,
+        "accepted": true
+      },
+      "receipt43": {
+        "event": 43,
+        "step": 8495,
+        "max_diff": {
+          "head_camera": 0.0,
+          "left_camera": 0.0,
+          "right_camera": 0.0,
+          "third_camera": 0.0,
+          "state": 0.0,
+          "control_target": 0.0,
+          "ee": 0.0
+        },
+        "public_equal": true,
+        "goal": [
+          -0.001146947989,
+          -0.082059363207
+        ],
+        "public_diff": [],
+        "request_equal": false,
+        "end_equal": true,
+        "receipt_diff": [
+          "policy_contact"
+        ],
+        "steps": 111,
+        "accepted": true
+      },
+      "support_errors": [],
+      "pre43_matches": true
+    }
+  },
+  "trace": {
+    "c": {
+      "first": {
+        "target": {
+          "step": 8499,
+          "target": 8.940696716308594e-08,
+          "jaw_target": 0.0,
+          "qpos": 2.086162567138672e-06,
+          "qvel": 0.000133414170704782,
+          "blue_pose": 2.371799200773239e-05,
+          "blue_velocity": 0.004513949155807495,
+          "other_poses": 7.720664143562317e-07,
+          "other_velocities": 0.0015580803155899048
+        },
+        "jaw_target": null,
+        "qpos": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "qvel": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "blue_pose": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "blue_velocity": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "other_poses": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "other_velocities": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        }
+      },
+      "by_step": [
+        {
+          "step": 8494,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 0.0,
+          "other_velocities": 0.0
+        },
+        {
+          "step": 8495,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 0.0,
+          "other_velocities": 0.0
+        },
+        {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.980232238769531e-07,
+          "qvel": 2.5981105864048004e-05,
+          "blue_pose": 1.1604279279708862e-06,
+          "blue_velocity": 0.0020184963941574097,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        {
+          "step": 8497,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 1.7881393432617188e-07,
+          "qvel": 2.6044086553156376e-05,
+          "blue_pose": 6.649643182754517e-06,
+          "blue_velocity": 0.006044149398803711,
+          "other_poses": 5.532056093215942e-07,
+          "other_velocities": 0.00043191760778427124
+        },
+        {
+          "step": 8498,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 8.940696716308594e-07,
+          "qvel": 5.773059092462063e-05,
+          "blue_pose": 3.0817463994026184e-05,
+          "blue_velocity": 0.013834953308105469,
+          "other_poses": 1.6577541828155518e-06,
+          "other_velocities": 0.002739518880844116
+        },
+        {
+          "step": 8499,
+          "target": 8.940696716308594e-08,
+          "jaw_target": 0.0,
+          "qpos": 2.086162567138672e-06,
+          "qvel": 0.000133414170704782,
+          "blue_pose": 2.371799200773239e-05,
+          "blue_velocity": 0.004513949155807495,
+          "other_poses": 7.720664143562317e-07,
+          "other_velocities": 0.0015580803155899048
+        },
+        {
+          "step": 8500,
+          "target": 2.950429916381836e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.291534423828125e-06,
+          "qvel": 0.0002461010590195656,
+          "blue_pose": 5.17629086971283e-06,
+          "blue_velocity": 0.016847312450408936,
+          "other_poses": 9.57399606704712e-07,
+          "other_velocities": 0.007271826267242432
+        },
+        {
+          "step": 8501,
+          "target": 9.968876838684082e-06,
+          "jaw_target": 0.0,
+          "qpos": 7.62939453125e-06,
+          "qvel": 0.0004087337292730808,
+          "blue_pose": 9.043142199516296e-06,
+          "blue_velocity": 0.011721551418304443,
+          "other_poses": 3.42540442943573e-06,
+          "other_velocities": 0.00506959855556488
+        },
+        {
+          "step": 8502,
+          "target": 1.7017126083374023e-05,
+          "jaw_target": 0.0,
+          "qpos": 1.2218952178955078e-05,
+          "qvel": 0.0006233388558030128,
+          "blue_pose": 1.1992116924375296e-05,
+          "blue_velocity": 0.00971078872680664,
+          "other_poses": 1.807231456041336e-06,
+          "other_velocities": 0.0028107166290283203
+        },
+        {
+          "step": 8503,
+          "target": 2.403557300567627e-05,
+          "jaw_target": 0.0,
+          "qpos": 1.7762184143066406e-05,
+          "qvel": 0.0008905939757823944,
+          "blue_pose": 5.433894693851471e-05,
+          "blue_velocity": 0.005620062351226807,
+          "other_poses": 4.326924681663513e-06,
+          "other_velocities": 0.0012538135051727295
+        },
+        {
+          "step": 8504,
+          "target": 3.656744956970215e-05,
+          "jaw_target": 0.0,
+          "qpos": 2.4139881134033203e-05,
+          "qvel": 0.0011550821363925934,
+          "blue_pose": 4.115607589483261e-05,
+          "blue_velocity": 0.005757391452789307,
+          "other_poses": 2.775341272354126e-06,
+          "other_velocities": 0.00572054460644722
+        },
+        {
+          "step": 8505,
+          "target": 5.015730857849121e-05,
+          "jaw_target": 0.0,
+          "qpos": 3.141164779663086e-05,
+          "qvel": 0.001398598775267601,
+          "blue_pose": 7.538497447967529e-05,
+          "blue_velocity": 0.026094257831573486,
+          "other_poses": 3.843335434794426e-06,
+          "other_velocities": 0.003093913197517395
+        },
+        {
+          "step": 8506,
+          "target": 6.371736526489258e-05,
+          "jaw_target": 0.0,
+          "qpos": 3.93986701965332e-05,
+          "qvel": 0.0015419102273881435,
+          "blue_pose": 0.00010814238339662552,
+          "blue_velocity": 0.0038278475403785706,
+          "other_poses": 4.595844075083733e-06,
+          "other_velocities": 0.003665648400783539
+        },
+        {
+          "step": 8507,
+          "target": 7.869303226470947e-05,
+          "jaw_target": 0.0,
+          "qpos": 4.8160552978515625e-05,
+          "qvel": 0.002215348184108734,
+          "blue_pose": 0.00020550936460494995,
+          "blue_velocity": 0.0221063494682312,
+          "other_poses": 3.881053999066353e-06,
+          "other_velocities": 0.008652657270431519
+        },
+        {
+          "step": 8508,
+          "target": 9.7617506980896e-05,
+          "jaw_target": 0.0,
+          "qpos": 5.739927291870117e-05,
+          "qvel": 0.0028039738535881042,
+          "blue_pose": 0.00025156885385513306,
+          "blue_velocity": 0.026092052459716797,
+          "other_poses": 3.883615136146545e-06,
+          "other_velocities": 0.0024271607398986816
+        },
+        {
+          "step": 8509,
+          "target": 0.00011655688285827637,
+          "jaw_target": 0.0,
+          "qpos": 6.711483001708984e-05,
+          "qvel": 0.0033668987452983856,
+          "blue_pose": 0.0003417115658521652,
+          "blue_velocity": 0.02429300546646118,
+          "other_poses": 4.55114059150219e-06,
+          "other_velocities": 0.002391621470451355
+        },
+        {
+          "step": 8510,
+          "target": 0.00013549625873565674,
+          "jaw_target": 0.0,
+          "qpos": 7.736682891845703e-05,
+          "qvel": 0.0038826987147331238,
+          "blue_pose": 0.00038704462349414825,
+          "blue_velocity": 0.019078373908996582,
+          "other_poses": 4.905974492430687e-06,
+          "other_velocities": 0.002321813255548477
+        },
+        {
+          "step": 8511,
+          "target": 0.00015720725059509277,
+          "jaw_target": 0.0,
+          "qpos": 8.779764175415039e-05,
+          "qvel": 0.004347320646047592,
+          "blue_pose": 0.0004765484482049942,
+          "blue_velocity": 0.018833458423614502,
+          "other_poses": 6.4212363213300705e-06,
+          "other_velocities": 0.002463124692440033
+        },
+        {
+          "step": 8512,
+          "target": 0.0001802295446395874,
+          "jaw_target": 0.0,
+          "qpos": 0.00010623037815093994,
+          "qvel": 0.004767298698425293,
+          "blue_pose": 0.0005087759345769882,
+          "blue_velocity": 0.009774446487426758,
+          "other_poses": 4.570698365569115e-06,
+          "other_velocities": 0.004953473806381226
+        },
+        {
+          "step": 8513,
+          "target": 0.00020326673984527588,
+          "jaw_target": 0.0,
+          "qpos": 0.00012692809104919434,
+          "qvel": 0.005141131579875946,
+          "blue_pose": 0.0005378220230340958,
+          "blue_velocity": 0.020525455474853516,
+          "other_poses": 5.964655429124832e-06,
+          "other_velocities": 0.004817754030227661
+        },
+        {
+          "step": 8514,
+          "target": 0.00022658705711364746,
+          "jaw_target": 0.0,
+          "qpos": 0.00014923512935638428,
+          "qvel": 0.00548902153968811,
+          "blue_pose": 0.0005834177136421204,
+          "blue_velocity": 0.012280464172363281,
+          "other_poses": 2.678483724594116e-06,
+          "other_velocities": 0.009928405284881592
+        },
+        {
+          "step": 8515,
+          "target": 0.00025269389152526855,
+          "jaw_target": 0.0,
+          "qpos": 0.0001728832721710205,
+          "qvel": 0.005785129964351654,
+          "blue_pose": 0.0005905181169509888,
+          "blue_velocity": 0.0037858188152313232,
+          "other_poses": 4.751607775688171e-06,
+          "other_velocities": 0.003210201859474182
+        },
+        {
+          "step": 8516,
+          "target": 0.0002787858247756958,
+          "jaw_target": 0.0,
+          "qpos": 0.00019758939743041992,
+          "qvel": 0.006056539714336395,
+          "blue_pose": 0.0005508884787559509,
+          "blue_velocity": 0.010386176407337189,
+          "other_poses": 6.082700565457344e-06,
+          "other_velocities": 0.004733428359031677
+        },
+        {
+          "step": 8517,
+          "target": 0.00030490756034851074,
+          "jaw_target": 0.0,
+          "qpos": 0.00022333860397338867,
+          "qvel": 0.006327420473098755,
+          "blue_pose": 0.0005278009921312332,
+          "blue_velocity": 0.019309401512145996,
+          "other_poses": 4.498753696680069e-06,
+          "other_velocities": 0.003788914531469345
+        },
+        {
+          "step": 8518,
+          "target": 0.0003319382667541504,
+          "jaw_target": 0.0,
+          "qpos": 0.00024987757205963135,
+          "qvel": 0.006566569209098816,
+          "blue_pose": 0.00045021437108516693,
+          "blue_velocity": 0.02124786376953125,
+          "other_poses": 4.609581083059311e-06,
+          "other_velocities": 0.001478743739426136
+        },
+        {
+          "step": 8519,
+          "target": 0.00035984814167022705,
+          "jaw_target": 0.0,
+          "qpos": 0.00027711689472198486,
+          "qvel": 0.006770297884941101,
+          "blue_pose": 0.000455537810921669,
+          "blue_velocity": 0.012088775634765625,
+          "other_poses": 4.220521077513695e-06,
+          "other_velocities": 0.0065413713455200195
+        },
+        {
+          "step": 8520,
+          "target": 0.0003877580165863037,
+          "jaw_target": 0.0,
+          "qpos": 0.0003050267696380615,
+          "qvel": 0.006965890526771545,
+          "blue_pose": 0.0004748981446027756,
+          "blue_velocity": 0.009603619575500488,
+          "other_poses": 4.0817540138959885e-06,
+          "other_velocities": 0.005129687488079071
+        },
+        {
+          "step": 8521,
+          "target": 0.0004156529903411865,
+          "jaw_target": 0.0,
+          "qpos": 0.0003335624933242798,
+          "qvel": 0.007140427827835083,
+          "blue_pose": 0.0005511865019798279,
+          "blue_velocity": 0.01979660987854004,
+          "other_poses": 5.245907232165337e-06,
+          "other_velocities": 0.005042746663093567
+        },
+        {
+          "step": 8522,
+          "target": 0.00044389069080352783,
+          "jaw_target": 0.0,
+          "qpos": 0.000362589955329895,
+          "qvel": 0.007272645831108093,
+          "blue_pose": 0.0006134789437055588,
+          "blue_velocity": 0.01607537269592285,
+          "other_poses": 3.961380571126938e-06,
+          "other_velocities": 0.0035968292504549026
+        },
+        {
+          "step": 8523,
+          "target": 0.000472143292427063,
+          "jaw_target": 0.0,
+          "qpos": 0.000392034649848938,
+          "qvel": 0.007385134696960449,
+          "blue_pose": 0.0006855614483356476,
+          "blue_velocity": 0.014659464359283447,
+          "other_poses": 3.402121365070343e-06,
+          "other_velocities": 0.0034753531217575073
+        },
+        {
+          "step": 8524,
+          "target": 0.0005003809928894043,
+          "jaw_target": 0.0,
+          "qpos": 0.000421866774559021,
+          "qvel": 0.007473647594451904,
+          "blue_pose": 0.0007191132754087448,
+          "blue_velocity": 0.008313536643981934,
+          "other_poses": 3.875233232975006e-06,
+          "other_velocities": 0.00225023552775383
+        },
+        {
+          "step": 8525,
+          "target": 0.0005283504724502563,
+          "jaw_target": 0.0,
+          "qpos": 0.0004520118236541748,
+          "qvel": 0.0075388699769973755,
+          "blue_pose": 0.0007477626204490662,
+          "blue_velocity": 0.00469592958688736,
+          "other_poses": 3.7364661693573e-06,
+          "other_velocities": 0.00662916898727417
+        },
+        {
+          "step": 8526,
+          "target": 0.0005557090044021606,
+          "jaw_target": 0.0,
+          "qpos": 0.0004823654890060425,
+          "qvel": 0.007580816745758057,
+          "blue_pose": 0.000734889879822731,
+          "blue_velocity": 0.008172422647476196,
+          "other_poses": 4.23286110162735e-06,
+          "other_velocities": 0.0021051187068223953
+        },
+        {
+          "step": 8527,
+          "target": 0.0005830973386764526,
+          "jaw_target": 0.0,
+          "qpos": 0.0005128681659698486,
+          "qvel": 0.007608577609062195,
+          "blue_pose": 0.0007204227149486542,
+          "blue_velocity": 0.009337805211544037,
+          "other_poses": 5.598179996013641e-06,
+          "other_velocities": 0.004787009209394455
+        },
+        {
+          "step": 8528,
+          "target": 0.0006104856729507446,
+          "jaw_target": 0.0,
+          "qpos": 0.0005433559417724609,
+          "qvel": 0.007606804370880127,
+          "blue_pose": 0.0007037445902824402,
+          "blue_velocity": 0.008094236254692078,
+          "other_poses": 3.625405952334404e-06,
+          "other_velocities": 0.004862800240516663
+        },
+        {
+          "step": 8529,
+          "target": 0.0006365031003952026,
+          "jaw_target": 0.0,
+          "qpos": 0.0005738288164138794,
+          "qvel": 0.0075851380825042725,
+          "blue_pose": 0.0007445216178894043,
+          "blue_velocity": 0.005161583423614502,
+          "other_poses": 3.673601895570755e-06,
+          "other_velocities": 0.001965269446372986
+        },
+        {
+          "step": 8530,
+          "target": 0.0006621479988098145,
+          "jaw_target": 0.0,
+          "qpos": 0.0006041824817657471,
+          "qvel": 0.007494837045669556,
+          "blue_pose": 0.0008193701505661011,
+          "blue_velocity": 0.03784918785095215,
+          "other_poses": 6.927177309989929e-06,
+          "other_velocities": 0.002642691135406494
+        },
+        {
+          "step": 8531,
+          "target": 0.0006877779960632324,
+          "jaw_target": 0.0,
+          "qpos": 0.000634506344795227,
+          "qvel": 0.0075064003467559814,
+          "blue_pose": 0.000905260443687439,
+          "blue_velocity": 0.026622772216796875,
+          "other_poses": 3.761379048228264e-06,
+          "other_velocities": 0.006049230694770813
+        },
+        {
+          "step": 8532,
+          "target": 0.0007128417491912842,
+          "jaw_target": 0.0,
+          "qpos": 0.0006645321846008301,
+          "qvel": 0.007360711693763733,
+          "blue_pose": 0.001046057790517807,
+          "blue_velocity": 0.063545823097229,
+          "other_poses": 4.825880751013756e-06,
+          "other_velocities": 0.001217002049088478
+        },
+        {
+          "step": 8533,
+          "target": 0.0007355362176895142,
+          "jaw_target": 0.0,
+          "qpos": 0.0006942152976989746,
+          "qvel": 0.007263615727424622,
+          "blue_pose": 0.0011479593813419342,
+          "blue_velocity": 0.02998083084821701,
+          "other_poses": 5.106208845973015e-06,
+          "other_velocities": 0.006924495100975037
+        },
+        {
+          "step": 8534,
+          "target": 0.0007582008838653564,
+          "jaw_target": 0.0,
+          "qpos": 0.0007233768701553345,
+          "qvel": 0.007090821862220764,
+          "blue_pose": 0.0011554732918739319,
+          "blue_velocity": 0.10278265178203583,
+          "other_poses": 6.018206477165222e-06,
+          "other_velocities": 0.00866343080997467
+        },
+        {
+          "step": 8535,
+          "target": 0.0007809102535247803,
+          "jaw_target": 0.0,
+          "qpos": 0.0007519274950027466,
+          "qvel": 0.006918266415596008,
+          "blue_pose": 0.0012661553919315338,
+          "blue_velocity": 0.05341655761003494,
+          "other_poses": 2.2239983081817627e-06,
+          "other_velocities": 0.0017921999096870422
+        },
+        {
+          "step": 8536,
+          "target": 0.0008012950420379639,
+          "jaw_target": 0.0,
+          "qpos": 0.0007796734571456909,
+          "qvel": 0.00677827000617981,
+          "blue_pose": 0.0013995803892612457,
+          "blue_velocity": 0.11037647724151611,
+          "other_poses": 4.103640094399452e-06,
+          "other_velocities": 0.007907256484031677
+        },
+        {
+          "step": 8537,
+          "target": 0.0008202642202377319,
+          "jaw_target": 0.0,
+          "qpos": 0.0008065551519393921,
+          "qvel": 0.006518259644508362,
+          "blue_pose": 0.00096849724650383,
+          "blue_velocity": 0.1468225121498108,
+          "other_poses": 2.5620684027671814e-06,
+          "other_velocities": 0.005133002996444702
+        },
+        {
+          "step": 8538,
+          "target": 0.0008392482995986938,
+          "jaw_target": 0.0,
+          "qpos": 0.000832289457321167,
+          "qvel": 0.006146430969238281,
+          "blue_pose": 0.0013053826987743378,
+          "blue_velocity": 0.01580345630645752,
+          "other_poses": 1.8542632460594177e-06,
+          "other_velocities": 0.0012487247586250305
+        },
+        {
+          "step": 8539,
+          "target": 0.0008580535650253296,
+          "jaw_target": 0.0,
+          "qpos": 0.0008568465709686279,
+          "qvel": 0.005793333053588867,
+          "blue_pose": 0.0011805258691310883,
+          "blue_velocity": 0.1059216856956482,
+          "other_poses": 3.0328519642353058e-06,
+          "other_velocities": 0.0040935128927230835
+        },
+        {
+          "step": 8540,
+          "target": 0.0008720308542251587,
+          "jaw_target": 0.0,
+          "qpos": 0.0008803755044937134,
+          "qvel": 0.005481794476509094,
+          "blue_pose": 0.0013864785432815552,
+          "blue_velocity": 0.11956071853637695,
+          "other_poses": 5.863606929779053e-06,
+          "other_velocities": 0.001063486561179161
+        },
+        {
+          "step": 8541,
+          "target": 0.0008859932422637939,
+          "jaw_target": 0.0,
+          "qpos": 0.000902518630027771,
+          "qvel": 0.005163520574569702,
+          "blue_pose": 0.0012515559792518616,
+          "blue_velocity": 0.15905645489692688,
+          "other_poses": 4.14322130382061e-06,
+          "other_velocities": 0.00565570592880249
+        },
+        {
+          "step": 8542,
+          "target": 0.000899970531463623,
+          "jaw_target": 0.0,
+          "qpos": 0.0009232610464096069,
+          "qvel": 0.0048735737800598145,
+          "blue_pose": 0.001368798315525055,
+          "blue_velocity": 0.11916923522949219,
+          "other_poses": 4.627276211977005e-06,
+          "other_velocities": 0.007939249277114868
+        },
+        {
+          "step": 8543,
+          "target": 0.0009115636348724365,
+          "jaw_target": 0.0,
+          "qpos": 0.0009424835443496704,
+          "qvel": 0.00453716516494751,
+          "blue_pose": 0.0013227388262748718,
+          "blue_velocity": 0.15615004301071167,
+          "other_poses": 3.1739473342895508e-06,
+          "other_velocities": 0.00364101305603981
+        },
+        {
+          "step": 8544,
+          "target": 0.0009202659130096436,
+          "jaw_target": 0.0,
+          "qpos": 0.0009599477052688599,
+          "qvel": 0.0040635764598846436,
+          "blue_pose": 0.0013829581439495087,
+          "blue_velocity": 0.14043766260147095,
+          "other_poses": 3.773253411054611e-06,
+          "other_velocities": 0.003393411636352539
+        },
+        {
+          "step": 8545,
+          "target": 0.0009289979934692383,
+          "jaw_target": 0.0,
+          "qpos": 0.0009759813547134399,
+          "qvel": 0.003790527582168579,
+          "blue_pose": 0.0013735331594944,
+          "blue_velocity": 0.16326525807380676,
+          "other_poses": 5.266163498163223e-06,
+          "other_velocities": 0.0072203874588012695
+        },
+        {
+          "step": 8546,
+          "target": 0.0009377002716064453,
+          "jaw_target": 0.0,
+          "qpos": 0.0009908676147460938,
+          "qvel": 0.003522425889968872,
+          "blue_pose": 0.0013144463300704956,
+          "blue_velocity": 0.04320943355560303,
+          "other_poses": 4.794448614120483e-06,
+          "other_velocities": 0.002565540373325348
+        },
+        {
+          "step": 8547,
+          "target": 0.0009410828351974487,
+          "jaw_target": 0.0,
+          "qpos": 0.001004248857498169,
+          "qvel": 0.0031002461910247803,
+          "blue_pose": 0.0014256089925765991,
+          "blue_velocity": 0.06868496537208557,
+          "other_poses": 3.2745301723480225e-06,
+          "other_velocities": 0.003961727023124695
+        },
+        {
+          "step": 8548,
+          "target": 0.0009436458349227905,
+          "jaw_target": 0.0,
+          "qpos": 0.001015782356262207,
+          "qvel": 0.0026187896728515625,
+          "blue_pose": 0.00137285515666008,
+          "blue_velocity": 0.03640395402908325,
+          "other_poses": 3.5855919122695923e-06,
+          "other_velocities": 0.005060553550720215
+        },
+        {
+          "step": 8549,
+          "target": 0.00094623863697052,
+          "jaw_target": 0.0,
+          "qpos": 0.0010255128145217896,
+          "qvel": 0.0021693408489227295,
+          "blue_pose": 0.0015077516436576843,
+          "blue_velocity": 0.00897929072380066,
+          "other_poses": 3.976048901677132e-06,
+          "other_velocities": 0.00046890974044799805
+        },
+        {
+          "step": 8550,
+          "target": 0.000947117805480957,
+          "jaw_target": 0.0,
+          "qpos": 0.0010334104299545288,
+          "qvel": 0.0017719566822052002,
+          "blue_pose": 0.0013350285589694977,
+          "blue_velocity": 0.02921205759048462,
+          "other_poses": 4.409812390804291e-06,
+          "other_velocities": 0.009315237402915955
+        },
+        {
+          "step": 8551,
+          "target": 0.0009439438581466675,
+          "jaw_target": 0.0,
+          "qpos": 0.001039460301399231,
+          "qvel": 0.0012423992156982422,
+          "blue_pose": 0.001542557030916214,
+          "blue_velocity": 0.0151558518409729,
+          "other_poses": 2.9818620532751083e-06,
+          "other_velocities": 0.005293041467666626
+        },
+        {
+          "step": 8552,
+          "target": 0.0009407252073287964,
+          "jaw_target": 0.0,
+          "qpos": 0.0010436177253723145,
+          "qvel": 0.001547783613204956,
+          "blue_pose": 0.0014194436371326447,
+          "blue_velocity": 0.05977144092321396,
+          "other_poses": 5.099223926663399e-06,
+          "other_velocities": 0.00330328568816185
+        },
+        {
+          "step": 8553,
+          "target": 0.000937536358833313,
+          "jaw_target": 0.0,
+          "qpos": 0.0010458976030349731,
+          "qvel": 0.0019383877515792847,
+          "blue_pose": 0.0014064908027648926,
+          "blue_velocity": 0.02180272340774536,
+          "other_poses": 2.9958318918943405e-06,
+          "other_velocities": 0.0020912885665893555
+        },
+        {
+          "step": 8554,
+          "target": 0.0009299665689468384,
+          "jaw_target": 0.0,
+          "qpos": 0.00104619562625885,
+          "qvel": 0.002349644899368286,
+          "blue_pose": 0.0015349239110946655,
+          "blue_velocity": 0.010746240615844727,
+          "other_poses": 6.566289812326431e-06,
+          "other_velocities": 0.006777718663215637
+        },
+        {
+          "step": 8555,
+          "target": 0.0009206384420394897,
+          "jaw_target": 0.0,
+          "qpos": 0.001044437289237976,
+          "qvel": 0.0027574747800827026,
+          "blue_pose": 0.0017930828034877777,
+          "blue_velocity": 0.057978928089141846,
+          "other_poses": 3.919005393981934e-06,
+          "other_velocities": 0.007600650191307068
+        },
+        {
+          "step": 8556,
+          "target": 0.0009113103151321411,
+          "jaw_target": 0.0,
+          "qpos": 0.0010405033826828003,
+          "qvel": 0.0031526535749435425,
+          "blue_pose": 0.002066574990749359,
+          "blue_velocity": 0.11371207237243652,
+          "other_poses": 2.155546098947525e-06,
+          "other_velocities": 0.002836756408214569
+        },
+        {
+          "step": 8557,
+          "target": 0.0009012669324874878,
+          "jaw_target": 0.0,
+          "qpos": 0.0010345280170440674,
+          "qvel": 0.0035583972930908203,
+          "blue_pose": 0.0024520866572856903,
+          "blue_velocity": 0.11459380388259888,
+          "other_poses": 4.250556230545044e-06,
+          "other_velocities": 0.003247290849685669
+        },
+        {
+          "step": 8558,
+          "target": 0.000886380672454834,
+          "jaw_target": 0.0,
+          "qpos": 0.0010266304016113281,
+          "qvel": 0.0039113909006118774,
+          "blue_pose": 0.002805318683385849,
+          "blue_velocity": 0.10598623752593994,
+          "other_poses": 3.378838300704956e-06,
+          "other_velocities": 0.006593286991119385
+        },
+        {
+          "step": 8559,
+          "target": 0.0008714944124221802,
+          "jaw_target": 0.0,
+          "qpos": 0.001016855239868164,
+          "qvel": 0.0042684078216552734,
+          "blue_pose": 0.0030181072652339935,
+          "blue_velocity": 0.06447654962539673,
+          "other_poses": 3.070104867219925e-06,
+          "other_velocities": 0.003495045006275177
+        },
+        {
+          "step": 8560,
+          "target": 0.0008566081523895264,
+          "jaw_target": 0.0,
+          "qpos": 0.0010053366422653198,
+          "qvel": 0.004569694399833679,
+          "blue_pose": 0.003199119120836258,
+          "blue_velocity": 0.06089496612548828,
+          "other_poses": 5.0622038543224335e-06,
+          "other_velocities": 0.004023805260658264
+        },
+        {
+          "step": 8561,
+          "target": 0.0008389949798583984,
+          "jaw_target": 0.0,
+          "qpos": 0.000992119312286377,
+          "qvel": 0.0048330724239349365,
+          "blue_pose": 0.0033035017549991608,
+          "blue_velocity": 0.04835599660873413,
+          "other_poses": 4.401896148920059e-06,
+          "other_velocities": 0.0019238442182540894
+        },
+        {
+          "step": 8562,
+          "target": 0.0008191615343093872,
+          "jaw_target": 0.0,
+          "qpos": 0.0009773075580596924,
+          "qvel": 0.004979923367500305,
+          "blue_pose": 0.0035241469740867615,
+          "blue_velocity": 0.05780327320098877,
+          "other_poses": 5.527166649699211e-06,
+          "other_velocities": 0.005337066948413849
+        },
+        {
+          "step": 8563,
+          "target": 0.0007993131875991821,
+          "jaw_target": 0.0,
+          "qpos": 0.0009609311819076538,
+          "qvel": 0.005125820636749268,
+          "blue_pose": 0.0036528483033180237,
+          "blue_velocity": 0.050003886222839355,
+          "other_poses": 4.689907655119896e-06,
+          "other_velocities": 0.002981334924697876
+        },
+        {
+          "step": 8564,
+          "target": 0.000779464840888977,
+          "jaw_target": 0.0,
+          "qpos": 0.0009430646896362305,
+          "qvel": 0.0052220821380615234,
+          "blue_pose": 0.0038759075105190277,
+          "blue_velocity": 0.0523223876953125,
+          "other_poses": 4.827510565519333e-06,
+          "other_velocities": 0.0047136396169662476
+        },
+        {
+          "step": 8565,
+          "target": 0.0007565319538116455,
+          "jaw_target": 0.0,
+          "qpos": 0.0009238272905349731,
+          "qvel": 0.005227044224739075,
+          "blue_pose": 0.0039336197078228,
+          "blue_velocity": 0.03873723745346069,
+          "other_poses": 4.195375367999077e-06,
+          "other_velocities": 0.0017546266317367554
+        },
+        {
+          "step": 8566,
+          "target": 0.0007335096597671509,
+          "jaw_target": 0.0,
+          "qpos": 0.0009032934904098511,
+          "qvel": 0.005165413022041321,
+          "blue_pose": 0.004135314375162125,
+          "blue_velocity": 0.05949711799621582,
+          "other_poses": 6.155809387564659e-06,
+          "other_velocities": 0.003249332308769226
+        },
+        {
+          "step": 8567,
+          "target": 0.0007104724645614624,
+          "jaw_target": 0.0,
+          "qpos": 0.0008815526962280273,
+          "qvel": 0.005457192659378052,
+          "blue_pose": 0.004260994493961334,
+          "blue_velocity": 0.044253528118133545,
+          "other_poses": 6.544170901179314e-06,
+          "other_velocities": 0.003392547369003296
+        },
+        {
+          "step": 8568,
+          "target": 0.0006865859031677246,
+          "jaw_target": 0.0,
+          "qpos": 0.0008586645126342773,
+          "qvel": 0.005723416805267334,
+          "blue_pose": 0.004442993551492691,
+          "blue_velocity": 0.04875105619430542,
+          "other_poses": 5.1658134907484055e-06,
+          "other_velocities": 0.002399146556854248
+        },
+        {
+          "step": 8569,
+          "target": 0.0006613284349441528,
+          "jaw_target": 0.0,
+          "qpos": 0.0008347779512405396,
+          "qvel": 0.006024807691574097,
+          "blue_pose": 0.004541818052530289,
+          "blue_velocity": 0.030071675777435303,
+          "other_poses": 6.340444087982178e-06,
+          "other_velocities": 0.003130335360765457
+        },
+        {
+          "step": 8570,
+          "target": 0.0006360858678817749,
+          "jaw_target": 0.0,
+          "qpos": 0.000809982419013977,
+          "qvel": 0.00625157356262207,
+          "blue_pose": 0.004641782492399216,
+          "blue_velocity": 0.04050111770629883,
+          "other_poses": 2.4386681616306305e-06,
+          "other_velocities": 0.010530635714530945
+        },
+        {
+          "step": 8571,
+          "target": 0.000610843300819397,
+          "jaw_target": 0.0,
+          "qpos": 0.0007843226194381714,
+          "qvel": 0.006470859050750732,
+          "blue_pose": 0.004765830934047699,
+          "blue_velocity": 0.030173420906066895,
+          "other_poses": 5.127862095832825e-06,
+          "other_velocities": 0.004819948226213455
+        },
+        {
+          "step": 8572,
+          "target": 0.0005843490362167358,
+          "jaw_target": 0.0,
+          "qpos": 0.0007578432559967041,
+          "qvel": 0.0066684335470199585,
+          "blue_pose": 0.004864513874053955,
+          "blue_velocity": 0.03546476364135742,
+          "other_poses": 3.9904844015836716e-06,
+          "other_velocities": 0.0035811960697174072
+        },
+        {
+          "step": 8573,
+          "target": 0.0005575865507125854,
+          "jaw_target": 0.0,
+          "qpos": 0.000730559229850769,
+          "qvel": 0.0068473219871521,
+          "blue_pose": 0.004975266754627228,
+          "blue_velocity": 0.03882342576980591,
+          "other_poses": 4.047295078635216e-06,
+          "other_velocities": 0.001545920968055725
+        },
+        {
+          "step": 8574,
+          "target": 0.0005308240652084351,
+          "jaw_target": 0.0,
+          "qpos": 0.0007025748491287231,
+          "qvel": 0.0070185065269470215,
+          "blue_pose": 0.0051304735243320465,
+          "blue_velocity": 0.04149717092514038,
+          "other_poses": 3.1082890927791595e-06,
+          "other_velocities": 0.004787281155586243
+        },
+        {
+          "step": 8575,
+          "target": 0.0005037486553192139,
+          "jaw_target": 0.0,
+          "qpos": 0.000673830509185791,
+          "qvel": 0.007177576422691345,
+          "blue_pose": 0.005225066095590591,
+          "blue_velocity": 0.04003739356994629,
+          "other_poses": 3.986060619354248e-06,
+          "other_velocities": 0.004044517874717712
+        },
+        {
+          "step": 8576,
+          "target": 0.0004757046699523926,
+          "jaw_target": 0.0,
+          "qpos": 0.0006443709135055542,
+          "qvel": 0.0074868351221084595,
+          "blue_pose": 0.005391404032707214,
+          "blue_velocity": 0.04496091604232788,
+          "other_poses": 6.303191184997559e-06,
+          "other_velocities": 0.004557818174362183
+        },
+        {
+          "step": 8577,
+          "target": 0.000447690486907959,
+          "jaw_target": 0.0,
+          "qpos": 0.0006141066551208496,
+          "qvel": 0.007789686322212219,
+          "blue_pose": 0.005506888031959534,
+          "blue_velocity": 0.04683351516723633,
+          "other_poses": 2.962769940495491e-06,
+          "other_velocities": 0.008390828967094421
+        },
+        {
+          "step": 8578,
+          "target": 0.0004196465015411377,
+          "jaw_target": 0.0,
+          "qpos": 0.0005831718444824219,
+          "qvel": 0.007855713367462158,
+          "blue_pose": 0.005704529583454132,
+          "blue_velocity": 0.048846662044525146,
+          "other_poses": 9.194482117891312e-07,
+          "other_velocities": 0.0034790784120559692
+        },
+        {
+          "step": 8579,
+          "target": 0.0003914386034011841,
+          "jaw_target": 0.0,
+          "qpos": 0.000551760196685791,
+          "qvel": 0.007876142859458923,
+          "blue_pose": 0.005782734602689743,
+          "blue_velocity": 0.05171096324920654,
+          "other_poses": 1.4640390872955322e-06,
+          "other_velocities": 0.004636228084564209
+        },
+        {
+          "step": 8580,
+          "target": 0.00036312639713287354,
+          "jaw_target": 0.0,
+          "qpos": 0.0005200952291488647,
+          "qvel": 0.007876619696617126,
+          "blue_pose": 0.006033170968294144,
+          "blue_velocity": 0.060496985912323,
+          "other_poses": 3.77558171749115e-06,
+          "other_velocities": 0.001202557235956192
+        },
+        {
+          "step": 8581,
+          "target": 0.0003348439931869507,
+          "jaw_target": 0.0,
+          "qpos": 0.00048847496509552,
+          "qvel": 0.007920816540718079,
+          "blue_pose": 0.006163746118545532,
+          "blue_velocity": 0.045197248458862305,
+          "other_poses": 2.669636160135269e-06,
+          "other_velocities": 0.0032823383808135986
+        },
+        {
+          "step": 8582,
+          "target": 0.0003066509962081909,
+          "jaw_target": 0.0,
+          "qpos": 0.00045661628246307373,
+          "qvel": 0.00793825089931488,
+          "blue_pose": 0.00637238472700119,
+          "blue_velocity": 0.05575382709503174,
+          "other_poses": 1.942738890647888e-06,
+          "other_velocities": 0.0039234161376953125
+        },
+        {
+          "step": 8583,
+          "target": 0.0002798736095428467,
+          "jaw_target": 0.0,
+          "qpos": 0.00042501091957092285,
+          "qvel": 0.007848381996154785,
+          "blue_pose": 0.006556380540132523,
+          "blue_velocity": 0.05363047122955322,
+          "other_poses": 3.0044466257095337e-06,
+          "other_velocities": 0.005551427602767944
+        },
+        {
+          "step": 8584,
+          "target": 0.0002531111240386963,
+          "jaw_target": 0.0,
+          "qpos": 0.00039374828338623047,
+          "qvel": 0.007759034633636475,
+          "blue_pose": 0.006783284246921539,
+          "blue_velocity": 0.058362603187561035,
+          "other_poses": 5.669891834259033e-06,
+          "other_velocities": 0.002590734511613846
+        },
+        {
+          "step": 8585,
+          "target": 0.0002263486385345459,
+          "jaw_target": 0.0,
+          "qpos": 0.00036281347274780273,
+          "qvel": 0.007660195231437683,
+          "blue_pose": 0.006960257887840271,
+          "blue_velocity": 0.04970407485961914,
+          "other_poses": 8.940696716308594e-07,
+          "other_velocities": 0.0054620057344436646
+        },
+        {
+          "step": 8586,
+          "target": 0.00020143389701843262,
+          "jaw_target": 0.0,
+          "qpos": 0.0003323405981063843,
+          "qvel": 0.007503315806388855,
+          "blue_pose": 0.007165063172578812,
+          "blue_velocity": 0.05979400873184204,
+          "other_poses": 3.1981617212295532e-06,
+          "other_velocities": 0.004978924989700317
+        },
+        {
+          "step": 8587,
+          "target": 0.00017847120761871338,
+          "jaw_target": 0.0,
+          "qpos": 0.00030243396759033203,
+          "qvel": 0.007344752550125122,
+          "blue_pose": 0.007353793829679489,
+          "blue_velocity": 0.06354153156280518,
+          "other_poses": 1.1585652828216553e-06,
+          "other_velocities": 0.008351102471351624
+        },
+        {
+          "step": 8588,
+          "target": 0.00015550851821899414,
+          "jaw_target": 0.0,
+          "qpos": 0.00027327239513397217,
+          "qvel": 0.007155463099479675,
+          "blue_pose": 0.007607966661453247,
+          "blue_velocity": 0.06988221406936646,
+          "other_poses": 2.2333115339279175e-06,
+          "other_velocities": 0.0015360675752162933
+        },
+        {
+          "step": 8589,
+          "target": 0.0001325458288192749,
+          "jaw_target": 0.0,
+          "qpos": 0.0002449303865432739,
+          "qvel": 0.006955236196517944,
+          "blue_pose": 0.007758274674415588,
+          "blue_velocity": 0.06208908557891846,
+          "other_poses": 1.1580996215343475e-06,
+          "other_velocities": 0.0021562501788139343
+        },
+        {
+          "step": 8590,
+          "target": 0.00011424720287322998,
+          "jaw_target": 0.0,
+          "qpos": 0.0002174973487854004,
+          "qvel": 0.006719328463077545,
+          "blue_pose": 0.00801396369934082,
+          "blue_velocity": 0.07163327932357788,
+          "other_poses": 1.0263174772262573e-06,
+          "other_velocities": 0.005019053816795349
+        },
+        {
+          "step": 8591,
+          "target": 9.644031524658203e-05,
+          "jaw_target": 0.0,
+          "qpos": 0.00019106268882751465,
+          "qvel": 0.0064630210399627686,
+          "blue_pose": 0.008207455277442932,
+          "blue_velocity": 0.060144662857055664,
+          "other_poses": 1.7702113837003708e-06,
+          "other_velocities": 0.004824336618185043
+        },
+        {
+          "step": 8592,
+          "target": 7.864832878112793e-05,
+          "jaw_target": 0.0,
+          "qpos": 0.00016573071479797363,
+          "qvel": 0.00618685781955719,
+          "blue_pose": 0.008463464677333832,
+          "blue_velocity": 0.07164424657821655,
+          "other_poses": 1.9315630197525024e-06,
+          "other_velocities": 0.010475009679794312
+        },
+        {
+          "step": 8593,
+          "target": 6.26295804977417e-05,
+          "jaw_target": 0.0,
+          "qpos": 0.00014160573482513428,
+          "qvel": 0.005905061960220337,
+          "blue_pose": 0.008645549416542053,
+          "blue_velocity": 0.06990718841552734,
+          "other_poses": 2.7329660952091217e-06,
+          "other_velocities": 0.005033418536186218
+        },
+        {
+          "step": 8594,
+          "target": 5.0321221351623535e-05,
+          "jaw_target": 0.0,
+          "qpos": 0.00011879205703735352,
+          "qvel": 0.005656428635120392,
+          "blue_pose": 0.00895800068974495,
+          "blue_velocity": 0.08798813819885254,
+          "other_poses": 3.5064294934272766e-06,
+          "other_velocities": 0.009750273078680038
+        },
+        {
+          "step": 8595,
+          "target": 3.802776336669922e-05,
+          "jaw_target": 0.0,
+          "qpos": 9.752810001373291e-05,
+          "qvel": 0.005294695496559143,
+          "blue_pose": 0.00905684009194374,
+          "blue_velocity": 0.036002278327941895,
+          "other_poses": 3.4049153327941895e-06,
+          "other_velocities": 0.007461979985237122
+        },
+        {
+          "step": 8596,
+          "target": 2.5704503059387207e-05,
+          "jaw_target": 0.0,
+          "qpos": 7.855892181396484e-05,
+          "qvel": 0.00494617223739624,
+          "blue_pose": 0.009359980002045631,
+          "blue_velocity": 0.0798531174659729,
+          "other_poses": 2.7101486921310425e-06,
+          "other_velocities": 0.007661756128072739
+        },
+        {
+          "step": 8597,
+          "target": 1.7881393432617188e-05,
+          "jaw_target": 0.0,
+          "qpos": 7.18832015991211e-05,
+          "qvel": 0.004524026066064835,
+          "blue_pose": 0.009373471140861511,
+          "blue_velocity": 0.022782787680625916,
+          "other_poses": 3.332272171974182e-06,
+          "other_velocities": 0.006210759282112122
+        },
+        {
+          "step": 8598,
+          "target": 1.1578202247619629e-05,
+          "jaw_target": 0.0,
+          "qpos": 6.604194641113281e-05,
+          "qvel": 0.0041053444147109985,
+          "blue_pose": 0.009271597489714622,
+          "blue_velocity": 0.19521326571702957,
+          "other_poses": 1.0086223483085632e-06,
+          "other_velocities": 0.001788027584552765
+        },
+        {
+          "step": 8599,
+          "target": 5.289912223815918e-06,
+          "jaw_target": 0.0,
+          "qpos": 6.103515625e-05,
+          "qvel": 0.0037429891526699066,
+          "blue_pose": 0.011208221316337585,
+          "blue_velocity": 0.16721636056900024,
+          "other_poses": 1.1674128472805023e-06,
+          "other_velocities": 0.015074342489242554
+        },
+        {
+          "step": 8600,
+          "target": 4.76837158203125e-07,
+          "jaw_target": 0.0,
+          "qpos": 5.710124969482422e-05,
+          "qvel": 0.003019805997610092,
+          "blue_pose": 0.012549584731459618,
+          "blue_velocity": 0.9407128095626831,
+          "other_poses": 2.7567148208618164e-06,
+          "other_velocities": 0.008784450590610504
+        },
+        {
+          "step": 8601,
+          "target": 2.384185791015625e-07,
+          "jaw_target": 0.0,
+          "qpos": 5.352497100830078e-05,
+          "qvel": 0.0030208490788936615,
+          "blue_pose": 0.014702016487717628,
+          "blue_velocity": 0.5002963095903397,
+          "other_poses": 2.5711487978696823e-06,
+          "other_velocities": 0.0020633339881896973
+        },
+        {
+          "step": 8602,
+          "target": 0.0018362998962402344,
+          "jaw_target": 0.0,
+          "qpos": 5.048513412475586e-05,
+          "qvel": 0.0027874032966792583,
+          "blue_pose": 0.0140428077429533,
+          "blue_velocity": 0.8269111514091492,
+          "other_poses": 3.127381205558777e-06,
+          "other_velocities": 0.0028410106897354126
+        }
+      ]
+    },
+    "d": {
+      "first": {
+        "target": {
+          "step": 8499,
+          "target": 8.940696716308594e-08,
+          "jaw_target": 0.0,
+          "qpos": 1.7881393432617188e-07,
+          "qvel": 9.949901141226292e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 7.720664143562317e-07,
+          "other_velocities": 0.0015580803155899048
+        },
+        "jaw_target": null,
+        "qpos": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539063e-08,
+          "qvel": 1.271604560315609e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "qvel": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539063e-08,
+          "qvel": 1.271604560315609e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "blue_pose": null,
+        "blue_velocity": null,
+        "other_poses": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539063e-08,
+          "qvel": 1.271604560315609e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        "other_velocities": {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539063e-08,
+          "qvel": 1.271604560315609e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        }
+      },
+      "by_step": [
+        {
+          "step": 8494,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 0.0,
+          "other_velocities": 0.0
+        },
+        {
+          "step": 8495,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 0.0,
+          "qvel": 0.0,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 0.0,
+          "other_velocities": 0.0
+        },
+        {
+          "step": 8496,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539063e-08,
+          "qvel": 1.271604560315609e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-07,
+          "other_velocities": 0.001750364899635315
+        },
+        {
+          "step": 8497,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 2.9802322387695312e-08,
+          "qvel": 2.299813786521554e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.532056093215942e-07,
+          "other_velocities": 0.00043191760778427124
+        },
+        {
+          "step": 8498,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 7.450580596923828e-08,
+          "qvel": 4.243658622726798e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.6577541828155518e-06,
+          "other_velocities": 0.002739518880844116
+        },
+        {
+          "step": 8499,
+          "target": 8.940696716308594e-08,
+          "jaw_target": 0.0,
+          "qpos": 1.7881393432617188e-07,
+          "qvel": 9.949901141226292e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 7.720664143562317e-07,
+          "other_velocities": 0.0015580803155899048
+        },
+        {
+          "step": 8500,
+          "target": 2.8312206268310547e-07,
+          "jaw_target": 0.0,
+          "qpos": 5.960464477539062e-07,
+          "qvel": 3.212003502994776e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 9.57399606704712e-07,
+          "other_velocities": 0.007271826267242432
+        },
+        {
+          "step": 8501,
+          "target": 4.917383193969727e-07,
+          "jaw_target": 0.0,
+          "qpos": 6.556510925292969e-07,
+          "qvel": 4.279788117855787e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.42540442943573e-06,
+          "other_velocities": 0.00506959855556488
+        },
+        {
+          "step": 8502,
+          "target": 7.599592208862305e-07,
+          "jaw_target": 0.0,
+          "qpos": 1.0728836059570312e-06,
+          "qvel": 4.823587369173765e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.807231456041336e-06,
+          "other_velocities": 0.0028107166290283203
+        },
+        {
+          "step": 8503,
+          "target": 1.0281801223754883e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.4901161193847656e-06,
+          "qvel": 3.2059455406852067e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.326924681663513e-06,
+          "other_velocities": 0.0012538135051727295
+        },
+        {
+          "step": 8504,
+          "target": 1.4901161193847656e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.0265579223632812e-06,
+          "qvel": 4.136469215154648e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.775341272354126e-06,
+          "other_velocities": 0.00572054460644722
+        },
+        {
+          "step": 8505,
+          "target": 2.205371856689453e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.5033950805664062e-06,
+          "qvel": 5.190330557525158e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.843335434794426e-06,
+          "other_velocities": 0.003093913197517395
+        },
+        {
+          "step": 8506,
+          "target": 2.9206275939941406e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.9802322387695312e-06,
+          "qvel": 3.9800768718123436e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.595844075083733e-06,
+          "other_velocities": 0.003665648400783539
+        },
+        {
+          "step": 8507,
+          "target": 3.2782554626464844e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.3974647521972656e-06,
+          "qvel": 3.9591919630765915e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.881053999066353e-06,
+          "other_velocities": 0.008652657270431519
+        },
+        {
+          "step": 8508,
+          "target": 3.337860107421875e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.5762786865234375e-06,
+          "qvel": 2.0263250917196274e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.883615136146545e-06,
+          "other_velocities": 0.0024271607398986816
+        },
+        {
+          "step": 8509,
+          "target": 3.3974647521972656e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.6954879760742188e-06,
+          "qvel": 3.3073825761675835e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.55114059150219e-06,
+          "other_velocities": 0.002391621470451355
+        },
+        {
+          "step": 8510,
+          "target": 3.4570693969726562e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.814697265625e-06,
+          "qvel": 1.0755844414234161e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.905974492430687e-06,
+          "other_velocities": 0.002321813255548477
+        },
+        {
+          "step": 8511,
+          "target": 3.516674041748047e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.874301910400391e-06,
+          "qvel": 1.3570999726653099e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.4212363213300705e-06,
+          "other_velocities": 0.002463124692440033
+        },
+        {
+          "step": 8512,
+          "target": 3.635883331298828e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.933906555175781e-06,
+          "qvel": 1.3766810297966003e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.570698365569115e-06,
+          "other_velocities": 0.004953473806381226
+        },
+        {
+          "step": 8513,
+          "target": 3.814697265625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.993511199951172e-06,
+          "qvel": 1.590629108250141e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.964655429124832e-06,
+          "other_velocities": 0.004817754030227661
+        },
+        {
+          "step": 8514,
+          "target": 3.993511199951172e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.112720489501953e-06,
+          "qvel": 3.265938721597195e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.678483724594116e-06,
+          "other_velocities": 0.009928405284881592
+        },
+        {
+          "step": 8515,
+          "target": 3.933906555175781e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.993511199951172e-06,
+          "qvel": 2.933456562459469e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.751607775688171e-06,
+          "other_velocities": 0.003210201859474182
+        },
+        {
+          "step": 8516,
+          "target": 3.814697265625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.933906555175781e-06,
+          "qvel": 2.0040199160575867e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.082700565457344e-06,
+          "other_velocities": 0.004733428359031677
+        },
+        {
+          "step": 8517,
+          "target": 3.6954879760742188e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.4570693969726562e-06,
+          "qvel": 1.891452120617032e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.498753696680069e-06,
+          "other_velocities": 0.003788914531469345
+        },
+        {
+          "step": 8518,
+          "target": 2.9206275939941406e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.0994415283203125e-06,
+          "qvel": 1.76212633959949e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.609581083059311e-06,
+          "other_velocities": 0.001478743739426136
+        },
+        {
+          "step": 8519,
+          "target": 2.1457672119140625e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.5033950805664062e-06,
+          "qvel": 2.3336149752140045e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.220521077513695e-06,
+          "other_velocities": 0.0065413713455200195
+        },
+        {
+          "step": 8520,
+          "target": 1.9073486328125e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.5033950805664062e-06,
+          "qvel": 3.129179822281003e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.0817540138959885e-06,
+          "other_velocities": 0.005129687488079071
+        },
+        {
+          "step": 8521,
+          "target": 1.989305019378662e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 2.6189401978626847e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.245907232165337e-06,
+          "other_velocities": 0.005042746663093567
+        },
+        {
+          "step": 8522,
+          "target": 2.1420419216156006e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 2.3038883227854967e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.961380571126938e-06,
+          "other_velocities": 0.0035968292504549026
+        },
+        {
+          "step": 8523,
+          "target": 1.695007085800171e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 1.914903987199068e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.402121365070343e-06,
+          "other_velocities": 0.0034753531217575073
+        },
+        {
+          "step": 8524,
+          "target": 2.2649765014648438e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.5033950805664062e-06,
+          "qvel": 3.2090028980746865e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.875233232975006e-06,
+          "other_velocities": 0.00225023552775383
+        },
+        {
+          "step": 8525,
+          "target": 2.9802322387695312e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.0994415283203125e-06,
+          "qvel": 1.7841070075519383e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.7364661693573e-06,
+          "other_velocities": 0.00662916898727417
+        },
+        {
+          "step": 8526,
+          "target": 2.7418136596679688e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.2782554626464844e-06,
+          "qvel": 4.058344347868115e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.23286110162735e-06,
+          "other_velocities": 0.0021051187068223953
+        },
+        {
+          "step": 8527,
+          "target": 2.5033950805664062e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.2782554626464844e-06,
+          "qvel": 5.0491944421082735e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.598179996013641e-06,
+          "other_velocities": 0.004787009209394455
+        },
+        {
+          "step": 8528,
+          "target": 2.3655593395233154e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.039836883544922e-06,
+          "qvel": 5.53109566681087e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.625405952334404e-06,
+          "other_velocities": 0.004862800240516663
+        },
+        {
+          "step": 8529,
+          "target": 2.682209014892578e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 7.05127022229135e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.673601895570755e-06,
+          "other_velocities": 0.001965269446372986
+        },
+        {
+          "step": 8530,
+          "target": 2.998858690261841e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 6.190265412442386e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.927177309989929e-06,
+          "other_velocities": 0.002642691135406494
+        },
+        {
+          "step": 8531,
+          "target": 2.905726432800293e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 5.4819247452542186e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.761379048228264e-06,
+          "other_velocities": 0.006049230694770813
+        },
+        {
+          "step": 8532,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 3.921266761608422e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.825880751013756e-06,
+          "other_velocities": 0.001217002049088478
+        },
+        {
+          "step": 8533,
+          "target": 2.562999725341797e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 2.8163689421489835e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.106208845973015e-06,
+          "other_velocities": 0.006924495100975037
+        },
+        {
+          "step": 8534,
+          "target": 1.8700957298278809e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.6226043701171875e-06,
+          "qvel": 1.5333076589740813e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.018206477165222e-06,
+          "other_velocities": 0.00866343080997467
+        },
+        {
+          "step": 8535,
+          "target": 2.0265579223632812e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.8014183044433594e-06,
+          "qvel": 1.5795769286341965e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.2239983081817627e-06,
+          "other_velocities": 0.0017921999096870422
+        },
+        {
+          "step": 8536,
+          "target": 2.205371856689453e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.3974647521972656e-06,
+          "qvel": 1.8717488273978233e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.103640094399452e-06,
+          "other_velocities": 0.007907256484031677
+        },
+        {
+          "step": 8537,
+          "target": 2.384185791015625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.3974647521972656e-06,
+          "qvel": 2.6573194190859795e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.5620684027671814e-06,
+          "other_velocities": 0.005133002996444702
+        },
+        {
+          "step": 8538,
+          "target": 2.5033950805664062e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.3974647521972656e-06,
+          "qvel": 6.433110684156418e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.8542632460594177e-06,
+          "other_velocities": 0.0012487247586250305
+        },
+        {
+          "step": 8539,
+          "target": 2.384185791015625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.3974647521972656e-06,
+          "qvel": 1.1543044820427895e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.0328519642353058e-06,
+          "other_velocities": 0.0040935128927230835
+        },
+        {
+          "step": 8540,
+          "target": 2.2649765014648438e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.2186508178710938e-06,
+          "qvel": 1.223257277160883e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.863606929779053e-06,
+          "other_velocities": 0.001063486561179161
+        },
+        {
+          "step": 8541,
+          "target": 1.9669532775878906e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.039836883544922e-06,
+          "qvel": 2.365626278333366e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.14322130382061e-06,
+          "other_velocities": 0.00565570592880249
+        },
+        {
+          "step": 8542,
+          "target": 2.1457672119140625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.039836883544922e-06,
+          "qvel": 3.767042653635144e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.627276211977005e-06,
+          "other_velocities": 0.007939249277114868
+        },
+        {
+          "step": 8543,
+          "target": 2.384185791015625e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 5.352732841856778e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.1739473342895508e-06,
+          "other_velocities": 0.00364101305603981
+        },
+        {
+          "step": 8544,
+          "target": 2.0489096641540527e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 5.839116056449711e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.773253411054611e-06,
+          "other_velocities": 0.003393411636352539
+        },
+        {
+          "step": 8545,
+          "target": 1.6726553440093994e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 5.063920980319381e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.266163498163223e-06,
+          "other_velocities": 0.0072203874588012695
+        },
+        {
+          "step": 8546,
+          "target": 1.4007091522216797e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 4.224744043312967e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.794448614120483e-06,
+          "other_velocities": 0.002565540373325348
+        },
+        {
+          "step": 8547,
+          "target": 1.4677643775939941e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 2.668684464879334e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.2745301723480225e-06,
+          "other_velocities": 0.003961727023124695
+        },
+        {
+          "step": 8548,
+          "target": 1.9073486328125e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.682209014892578e-06,
+          "qvel": 2.658856101334095e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.5855919122695923e-06,
+          "other_velocities": 0.005060553550720215
+        },
+        {
+          "step": 8549,
+          "target": 2.1457672119140625e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.8014183044433594e-06,
+          "qvel": 3.352412022650242e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.976048901677132e-06,
+          "other_velocities": 0.00046890974044799805
+        },
+        {
+          "step": 8550,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.8014183044433594e-06,
+          "qvel": 2.1116517018526793e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.409812390804291e-06,
+          "other_velocities": 0.009315237402915955
+        },
+        {
+          "step": 8551,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.8014183044433594e-06,
+          "qvel": 2.9074028134346008e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.9818620532751083e-06,
+          "other_velocities": 0.005293041467666626
+        },
+        {
+          "step": 8552,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.384185791015625e-06,
+          "qvel": 1.8676859326660633e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.099223926663399e-06,
+          "other_velocities": 0.00330328568816185
+        },
+        {
+          "step": 8553,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.384185791015625e-06,
+          "qvel": 7.127411663532257e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.9958318918943405e-06,
+          "other_velocities": 0.0020912885665893555
+        },
+        {
+          "step": 8554,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.115964889526367e-06,
+          "qvel": 1.2220756616443396e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.566289812326431e-06,
+          "other_velocities": 0.006777718663215637
+        },
+        {
+          "step": 8555,
+          "target": 2.3990869522094727e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.086162567138672e-06,
+          "qvel": 1.3860117178410292e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.919005393981934e-06,
+          "other_velocities": 0.007600650191307068
+        },
+        {
+          "step": 8556,
+          "target": 2.384185791015625e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.086162567138672e-06,
+          "qvel": 2.4315202608704567e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.155546098947525e-06,
+          "other_velocities": 0.002836756408214569
+        },
+        {
+          "step": 8557,
+          "target": 2.3692846298217773e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.205371856689453e-06,
+          "qvel": 1.7178594134747982e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.250556230545044e-06,
+          "other_velocities": 0.003247290849685669
+        },
+        {
+          "step": 8558,
+          "target": 2.3245811462402344e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.205371856689453e-06,
+          "qvel": 2.7734553441405296e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.378838300704956e-06,
+          "other_velocities": 0.006593286991119385
+        },
+        {
+          "step": 8559,
+          "target": 2.294778823852539e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.5033950805664062e-06,
+          "qvel": 2.1398533135652542e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.070104867219925e-06,
+          "other_velocities": 0.003495045006275177
+        },
+        {
+          "step": 8560,
+          "target": 2.2761523723602295e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.9802322387695312e-06,
+          "qvel": 1.1571100912988186e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.0622038543224335e-06,
+          "other_velocities": 0.004023805260658264
+        },
+        {
+          "step": 8561,
+          "target": 2.384185791015625e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.337860107421875e-06,
+          "qvel": 1.8289661966264248e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.401896148920059e-06,
+          "other_velocities": 0.0019238442182540894
+        },
+        {
+          "step": 8562,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.7550926208496094e-06,
+          "qvel": 8.405186235904694e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.527166649699211e-06,
+          "other_velocities": 0.005337066948413849
+        },
+        {
+          "step": 8563,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.874301910400391e-06,
+          "qvel": 2.4097447749227285e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.689907655119896e-06,
+          "other_velocities": 0.002981334924697876
+        },
+        {
+          "step": 8564,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.874301910400391e-06,
+          "qvel": 3.2808282412588596e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.827510565519333e-06,
+          "other_velocities": 0.0047136396169662476
+        },
+        {
+          "step": 8565,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.933906555175781e-06,
+          "qvel": 3.790727350860834e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.195375367999077e-06,
+          "other_velocities": 0.0017546266317367554
+        },
+        {
+          "step": 8566,
+          "target": 3.2186508178710938e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.5299530029296875e-06,
+          "qvel": 4.365007043816149e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.155809387564659e-06,
+          "other_velocities": 0.003249332308769226
+        },
+        {
+          "step": 8567,
+          "target": 3.516674041748047e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.5299530029296875e-06,
+          "qvel": 4.316878039389849e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.544170901179314e-06,
+          "other_velocities": 0.003392547369003296
+        },
+        {
+          "step": 8568,
+          "target": 3.814697265625e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.5299530029296875e-06,
+          "qvel": 4.1377505112905055e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.1658134907484055e-06,
+          "other_velocities": 0.002399146556854248
+        },
+        {
+          "step": 8569,
+          "target": 4.172325134277344e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.5299530029296875e-06,
+          "qvel": 4.6491375542245805e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.340444087982178e-06,
+          "other_velocities": 0.003130335360765457
+        },
+        {
+          "step": 8570,
+          "target": 4.291534423828125e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.5299530029296875e-06,
+          "qvel": 3.972064587287605e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.4386681616306305e-06,
+          "other_velocities": 0.010530635714530945
+        },
+        {
+          "step": 8571,
+          "target": 4.291534423828125e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.708766937255859e-06,
+          "qvel": 2.5477915187366307e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.127862095832825e-06,
+          "other_velocities": 0.004819948226213455
+        },
+        {
+          "step": 8572,
+          "target": 4.291534423828125e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.708766937255859e-06,
+          "qvel": 4.443631041795015e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.9904844015836716e-06,
+          "other_velocities": 0.0035811960697174072
+        },
+        {
+          "step": 8573,
+          "target": 4.172325134277344e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.708766937255859e-06,
+          "qvel": 2.8569280402734876e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.047295078635216e-06,
+          "other_velocities": 0.001545920968055725
+        },
+        {
+          "step": 8574,
+          "target": 4.0531158447265625e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.708766937255859e-06,
+          "qvel": 2.8203518013469875e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.1082890927791595e-06,
+          "other_velocities": 0.004787281155586243
+        },
+        {
+          "step": 8575,
+          "target": 3.814697265625e-06,
+          "jaw_target": 0.0,
+          "qpos": 4.112720489501953e-06,
+          "qvel": 3.7121601053513587e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.986060619354248e-06,
+          "other_velocities": 0.004044517874717712
+        },
+        {
+          "step": 8576,
+          "target": 3.4570693969726562e-06,
+          "jaw_target": 0.0,
+          "qpos": 3.516674041748047e-06,
+          "qvel": 4.389877722132951e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 6.303191184997559e-06,
+          "other_velocities": 0.004557818174362183
+        },
+        {
+          "step": 8577,
+          "target": 3.039836883544922e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.9206275939941406e-06,
+          "qvel": 4.698125849245116e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.962769940495491e-06,
+          "other_velocities": 0.008390828967094421
+        },
+        {
+          "step": 8578,
+          "target": 2.562999725341797e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.4884939193725586e-06,
+          "qvel": 4.713396629085764e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 9.194482117891312e-07,
+          "other_velocities": 0.0034790784120559692
+        },
+        {
+          "step": 8579,
+          "target": 1.9073486328125e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.16066837310791e-06,
+          "qvel": 3.673216269817203e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.4640390872955322e-06,
+          "other_velocities": 0.004636228084564209
+        },
+        {
+          "step": 8580,
+          "target": 1.6689300537109375e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.8030405044555664e-06,
+          "qvel": 2.1455849491758272e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.77558171749115e-06,
+          "other_velocities": 0.001202557235956192
+        },
+        {
+          "step": 8581,
+          "target": 1.4901161193847656e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 3.7636724300682545e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.669636160135269e-06,
+          "other_velocities": 0.0032823383808135986
+        },
+        {
+          "step": 8582,
+          "target": 1.430511474609375e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 2.2941261704545468e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.942738890647888e-06,
+          "other_velocities": 0.0039234161376953125
+        },
+        {
+          "step": 8583,
+          "target": 1.4901161193847656e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 3.180808562319726e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.0044466257095337e-06,
+          "other_velocities": 0.005551427602767944
+        },
+        {
+          "step": 8584,
+          "target": 1.5497207641601562e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 3.866669430863112e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 5.669891834259033e-06,
+          "other_velocities": 0.002590734511613846
+        },
+        {
+          "step": 8585,
+          "target": 1.9073486328125e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 5.680178583133966e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 8.940696716308594e-07,
+          "other_velocities": 0.0054620057344436646
+        },
+        {
+          "step": 8586,
+          "target": 2.1457672119140625e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 5.913112545385957e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.1981617212295532e-06,
+          "other_velocities": 0.004978924989700317
+        },
+        {
+          "step": 8587,
+          "target": 2.6226043701171875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 7.334731344599277e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.1585652828216553e-06,
+          "other_velocities": 0.008351102471351624
+        },
+        {
+          "step": 8588,
+          "target": 2.86102294921875e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.384185791015625e-06,
+          "qvel": 6.435588875319809e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.2333115339279175e-06,
+          "other_velocities": 0.0015360675752162933
+        },
+        {
+          "step": 8589,
+          "target": 3.039836883544922e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.384185791015625e-06,
+          "qvel": 5.428653093986213e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.1580996215343475e-06,
+          "other_velocities": 0.0021562501788139343
+        },
+        {
+          "step": 8590,
+          "target": 3.248453140258789e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 3.5106990253552794e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.0263174772262573e-06,
+          "other_velocities": 0.005019053816795349
+        },
+        {
+          "step": 8591,
+          "target": 2.8759241104125977e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 1.66245736181736e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.7702113837003708e-06,
+          "other_velocities": 0.004824336618185043
+        },
+        {
+          "step": 8592,
+          "target": 2.2798776626586914e-06,
+          "jaw_target": 0.0,
+          "qpos": 2.1457672119140625e-06,
+          "qvel": 2.611684612929821e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.9315630197525024e-06,
+          "other_velocities": 0.010475009679794312
+        },
+        {
+          "step": 8593,
+          "target": 1.6987323760986328e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.430511474609375e-06,
+          "qvel": 3.31259798258543e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7329660952091217e-06,
+          "other_velocities": 0.005033418536186218
+        },
+        {
+          "step": 8594,
+          "target": 1.430511474609375e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.341104507446289e-06,
+          "qvel": 3.360910341143608e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.5064294934272766e-06,
+          "other_velocities": 0.009750273078680038
+        },
+        {
+          "step": 8595,
+          "target": 1.430511474609375e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.2069940567016602e-06,
+          "qvel": 3.187847323715687e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.4049153327941895e-06,
+          "other_velocities": 0.007461979985237122
+        },
+        {
+          "step": 8596,
+          "target": 1.1920928955078125e-06,
+          "jaw_target": 0.0,
+          "qpos": 1.043081283569336e-06,
+          "qvel": 1.3654062058776617e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7101486921310425e-06,
+          "other_velocities": 0.007661756128072739
+        },
+        {
+          "step": 8597,
+          "target": 9.5367431640625e-07,
+          "jaw_target": 0.0,
+          "qpos": 9.5367431640625e-07,
+          "qvel": 1.5109311789274216e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.332272171974182e-06,
+          "other_velocities": 0.006210759282112122
+        },
+        {
+          "step": 8598,
+          "target": 1.0132789611816406e-06,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 5.9657497331500053e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.0086223483085632e-06,
+          "other_velocities": 0.001788027584552765
+        },
+        {
+          "step": 8599,
+          "target": 7.748603820800781e-07,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 8.255447028204799e-06,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.1674128472805023e-06,
+          "other_velocities": 0.015074342489242554
+        },
+        {
+          "step": 8600,
+          "target": 4.76837158203125e-07,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 2.5236746296286583e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.7567148208618164e-06,
+          "other_velocities": 0.008784450590610504
+        },
+        {
+          "step": 8601,
+          "target": 2.384185791015625e-07,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 1.1675525456666946e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.5711487978696823e-06,
+          "other_velocities": 0.0020633339881896973
+        },
+        {
+          "step": 8602,
+          "target": 2.384185791015625e-07,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 2.411380410194397e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 3.127381205558777e-06,
+          "other_velocities": 0.0028410106897354126
+        },
+        {
+          "step": 8603,
+          "target": 2.384185791015625e-07,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 1.7494021449238062e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.4829059839248657e-06,
+          "other_velocities": 0.007308933883905411
+        },
+        {
+          "step": 8604,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 7.152557373046875e-07,
+          "qvel": 1.1878844816237688e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 2.168118953704834e-06,
+          "other_velocities": 0.002343893051147461
+        },
+        {
+          "step": 8605,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 4.76837158203125e-07,
+          "qvel": 2.5274261133745313e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 4.120171070098877e-06,
+          "other_velocities": 0.008968189358711243
+        },
+        {
+          "step": 8606,
+          "target": 0.0,
+          "jaw_target": 0.0,
+          "qpos": 4.76837158203125e-07,
+          "qvel": 1.5434794477187097e-05,
+          "blue_pose": 0.0,
+          "blue_velocity": 0.0,
+          "other_poses": 1.255422830581665e-06,
+          "other_velocities": 0.0022914353758096695
+        }
+      ]
+    }
+  },
+  "c_vs_d": {
+    "first": {
+      "target": {
+        "step": 8500,
+        "target": 2.950429916381836e-06,
+        "jaw_target": 0.0,
+        "qpos": 4.291534423828125e-06,
+        "qvel": 0.0002461010590195656,
+        "blue_pose": 5.17629086971283e-06,
+        "blue_velocity": 0.016847312450408936,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      "jaw_target": null,
+      "qpos": {
+        "step": 8496,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.980232238769531e-07,
+        "qvel": 2.5981105864048004e-05,
+        "blue_pose": 1.1604279279708862e-06,
+        "blue_velocity": 0.0020184963941574097,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      "qvel": {
+        "step": 8496,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.980232238769531e-07,
+        "qvel": 2.5981105864048004e-05,
+        "blue_pose": 1.1604279279708862e-06,
+        "blue_velocity": 0.0020184963941574097,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      "blue_pose": {
+        "step": 8496,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.980232238769531e-07,
+        "qvel": 2.5981105864048004e-05,
+        "blue_pose": 1.1604279279708862e-06,
+        "blue_velocity": 0.0020184963941574097,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      "blue_velocity": {
+        "step": 8496,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.980232238769531e-07,
+        "qvel": 2.5981105864048004e-05,
+        "blue_pose": 1.1604279279708862e-06,
+        "blue_velocity": 0.0020184963941574097,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      "other_poses": null,
+      "other_velocities": null
+    },
+    "by_step": [
+      {
+        "step": 8494,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 0.0,
+        "qvel": 0.0,
+        "blue_pose": 0.0,
+        "blue_velocity": 0.0,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8495,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 0.0,
+        "qvel": 0.0,
+        "blue_pose": 0.0,
+        "blue_velocity": 0.0,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8496,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.980232238769531e-07,
+        "qvel": 2.5981105864048004e-05,
+        "blue_pose": 1.1604279279708862e-06,
+        "blue_velocity": 0.0020184963941574097,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8497,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 1.7881393432617188e-07,
+        "qvel": 2.6044086553156376e-05,
+        "blue_pose": 6.649643182754517e-06,
+        "blue_velocity": 0.006044149398803711,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8498,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 8.940696716308594e-07,
+        "qvel": 5.773059092462063e-05,
+        "blue_pose": 3.0817463994026184e-05,
+        "blue_velocity": 0.013834953308105469,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8499,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 2.086162567138672e-06,
+        "qvel": 0.000133414170704782,
+        "blue_pose": 2.371799200773239e-05,
+        "blue_velocity": 0.004513949155807495,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8500,
+        "target": 2.950429916381836e-06,
+        "jaw_target": 0.0,
+        "qpos": 4.291534423828125e-06,
+        "qvel": 0.0002461010590195656,
+        "blue_pose": 5.17629086971283e-06,
+        "blue_velocity": 0.016847312450408936,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8501,
+        "target": 9.968876838684082e-06,
+        "jaw_target": 0.0,
+        "qpos": 7.62939453125e-06,
+        "qvel": 0.0004087337292730808,
+        "blue_pose": 9.043142199516296e-06,
+        "blue_velocity": 0.011721551418304443,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8502,
+        "target": 1.7017126083374023e-05,
+        "jaw_target": 0.0,
+        "qpos": 1.2218952178955078e-05,
+        "qvel": 0.0006233388558030128,
+        "blue_pose": 1.1992116924375296e-05,
+        "blue_velocity": 0.00971078872680664,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8503,
+        "target": 2.403557300567627e-05,
+        "jaw_target": 0.0,
+        "qpos": 1.7762184143066406e-05,
+        "qvel": 0.0008905939757823944,
+        "blue_pose": 5.433894693851471e-05,
+        "blue_velocity": 0.005620062351226807,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8504,
+        "target": 3.656744956970215e-05,
+        "jaw_target": 0.0,
+        "qpos": 2.4139881134033203e-05,
+        "qvel": 0.0011550821363925934,
+        "blue_pose": 4.115607589483261e-05,
+        "blue_velocity": 0.005757391452789307,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8505,
+        "target": 5.015730857849121e-05,
+        "jaw_target": 0.0,
+        "qpos": 3.141164779663086e-05,
+        "qvel": 0.001398598775267601,
+        "blue_pose": 7.538497447967529e-05,
+        "blue_velocity": 0.026094257831573486,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8506,
+        "target": 6.371736526489258e-05,
+        "jaw_target": 0.0,
+        "qpos": 3.93986701965332e-05,
+        "qvel": 0.0015419102273881435,
+        "blue_pose": 0.00010814238339662552,
+        "blue_velocity": 0.0038278475403785706,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8507,
+        "target": 7.869303226470947e-05,
+        "jaw_target": 0.0,
+        "qpos": 4.8160552978515625e-05,
+        "qvel": 0.002215348184108734,
+        "blue_pose": 0.00020550936460494995,
+        "blue_velocity": 0.0221063494682312,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8508,
+        "target": 9.7617506980896e-05,
+        "jaw_target": 0.0,
+        "qpos": 5.739927291870117e-05,
+        "qvel": 0.0028039738535881042,
+        "blue_pose": 0.00025156885385513306,
+        "blue_velocity": 0.026092052459716797,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8509,
+        "target": 0.00011655688285827637,
+        "jaw_target": 0.0,
+        "qpos": 6.711483001708984e-05,
+        "qvel": 0.0033668987452983856,
+        "blue_pose": 0.0003417115658521652,
+        "blue_velocity": 0.02429300546646118,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8510,
+        "target": 0.00013549625873565674,
+        "jaw_target": 0.0,
+        "qpos": 7.736682891845703e-05,
+        "qvel": 0.0038826987147331238,
+        "blue_pose": 0.00038704462349414825,
+        "blue_velocity": 0.019078373908996582,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8511,
+        "target": 0.00015720725059509277,
+        "jaw_target": 0.0,
+        "qpos": 8.779764175415039e-05,
+        "qvel": 0.004347320646047592,
+        "blue_pose": 0.0004765484482049942,
+        "blue_velocity": 0.018833458423614502,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8512,
+        "target": 0.0001802295446395874,
+        "jaw_target": 0.0,
+        "qpos": 0.00010623037815093994,
+        "qvel": 0.004767298698425293,
+        "blue_pose": 0.0005087759345769882,
+        "blue_velocity": 0.009774446487426758,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8513,
+        "target": 0.00020326673984527588,
+        "jaw_target": 0.0,
+        "qpos": 0.00012692809104919434,
+        "qvel": 0.005141131579875946,
+        "blue_pose": 0.0005378220230340958,
+        "blue_velocity": 0.020525455474853516,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8514,
+        "target": 0.00022658705711364746,
+        "jaw_target": 0.0,
+        "qpos": 0.00014923512935638428,
+        "qvel": 0.00548902153968811,
+        "blue_pose": 0.0005834177136421204,
+        "blue_velocity": 0.012280464172363281,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8515,
+        "target": 0.00025269389152526855,
+        "jaw_target": 0.0,
+        "qpos": 0.0001728832721710205,
+        "qvel": 0.005785129964351654,
+        "blue_pose": 0.0005905181169509888,
+        "blue_velocity": 0.0037858188152313232,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8516,
+        "target": 0.0002787858247756958,
+        "jaw_target": 0.0,
+        "qpos": 0.00019758939743041992,
+        "qvel": 0.006056539714336395,
+        "blue_pose": 0.0005508884787559509,
+        "blue_velocity": 0.010386176407337189,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8517,
+        "target": 0.00030490756034851074,
+        "jaw_target": 0.0,
+        "qpos": 0.00022333860397338867,
+        "qvel": 0.006327420473098755,
+        "blue_pose": 0.0005278009921312332,
+        "blue_velocity": 0.019309401512145996,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8518,
+        "target": 0.0003319382667541504,
+        "jaw_target": 0.0,
+        "qpos": 0.00024987757205963135,
+        "qvel": 0.006566569209098816,
+        "blue_pose": 0.00045021437108516693,
+        "blue_velocity": 0.02124786376953125,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8519,
+        "target": 0.00035984814167022705,
+        "jaw_target": 0.0,
+        "qpos": 0.00027711689472198486,
+        "qvel": 0.006770297884941101,
+        "blue_pose": 0.000455537810921669,
+        "blue_velocity": 0.012088775634765625,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8520,
+        "target": 0.0003877580165863037,
+        "jaw_target": 0.0,
+        "qpos": 0.0003050267696380615,
+        "qvel": 0.006965890526771545,
+        "blue_pose": 0.0004748981446027756,
+        "blue_velocity": 0.009603619575500488,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8521,
+        "target": 0.0004156529903411865,
+        "jaw_target": 0.0,
+        "qpos": 0.0003335624933242798,
+        "qvel": 0.007140427827835083,
+        "blue_pose": 0.0005511865019798279,
+        "blue_velocity": 0.01979660987854004,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8522,
+        "target": 0.00044389069080352783,
+        "jaw_target": 0.0,
+        "qpos": 0.000362589955329895,
+        "qvel": 0.007272645831108093,
+        "blue_pose": 0.0006134789437055588,
+        "blue_velocity": 0.01607537269592285,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8523,
+        "target": 0.000472143292427063,
+        "jaw_target": 0.0,
+        "qpos": 0.000392034649848938,
+        "qvel": 0.007385134696960449,
+        "blue_pose": 0.0006855614483356476,
+        "blue_velocity": 0.014659464359283447,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8524,
+        "target": 0.0005003809928894043,
+        "jaw_target": 0.0,
+        "qpos": 0.000421866774559021,
+        "qvel": 0.007473647594451904,
+        "blue_pose": 0.0007191132754087448,
+        "blue_velocity": 0.008313536643981934,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8525,
+        "target": 0.0005283504724502563,
+        "jaw_target": 0.0,
+        "qpos": 0.0004520118236541748,
+        "qvel": 0.0075388699769973755,
+        "blue_pose": 0.0007477626204490662,
+        "blue_velocity": 0.00469592958688736,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8526,
+        "target": 0.0005557090044021606,
+        "jaw_target": 0.0,
+        "qpos": 0.0004823654890060425,
+        "qvel": 0.007580816745758057,
+        "blue_pose": 0.000734889879822731,
+        "blue_velocity": 0.008172422647476196,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8527,
+        "target": 0.0005830973386764526,
+        "jaw_target": 0.0,
+        "qpos": 0.0005128681659698486,
+        "qvel": 0.007608577609062195,
+        "blue_pose": 0.0007204227149486542,
+        "blue_velocity": 0.009337805211544037,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8528,
+        "target": 0.0006104856729507446,
+        "jaw_target": 0.0,
+        "qpos": 0.0005433559417724609,
+        "qvel": 0.007606804370880127,
+        "blue_pose": 0.0007037445902824402,
+        "blue_velocity": 0.008094236254692078,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8529,
+        "target": 0.0006365031003952026,
+        "jaw_target": 0.0,
+        "qpos": 0.0005738288164138794,
+        "qvel": 0.0075851380825042725,
+        "blue_pose": 0.0007445216178894043,
+        "blue_velocity": 0.005161583423614502,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8530,
+        "target": 0.0006621479988098145,
+        "jaw_target": 0.0,
+        "qpos": 0.0006041824817657471,
+        "qvel": 0.007494837045669556,
+        "blue_pose": 0.0008193701505661011,
+        "blue_velocity": 0.03784918785095215,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8531,
+        "target": 0.0006877779960632324,
+        "jaw_target": 0.0,
+        "qpos": 0.000634506344795227,
+        "qvel": 0.0075064003467559814,
+        "blue_pose": 0.000905260443687439,
+        "blue_velocity": 0.026622772216796875,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8532,
+        "target": 0.0007128417491912842,
+        "jaw_target": 0.0,
+        "qpos": 0.0006645321846008301,
+        "qvel": 0.007360711693763733,
+        "blue_pose": 0.001046057790517807,
+        "blue_velocity": 0.063545823097229,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8533,
+        "target": 0.0007355362176895142,
+        "jaw_target": 0.0,
+        "qpos": 0.0006942152976989746,
+        "qvel": 0.007263615727424622,
+        "blue_pose": 0.0011479593813419342,
+        "blue_velocity": 0.02998083084821701,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8534,
+        "target": 0.0007582008838653564,
+        "jaw_target": 0.0,
+        "qpos": 0.0007233768701553345,
+        "qvel": 0.007090821862220764,
+        "blue_pose": 0.0011554732918739319,
+        "blue_velocity": 0.10278265178203583,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8535,
+        "target": 0.0007809102535247803,
+        "jaw_target": 0.0,
+        "qpos": 0.0007519274950027466,
+        "qvel": 0.006918266415596008,
+        "blue_pose": 0.0012661553919315338,
+        "blue_velocity": 0.05341655761003494,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8536,
+        "target": 0.0008012950420379639,
+        "jaw_target": 0.0,
+        "qpos": 0.0007796734571456909,
+        "qvel": 0.00677827000617981,
+        "blue_pose": 0.0013995803892612457,
+        "blue_velocity": 0.11037647724151611,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8537,
+        "target": 0.0008202642202377319,
+        "jaw_target": 0.0,
+        "qpos": 0.0008065551519393921,
+        "qvel": 0.006518259644508362,
+        "blue_pose": 0.00096849724650383,
+        "blue_velocity": 0.1468225121498108,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8538,
+        "target": 0.0008392482995986938,
+        "jaw_target": 0.0,
+        "qpos": 0.000832289457321167,
+        "qvel": 0.006146430969238281,
+        "blue_pose": 0.0013053826987743378,
+        "blue_velocity": 0.01580345630645752,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8539,
+        "target": 0.0008580535650253296,
+        "jaw_target": 0.0,
+        "qpos": 0.0008568465709686279,
+        "qvel": 0.005793333053588867,
+        "blue_pose": 0.0011805258691310883,
+        "blue_velocity": 0.1059216856956482,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8540,
+        "target": 0.0008720308542251587,
+        "jaw_target": 0.0,
+        "qpos": 0.0008803755044937134,
+        "qvel": 0.005481794476509094,
+        "blue_pose": 0.0013864785432815552,
+        "blue_velocity": 0.11956071853637695,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8541,
+        "target": 0.0008859932422637939,
+        "jaw_target": 0.0,
+        "qpos": 0.000902518630027771,
+        "qvel": 0.005163520574569702,
+        "blue_pose": 0.0012515559792518616,
+        "blue_velocity": 0.15905645489692688,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8542,
+        "target": 0.000899970531463623,
+        "jaw_target": 0.0,
+        "qpos": 0.0009232610464096069,
+        "qvel": 0.0048735737800598145,
+        "blue_pose": 0.001368798315525055,
+        "blue_velocity": 0.11916923522949219,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8543,
+        "target": 0.0009115636348724365,
+        "jaw_target": 0.0,
+        "qpos": 0.0009424835443496704,
+        "qvel": 0.00453716516494751,
+        "blue_pose": 0.0013227388262748718,
+        "blue_velocity": 0.15615004301071167,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8544,
+        "target": 0.0009202659130096436,
+        "jaw_target": 0.0,
+        "qpos": 0.0009599477052688599,
+        "qvel": 0.0040635764598846436,
+        "blue_pose": 0.0013829581439495087,
+        "blue_velocity": 0.14043766260147095,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8545,
+        "target": 0.0009289979934692383,
+        "jaw_target": 0.0,
+        "qpos": 0.0009759813547134399,
+        "qvel": 0.003790527582168579,
+        "blue_pose": 0.0013735331594944,
+        "blue_velocity": 0.16326525807380676,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8546,
+        "target": 0.0009377002716064453,
+        "jaw_target": 0.0,
+        "qpos": 0.0009908676147460938,
+        "qvel": 0.003522425889968872,
+        "blue_pose": 0.0013144463300704956,
+        "blue_velocity": 0.04320943355560303,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8547,
+        "target": 0.0009410828351974487,
+        "jaw_target": 0.0,
+        "qpos": 0.001004248857498169,
+        "qvel": 0.0031002461910247803,
+        "blue_pose": 0.0014256089925765991,
+        "blue_velocity": 0.06868496537208557,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8548,
+        "target": 0.0009436458349227905,
+        "jaw_target": 0.0,
+        "qpos": 0.001015782356262207,
+        "qvel": 0.0026187896728515625,
+        "blue_pose": 0.00137285515666008,
+        "blue_velocity": 0.03640395402908325,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8549,
+        "target": 0.00094623863697052,
+        "jaw_target": 0.0,
+        "qpos": 0.0010255128145217896,
+        "qvel": 0.0021693408489227295,
+        "blue_pose": 0.0015077516436576843,
+        "blue_velocity": 0.00897929072380066,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8550,
+        "target": 0.000947117805480957,
+        "jaw_target": 0.0,
+        "qpos": 0.0010334104299545288,
+        "qvel": 0.0017719566822052002,
+        "blue_pose": 0.0013350285589694977,
+        "blue_velocity": 0.02921205759048462,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8551,
+        "target": 0.0009439438581466675,
+        "jaw_target": 0.0,
+        "qpos": 0.001039460301399231,
+        "qvel": 0.0012423992156982422,
+        "blue_pose": 0.001542557030916214,
+        "blue_velocity": 0.0151558518409729,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8552,
+        "target": 0.0009407252073287964,
+        "jaw_target": 0.0,
+        "qpos": 0.0010436177253723145,
+        "qvel": 0.001547783613204956,
+        "blue_pose": 0.0014194436371326447,
+        "blue_velocity": 0.05977144092321396,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8553,
+        "target": 0.000937536358833313,
+        "jaw_target": 0.0,
+        "qpos": 0.0010458976030349731,
+        "qvel": 0.0019383877515792847,
+        "blue_pose": 0.0014064908027648926,
+        "blue_velocity": 0.02180272340774536,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8554,
+        "target": 0.0009299665689468384,
+        "jaw_target": 0.0,
+        "qpos": 0.00104619562625885,
+        "qvel": 0.002349644899368286,
+        "blue_pose": 0.0015349239110946655,
+        "blue_velocity": 0.010746240615844727,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8555,
+        "target": 0.0009206384420394897,
+        "jaw_target": 0.0,
+        "qpos": 0.001044437289237976,
+        "qvel": 0.0027574747800827026,
+        "blue_pose": 0.0017930828034877777,
+        "blue_velocity": 0.057978928089141846,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8556,
+        "target": 0.0009113103151321411,
+        "jaw_target": 0.0,
+        "qpos": 0.0010405033826828003,
+        "qvel": 0.0031526535749435425,
+        "blue_pose": 0.002066574990749359,
+        "blue_velocity": 0.11371207237243652,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8557,
+        "target": 0.0009012669324874878,
+        "jaw_target": 0.0,
+        "qpos": 0.0010345280170440674,
+        "qvel": 0.0035583972930908203,
+        "blue_pose": 0.0024520866572856903,
+        "blue_velocity": 0.11459380388259888,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8558,
+        "target": 0.000886380672454834,
+        "jaw_target": 0.0,
+        "qpos": 0.0010266304016113281,
+        "qvel": 0.0039113909006118774,
+        "blue_pose": 0.002805318683385849,
+        "blue_velocity": 0.10598623752593994,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8559,
+        "target": 0.0008714944124221802,
+        "jaw_target": 0.0,
+        "qpos": 0.001016855239868164,
+        "qvel": 0.0042684078216552734,
+        "blue_pose": 0.0030181072652339935,
+        "blue_velocity": 0.06447654962539673,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8560,
+        "target": 0.0008566081523895264,
+        "jaw_target": 0.0,
+        "qpos": 0.0010053366422653198,
+        "qvel": 0.004569694399833679,
+        "blue_pose": 0.003199119120836258,
+        "blue_velocity": 0.06089496612548828,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8561,
+        "target": 0.0008389949798583984,
+        "jaw_target": 0.0,
+        "qpos": 0.000992119312286377,
+        "qvel": 0.0048330724239349365,
+        "blue_pose": 0.0033035017549991608,
+        "blue_velocity": 0.04835599660873413,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8562,
+        "target": 0.0008191615343093872,
+        "jaw_target": 0.0,
+        "qpos": 0.0009773075580596924,
+        "qvel": 0.004979923367500305,
+        "blue_pose": 0.0035241469740867615,
+        "blue_velocity": 0.05780327320098877,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8563,
+        "target": 0.0007993131875991821,
+        "jaw_target": 0.0,
+        "qpos": 0.0009609311819076538,
+        "qvel": 0.005125820636749268,
+        "blue_pose": 0.0036528483033180237,
+        "blue_velocity": 0.050003886222839355,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8564,
+        "target": 0.000779464840888977,
+        "jaw_target": 0.0,
+        "qpos": 0.0009430646896362305,
+        "qvel": 0.0052220821380615234,
+        "blue_pose": 0.0038759075105190277,
+        "blue_velocity": 0.0523223876953125,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8565,
+        "target": 0.0007565319538116455,
+        "jaw_target": 0.0,
+        "qpos": 0.0009238272905349731,
+        "qvel": 0.005227044224739075,
+        "blue_pose": 0.0039336197078228,
+        "blue_velocity": 0.03873723745346069,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8566,
+        "target": 0.0007335096597671509,
+        "jaw_target": 0.0,
+        "qpos": 0.0009032934904098511,
+        "qvel": 0.005165413022041321,
+        "blue_pose": 0.004135314375162125,
+        "blue_velocity": 0.05949711799621582,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8567,
+        "target": 0.0007104724645614624,
+        "jaw_target": 0.0,
+        "qpos": 0.0008815526962280273,
+        "qvel": 0.005457192659378052,
+        "blue_pose": 0.004260994493961334,
+        "blue_velocity": 0.044253528118133545,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8568,
+        "target": 0.0006865859031677246,
+        "jaw_target": 0.0,
+        "qpos": 0.0008586645126342773,
+        "qvel": 0.005723416805267334,
+        "blue_pose": 0.004442993551492691,
+        "blue_velocity": 0.04875105619430542,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8569,
+        "target": 0.0006613284349441528,
+        "jaw_target": 0.0,
+        "qpos": 0.0008347779512405396,
+        "qvel": 0.006024807691574097,
+        "blue_pose": 0.004541818052530289,
+        "blue_velocity": 0.030071675777435303,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8570,
+        "target": 0.0006360858678817749,
+        "jaw_target": 0.0,
+        "qpos": 0.000809982419013977,
+        "qvel": 0.00625157356262207,
+        "blue_pose": 0.004641782492399216,
+        "blue_velocity": 0.04050111770629883,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8571,
+        "target": 0.000610843300819397,
+        "jaw_target": 0.0,
+        "qpos": 0.0007843226194381714,
+        "qvel": 0.006470859050750732,
+        "blue_pose": 0.004765830934047699,
+        "blue_velocity": 0.030173420906066895,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8572,
+        "target": 0.0005843490362167358,
+        "jaw_target": 0.0,
+        "qpos": 0.0007578432559967041,
+        "qvel": 0.0066684335470199585,
+        "blue_pose": 0.004864513874053955,
+        "blue_velocity": 0.03546476364135742,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8573,
+        "target": 0.0005575865507125854,
+        "jaw_target": 0.0,
+        "qpos": 0.000730559229850769,
+        "qvel": 0.0068473219871521,
+        "blue_pose": 0.004975266754627228,
+        "blue_velocity": 0.03882342576980591,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8574,
+        "target": 0.0005308240652084351,
+        "jaw_target": 0.0,
+        "qpos": 0.0007025748491287231,
+        "qvel": 0.0070185065269470215,
+        "blue_pose": 0.0051304735243320465,
+        "blue_velocity": 0.04149717092514038,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8575,
+        "target": 0.0005037486553192139,
+        "jaw_target": 0.0,
+        "qpos": 0.000673830509185791,
+        "qvel": 0.007177576422691345,
+        "blue_pose": 0.005225066095590591,
+        "blue_velocity": 0.04003739356994629,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8576,
+        "target": 0.0004757046699523926,
+        "jaw_target": 0.0,
+        "qpos": 0.0006443709135055542,
+        "qvel": 0.0074868351221084595,
+        "blue_pose": 0.005391404032707214,
+        "blue_velocity": 0.04496091604232788,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8577,
+        "target": 0.000447690486907959,
+        "jaw_target": 0.0,
+        "qpos": 0.0006141066551208496,
+        "qvel": 0.007789686322212219,
+        "blue_pose": 0.005506888031959534,
+        "blue_velocity": 0.04683351516723633,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8578,
+        "target": 0.0004196465015411377,
+        "jaw_target": 0.0,
+        "qpos": 0.0005831718444824219,
+        "qvel": 0.007855713367462158,
+        "blue_pose": 0.005704529583454132,
+        "blue_velocity": 0.048846662044525146,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8579,
+        "target": 0.0003914386034011841,
+        "jaw_target": 0.0,
+        "qpos": 0.000551760196685791,
+        "qvel": 0.007876142859458923,
+        "blue_pose": 0.005782734602689743,
+        "blue_velocity": 0.05171096324920654,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8580,
+        "target": 0.00036312639713287354,
+        "jaw_target": 0.0,
+        "qpos": 0.0005200952291488647,
+        "qvel": 0.007876619696617126,
+        "blue_pose": 0.006033170968294144,
+        "blue_velocity": 0.060496985912323,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8581,
+        "target": 0.0003348439931869507,
+        "jaw_target": 0.0,
+        "qpos": 0.00048847496509552,
+        "qvel": 0.007920816540718079,
+        "blue_pose": 0.006163746118545532,
+        "blue_velocity": 0.045197248458862305,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8582,
+        "target": 0.0003066509962081909,
+        "jaw_target": 0.0,
+        "qpos": 0.00045661628246307373,
+        "qvel": 0.00793825089931488,
+        "blue_pose": 0.00637238472700119,
+        "blue_velocity": 0.05575382709503174,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8583,
+        "target": 0.0002798736095428467,
+        "jaw_target": 0.0,
+        "qpos": 0.00042501091957092285,
+        "qvel": 0.007848381996154785,
+        "blue_pose": 0.006556380540132523,
+        "blue_velocity": 0.05363047122955322,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8584,
+        "target": 0.0002531111240386963,
+        "jaw_target": 0.0,
+        "qpos": 0.00039374828338623047,
+        "qvel": 0.007759034633636475,
+        "blue_pose": 0.006783284246921539,
+        "blue_velocity": 0.058362603187561035,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8585,
+        "target": 0.0002263486385345459,
+        "jaw_target": 0.0,
+        "qpos": 0.00036281347274780273,
+        "qvel": 0.007660195231437683,
+        "blue_pose": 0.006960257887840271,
+        "blue_velocity": 0.04970407485961914,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8586,
+        "target": 0.00020143389701843262,
+        "jaw_target": 0.0,
+        "qpos": 0.0003323405981063843,
+        "qvel": 0.007503315806388855,
+        "blue_pose": 0.007165063172578812,
+        "blue_velocity": 0.05979400873184204,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8587,
+        "target": 0.00017847120761871338,
+        "jaw_target": 0.0,
+        "qpos": 0.00030243396759033203,
+        "qvel": 0.007344752550125122,
+        "blue_pose": 0.007353793829679489,
+        "blue_velocity": 0.06354153156280518,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8588,
+        "target": 0.00015550851821899414,
+        "jaw_target": 0.0,
+        "qpos": 0.00027327239513397217,
+        "qvel": 0.007155463099479675,
+        "blue_pose": 0.007607966661453247,
+        "blue_velocity": 0.06988221406936646,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8589,
+        "target": 0.0001325458288192749,
+        "jaw_target": 0.0,
+        "qpos": 0.0002449303865432739,
+        "qvel": 0.006955236196517944,
+        "blue_pose": 0.007758274674415588,
+        "blue_velocity": 0.06208908557891846,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8590,
+        "target": 0.00011424720287322998,
+        "jaw_target": 0.0,
+        "qpos": 0.0002174973487854004,
+        "qvel": 0.006719328463077545,
+        "blue_pose": 0.00801396369934082,
+        "blue_velocity": 0.07163327932357788,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8591,
+        "target": 9.644031524658203e-05,
+        "jaw_target": 0.0,
+        "qpos": 0.00019106268882751465,
+        "qvel": 0.0064630210399627686,
+        "blue_pose": 0.008207455277442932,
+        "blue_velocity": 0.060144662857055664,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8592,
+        "target": 7.864832878112793e-05,
+        "jaw_target": 0.0,
+        "qpos": 0.00016573071479797363,
+        "qvel": 0.00618685781955719,
+        "blue_pose": 0.008463464677333832,
+        "blue_velocity": 0.07164424657821655,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8593,
+        "target": 6.26295804977417e-05,
+        "jaw_target": 0.0,
+        "qpos": 0.00014160573482513428,
+        "qvel": 0.005905061960220337,
+        "blue_pose": 0.008645549416542053,
+        "blue_velocity": 0.06990718841552734,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8594,
+        "target": 5.0321221351623535e-05,
+        "jaw_target": 0.0,
+        "qpos": 0.00011879205703735352,
+        "qvel": 0.005656428635120392,
+        "blue_pose": 0.00895800068974495,
+        "blue_velocity": 0.08798813819885254,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8595,
+        "target": 3.802776336669922e-05,
+        "jaw_target": 0.0,
+        "qpos": 9.752810001373291e-05,
+        "qvel": 0.005294695496559143,
+        "blue_pose": 0.00905684009194374,
+        "blue_velocity": 0.036002278327941895,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8596,
+        "target": 2.5704503059387207e-05,
+        "jaw_target": 0.0,
+        "qpos": 7.855892181396484e-05,
+        "qvel": 0.00494617223739624,
+        "blue_pose": 0.009359980002045631,
+        "blue_velocity": 0.0798531174659729,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8597,
+        "target": 1.7881393432617188e-05,
+        "jaw_target": 0.0,
+        "qpos": 7.18832015991211e-05,
+        "qvel": 0.004524026066064835,
+        "blue_pose": 0.009373471140861511,
+        "blue_velocity": 0.022782787680625916,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8598,
+        "target": 1.1578202247619629e-05,
+        "jaw_target": 0.0,
+        "qpos": 6.604194641113281e-05,
+        "qvel": 0.0041053444147109985,
+        "blue_pose": 0.009271597489714622,
+        "blue_velocity": 0.19521326571702957,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8599,
+        "target": 5.289912223815918e-06,
+        "jaw_target": 0.0,
+        "qpos": 6.103515625e-05,
+        "qvel": 0.0037429891526699066,
+        "blue_pose": 0.011208221316337585,
+        "blue_velocity": 0.16721636056900024,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8600,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 5.710124969482422e-05,
+        "qvel": 0.003019805997610092,
+        "blue_pose": 0.012549584731459618,
+        "blue_velocity": 0.9407128095626831,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8601,
+        "target": 0.0,
+        "jaw_target": 0.0,
+        "qpos": 5.352497100830078e-05,
+        "qvel": 0.0030208490788936615,
+        "blue_pose": 0.014702016487717628,
+        "blue_velocity": 0.5002963095903397,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      },
+      {
+        "step": 8602,
+        "target": 0.0018362998962402344,
+        "jaw_target": 0.0,
+        "qpos": 5.048513412475586e-05,
+        "qvel": 0.0027874032966792583,
+        "blue_pose": 0.0140428077429533,
+        "blue_velocity": 0.8269111514091492,
+        "other_poses": 0.0,
+        "other_velocities": 0.0
+      }
+    ]
+  },
+  "plans": {
+    "left_input": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        7
+      ]
+    },
+    "left_position": {
+      "first": [
+        4,
+        0
+      ],
+      "max": 0.000947117805480957,
+      "shape": [
+        111,
+        7
+      ]
+    },
+    "left_velocity": {
+      "first": [
+        0,
+        0
+      ],
+      "max": 0.007490187883377075,
+      "shape": [
+        111,
+        7
+      ]
+    },
+    "right_input": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        7
+      ]
+    },
+    "right_position": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        31,
+        7
+      ]
+    },
+    "right_velocity": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        31,
+        7
+      ]
+    },
+    "third_input": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        7
+      ]
+    },
+    "third_position": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        43,
+        7
+      ]
+    },
+    "third_velocity": {
+      "first": null,
+      "max": 0.0,
+      "shape": [
+        43,
+        7
+      ]
+    }
+  },
+  "threshold_window": {
+    "original": [
+      {
+        "step": 8599,
+        "vz": -0.17078770697116852,
+        "near": false,
+        "actual": false,
+        "sample_step": 8599,
+        "min_sep": 0.0031254682689905167
+      },
+      {
+        "step": 8600,
+        "vz": -0.14168432354927063,
+        "near": false,
+        "actual": false,
+        "sample_step": 8600,
+        "min_sep": 0.0024403128772974014
+      },
+      {
+        "step": 8601,
+        "vz": -0.1304314285516739,
+        "near": false,
+        "actual": false,
+        "sample_step": 8601,
+        "min_sep": 0.0018587838858366013
+      },
+      {
+        "step": 8602,
+        "vz": -0.1076020672917366,
+        "near": false,
+        "actual": false,
+        "sample_step": 8602,
+        "min_sep": 0.0013208519667387009
+      },
+      {
+        "step": 8603,
+        "vz": -0.08499086648225784,
+        "near": true,
+        "actual": false,
+        "sample_step": 8603,
+        "min_sep": 0.0008648112416267395
+      },
+      {
+        "step": 8604,
+        "vz": -0.06559941917657852,
+        "near": true,
+        "actual": false,
+        "sample_step": 8604,
+        "min_sep": 0.0004963353276252747
+      },
+      {
+        "step": 8605,
+        "vz": -0.037068553268909454,
+        "near": true,
+        "actual": true,
+        "sample_step": 8605,
+        "min_sep": 0.0002093389630317688
+      },
+      {
+        "step": 8606,
+        "vz": -0.03734339028596878,
+        "near": true,
+        "actual": true,
+        "sample_step": 8606,
+        "min_sep": -1.4826655387878418e-06
+      }
+    ],
+    "c": [
+      {
+        "step": 8599,
+        "vz": -0.17102397978305817,
+        "near": false,
+        "actual": false,
+        "sample_step": 8599,
+        "min_sep": 0.0028688423335552216
+      },
+      {
+        "step": 8600,
+        "vz": -0.1494503915309906,
+        "near": false,
+        "actual": false,
+        "sample_step": 8600,
+        "min_sep": 0.0021280087530612946
+      },
+      {
+        "step": 8601,
+        "vz": -0.13175174593925476,
+        "near": false,
+        "actual": false,
+        "sample_step": 8601,
+        "min_sep": 0.001527491956949234
+      },
+      {
+        "step": 8602,
+        "vz": -0.10680774599313736,
+        "near": true,
+        "actual": false,
+        "sample_step": 8602,
+        "min_sep": 0.0009278226643800735
+      }
+    ],
+    "d": [
+      {
+        "step": 8599,
+        "vz": -0.17078770697116852,
+        "near": false,
+        "actual": false,
+        "sample_step": 8599,
+        "min_sep": 0.0031254682689905167
+      },
+      {
+        "step": 8600,
+        "vz": -0.14168432354927063,
+        "near": false,
+        "actual": false,
+        "sample_step": 8600,
+        "min_sep": 0.0024403128772974014
+      },
+      {
+        "step": 8601,
+        "vz": -0.1304314285516739,
+        "near": false,
+        "actual": false,
+        "sample_step": 8601,
+        "min_sep": 0.0018587838858366013
+      },
+      {
+        "step": 8602,
+        "vz": -0.1076020672917366,
+        "near": false,
+        "actual": false,
+        "sample_step": 8602,
+        "min_sep": 0.0013208519667387009
+      },
+      {
+        "step": 8603,
+        "vz": -0.08499086648225784,
+        "near": true,
+        "actual": false,
+        "sample_step": 8603,
+        "min_sep": 0.0008648112416267395
+      },
+      {
+        "step": 8604,
+        "vz": -0.06559941917657852,
+        "near": true,
+        "actual": false,
+        "sample_step": 8604,
+        "min_sep": 0.0004963353276252747
+      },
+      {
+        "step": 8605,
+        "vz": -0.037068553268909454,
+        "near": true,
+        "actual": true,
+        "sample_step": 8605,
+        "min_sep": 0.0002093389630317688
+      },
+      {
+        "step": 8606,
+        "vz": -0.03734339028596878,
+        "near": true,
+        "actual": true,
+        "sample_step": 8606,
+        "min_sep": -1.4826655387878418e-06
+      }
+    ]
+  },
+  "historical_and_replay": {
+    "original": {
+      "input_sha": "a70e8811f31ee0394999310eba90f935701c05d725818fdb61b7bd685fe14af8",
+      "steps": 111,
+      "end": 8606,
+      "detail": null,
+      "accepted": true
+    },
+    "a": {
+      "input_sha": null,
+      "steps": 107,
+      "end": 8602,
+      "detail": "Support approach too fast",
+      "accepted": false
+    },
+    "b": {
+      "input_sha": "2d8f3c12770ae088d68daf3e328500000a5d61544b4b9352f86c74b55c02cc2e",
+      "steps": 111,
+      "end": 8606,
+      "detail": null,
+      "accepted": true
+    },
+    "c": {
+      "input_sha": null,
+      "steps": 107,
+      "end": 8602,
+      "detail": "Support approach too fast",
+      "accepted": false
+    },
+    "d": {
+      "input_sha": "fe30c3c6e865dd6d9307fb2b4e2e2061fc5b94a8549c0145a7a4ee6130cfc4cf",
+      "steps": 111,
+      "end": 8606,
+      "detail": null,
+      "accepted": true
+    }
+  },
+  "fixed_input": {
+    "installed": {
+      "path": "/root/robotwin-runtime-20261024/venv/lib/python3.10/site-packages/curobo/wrap/reacher/motion_gen.py",
+      "defaults": {
+        "ik_seed": "1531",
+        "graph_seed": "1531"
+      }
+    },
+    "0": {
+      "left_position": {
+        "shape": [
+          111,
+          7
+        ],
+        "sha256": "437f46276a29bac1dc71af474145fc07e49a3990fc292c6b665637ac7e6452c2"
+      },
+      "left_velocity": {
+        "shape": [
+          111,
+          7
+        ],
+        "sha256": "5bb3f87174bce28c2e9453721cbbb2c2b9e765f41aa1bc0d24a3dc0a1e83948f"
+      },
+      "right_position": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "664b6477feee2d8466a8368a99f5d79bde2ddc2ad14dd3d47845b175b2bf7a5d"
+      },
+      "right_velocity": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "203de1801d55e563f49f84eed28f9c0001d094555f4ece5b0505824c44b6913b"
+      },
+      "third_position": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "680f93cd1e3aa5fa3cf510454ec3252b80b3a574db26e0e19da843b850500dce"
+      },
+      "third_velocity": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "e4db303566f198c248373d93e7a4b16104b412b3bc336491f46033f384862602"
+      }
+    },
+    "1": {
+      "left_position": {
+        "shape": [
+          109,
+          7
+        ],
+        "sha256": "41f02071994a51a4fd399ae6cb2d58a422bc4b75203d25fb922ec1f045cc4f7f"
+      },
+      "left_velocity": {
+        "shape": [
+          109,
+          7
+        ],
+        "sha256": "dd322e6476463431f1cc3c1dadb8a692898381c0decaad8e463bc2b6c555fc8f"
+      },
+      "right_position": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "664b6477feee2d8466a8368a99f5d79bde2ddc2ad14dd3d47845b175b2bf7a5d"
+      },
+      "right_velocity": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "203de1801d55e563f49f84eed28f9c0001d094555f4ece5b0505824c44b6913b"
+      },
+      "third_position": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "680f93cd1e3aa5fa3cf510454ec3252b80b3a574db26e0e19da843b850500dce"
+      },
+      "third_velocity": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "e4db303566f198c248373d93e7a4b16104b412b3bc336491f46033f384862602"
+      }
+    },
+    "2": {
+      "left_position": {
+        "shape": [
+          109,
+          7
+        ],
+        "sha256": "41f02071994a51a4fd399ae6cb2d58a422bc4b75203d25fb922ec1f045cc4f7f"
+      },
+      "left_velocity": {
+        "shape": [
+          109,
+          7
+        ],
+        "sha256": "dd322e6476463431f1cc3c1dadb8a692898381c0decaad8e463bc2b6c555fc8f"
+      },
+      "right_position": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "664b6477feee2d8466a8368a99f5d79bde2ddc2ad14dd3d47845b175b2bf7a5d"
+      },
+      "right_velocity": {
+        "shape": [
+          37,
+          7
+        ],
+        "sha256": "203de1801d55e563f49f84eed28f9c0001d094555f4ece5b0505824c44b6913b"
+      },
+      "third_position": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "680f93cd1e3aa5fa3cf510454ec3252b80b3a574db26e0e19da843b850500dce"
+      },
+      "third_velocity": {
+        "shape": [
+          43,
+          7
+        ],
+        "sha256": "e4db303566f198c248373d93e7a4b16104b412b3bc336491f46033f384862602"
+      }
+    },
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "4",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "torch_threads": 1,
+    "0_vs_1": {
+      "left_position": {
+        "shape_a": [
+          111,
+          7
+        ],
+        "shape_b": [
+          109,
+          7
+        ]
+      },
+      "left_velocity": {
+        "shape_a": [
+          111,
+          7
+        ],
+        "shape_b": [
+          109,
+          7
+        ]
+      },
+      "right_position": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          37,
+          7
+        ]
+      },
+      "right_velocity": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          37,
+          7
+        ]
+      },
+      "third_position": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          43,
+          7
+        ]
+      },
+      "third_velocity": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          43,
+          7
+        ]
+      }
+    },
+    "0_vs_2": {
+      "left_position": {
+        "shape_a": [
+          111,
+          7
+        ],
+        "shape_b": [
+          109,
+          7
+        ]
+      },
+      "left_velocity": {
+        "shape_a": [
+          111,
+          7
+        ],
+        "shape_b": [
+          109,
+          7
+        ]
+      },
+      "right_position": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          37,
+          7
+        ]
+      },
+      "right_velocity": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          37,
+          7
+        ]
+      },
+      "third_position": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          43,
+          7
+        ]
+      },
+      "third_velocity": {
+        "first": null,
+        "max": 0.0,
+        "shape": [
+          43,
+          7
+        ]
+      }
+    }
+  }
+}
