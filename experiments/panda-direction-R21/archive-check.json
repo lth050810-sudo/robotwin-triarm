@@ -1,0 +1,82 @@
+[
+  {
+    "name": "horizontal-1-a",
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "family": "horizontal",
+    "blue_stable_steps": 281,
+    "dx_mm": 14.459849102422595,
+    "dy_mm": -36.90921887755394,
+    "event": 47,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-1-b",
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "family": "horizontal",
+    "blue_stable_steps": 281,
+    "dx_mm": 23.60910060815513,
+    "dy_mm": -37.684738636016846,
+    "event": 47,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-12-a",
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "family": "horizontal",
+    "blue_stable_steps": 281,
+    "dx_mm": 14.407183974981308,
+    "dy_mm": -36.96243092417717,
+    "event": 46,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-12-b",
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "family": "horizontal",
+    "blue_stable_steps": 281,
+    "dx_mm": 23.596113547682762,
+    "dy_mm": -37.750836461782455,
+    "event": 46,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-4-a",
+    "layout": "layout-32794b712f347934753bce44",
+    "family": "horizontal",
+    "blue_stable_steps": 282,
+    "dx_mm": 14.408751740120351,
+    "dy_mm": -36.99382394552231,
+    "event": 47,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-4-b",
+    "layout": "layout-32794b712f347934753bce44",
+    "family": "horizontal",
+    "blue_stable_steps": 282,
+    "dx_mm": 23.546359385363758,
+    "dy_mm": -37.843357771635056,
+    "event": 47,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-7-a",
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "family": "horizontal",
+    "blue_stable_steps": 282,
+    "dx_mm": 14.372340869158506,
+    "dy_mm": -37.043195217847824,
+    "event": 46,
+    "observations": 7
+  },
+  {
+    "name": "horizontal-7-b",
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "family": "horizontal",
+    "blue_stable_steps": 282,
+    "dx_mm": 23.561266716569662,
+    "dy_mm": -37.89443150162697,
+    "event": 46,
+    "observations": 7
+  }
+]
