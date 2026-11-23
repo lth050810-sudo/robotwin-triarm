@@ -1,0 +1,76 @@
+{
+  "single_field_replaced": "members",
+  "recombined_matches_accepted_R17_payload": true,
+  "R17": {
+    "event": 38,
+    "kind": "move_qpos",
+    "members": [
+      true,
+      true,
+      true
+    ],
+    "supports": [
+      "table",
+      null,
+      null
+    ],
+    "accepted": true,
+    "steps": 244,
+    "reason": null,
+    "detail": null
+  },
+  "R19": {
+    "event": 38,
+    "kind": "move_qpos",
+    "members": [
+      true,
+      false,
+      false
+    ],
+    "supports": [
+      "table"
+    ],
+    "accepted": false,
+    "steps": 0,
+    "reason": "Move must identify every held object",
+    "detail": null
+  },
+  "equal_prediction_fields": {
+    "kind": true,
+    "continuous": true,
+    "members": false,
+    "support": true,
+    "copy_pose": true,
+    "copy_grip": true,
+    "duration": true
+  },
+  "reconstructed_holding": [
+    {
+      "arm": "arm_0",
+      "object": "block_0",
+      "support": "table"
+    },
+    {
+      "arm": "arm_1",
+      "object": "block_1"
+    },
+    {
+      "arm": "arm_2",
+      "object": "block_2"
+    }
+  ],
+  "public_contact": {
+    "states": {
+      "arm_0": "HELD",
+      "arm_1": "HELD",
+      "arm_2": "HELD"
+    },
+    "gripper_targets": {
+      "arm_0": 0.5776100791990757,
+      "arm_1": 0.5775710102170706,
+      "arm_2": 0.5776121746748686
+    },
+    "pending": null,
+    "release_adjustment": null
+  }
+}
