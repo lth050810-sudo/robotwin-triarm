@@ -1,0 +1,207 @@
+{
+  "admitted": {
+    "high-0": {
+      "family": "high",
+      "model": "R24",
+      "layout": "layout-e9edc3db09e0a282bd637f08",
+      "seed": 0,
+      "first_model": 33,
+      "cut": 37,
+      "release": 44,
+      "start": {
+        "gap_mm": 23.2475902559236,
+        "xy_mm": 6.107468427483318,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.21269876975571478,
+        "xy_mm": 0.13206782451833574,
+        "state": "HELD"
+      },
+      "stable_steps": 283,
+      "prior_reason": null,
+      "prior_steps": 129,
+      "descent_actor": "teacher",
+      "native_events": 4
+    },
+    "high-7": {
+      "family": "high",
+      "model": "R24",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "seed": 2026111707,
+      "first_model": 39,
+      "cut": 41,
+      "release": 47,
+      "start": {
+        "gap_mm": 6.717976305080864,
+        "xy_mm": 21.056678568298867,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.2139687575981597,
+        "xy_mm": 0.16511284101009405,
+        "state": "HELD"
+      },
+      "stable_steps": 284,
+      "prior_reason": null,
+      "prior_steps": 144,
+      "descent_actor": "teacher",
+      "native_events": 2
+    },
+    "high-12": {
+      "family": "high",
+      "model": "R24",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "seed": 2026111712,
+      "first_model": 40,
+      "cut": 41,
+      "release": 48,
+      "start": {
+        "gap_mm": 19.193790945573717,
+        "xy_mm": 18.9103371296587,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.24738235530097352,
+        "xy_mm": 0.1655452333418364,
+        "state": "HELD"
+      },
+      "stable_steps": 284,
+      "prior_reason": null,
+      "prior_steps": 189,
+      "descent_actor": "teacher",
+      "native_events": 1
+    },
+    "native-1": {
+      "family": "reject",
+      "model": "R24",
+      "layout": "layout-e6b4182604ea5f7d8646f331",
+      "seed": 2026111701,
+      "first_model": 41,
+      "cut": 44,
+      "release": 44,
+      "start": {
+        "gap_mm": 23.725095384870663,
+        "xy_mm": 41.851169932670494,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.0002541849971615662,
+        "xy_mm": 10.79164894462796,
+        "state": "HELD"
+      },
+      "stable_steps": 277,
+      "prior_reason": "Release needs client approach: gap_m=0.023725095384870665",
+      "prior_steps": 0,
+      "descent_actor": "model",
+      "native_events": 3
+    },
+    "native-7": {
+      "family": "reject",
+      "model": "R24",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "seed": 2026111707,
+      "first_model": 39,
+      "cut": 48,
+      "release": 48,
+      "start": {
+        "gap_mm": 35.081936491187626,
+        "xy_mm": 10.247263432408852,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": -0.0011074391659260385,
+        "xy_mm": 8.230015569101349,
+        "state": "HELD"
+      },
+      "stable_steps": 281,
+      "prior_reason": "Release needs client approach: gap_m=0.035081936491187626",
+      "prior_steps": 0,
+      "descent_actor": "model",
+      "native_events": 9
+    },
+    "native-10-archive": {
+      "family": "reject",
+      "model": "R6-control",
+      "layout": "layout-c2e9801aee6cb8f0c1e67942",
+      "seed": 2026111710,
+      "first_model": 117,
+      "cut": 120,
+      "release": 120,
+      "start": {
+        "gap_mm": 20.808571032248423,
+        "xy_mm": 18.427070272947955,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.22273237351333464,
+        "xy_mm": 11.9534080740194,
+        "state": "HELD"
+      },
+      "stable_steps": 282,
+      "prior_reason": "Release needs client approach: gap_m=0.020808571032248424",
+      "prior_steps": 0,
+      "descent_actor": "model",
+      "native_events": 3
+    }
+  },
+  "teacher_descent_auxiliary": {
+    "reject-12-r24": {
+      "family": "reject",
+      "model": "R24",
+      "layout": "layout-711246e2dc8d86fef0811b43",
+      "seed": 2026111712,
+      "first_model": 40,
+      "cut": 42,
+      "release": 43,
+      "start": {
+        "gap_mm": 19.193790945573717,
+        "xy_mm": 18.9103371296587,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.2639397718303682,
+        "xy_mm": 0.8680071492455177,
+        "state": "HELD"
+      },
+      "stable_steps": 282,
+      "prior_reason": "Move must identify every held object",
+      "prior_steps": 0,
+      "descent_actor": "teacher",
+      "native_events": 2
+    },
+    "reject-7-cal": {
+      "family": "reject",
+      "model": "R15",
+      "layout": "layout-29767fe6491772a90d64e0f5",
+      "seed": 2026111707,
+      "first_model": 39,
+      "cut": 42,
+      "release": 43,
+      "start": {
+        "gap_mm": 6.717976305080864,
+        "xy_mm": 21.056678568298867,
+        "state": "HELD"
+      },
+      "end": {
+        "gap_mm": 0.14197019569106573,
+        "xy_mm": 1.0386194329084235,
+        "state": "HELD"
+      },
+      "stable_steps": 281,
+      "prior_reason": "Release needs client approach: gap_m=0.006717976305080864",
+      "prior_steps": 0,
+      "descent_actor": "teacher",
+      "native_events": 3
+    }
+  },
+  "excluded": {
+    "reject-0": "['ValueError: Release requires explicit support']",
+    "reject-0b": "['ValueError: Safety stop']",
+    "high-0b": "['ValueError: Release requires explicit support']",
+    "native-12": "['AssertionError: no eligible takeover before leaving the collection phase']",
+    "native-2": "['ValueError: Safety stop']",
+    "reject-12": "identical supervised trajectory and context: reject-12-r24",
+    "reject-7": "['ValueError: Single descent did not arrive']"
+  }
+}

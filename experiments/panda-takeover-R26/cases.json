@@ -1,0 +1,120 @@
+{
+  "high-0": {
+    "source": "panda-handoff-R11/0-R8",
+    "model": "R24",
+    "seed": 42,
+    "start": 33,
+    "family": "high",
+    "target": 32
+  },
+  "high-7": {
+    "source": "panda-window-R16/train-2026111707-42",
+    "model": "R24",
+    "seed": 42,
+    "start": 39,
+    "family": "high",
+    "target": 8
+  },
+  "high-12": {
+    "source": "panda-window-R16/train-2026111712-42",
+    "model": "R24",
+    "seed": 42,
+    "start": 40,
+    "family": "high",
+    "target": 30
+  },
+  "reject-12": {
+    "source": "panda-window-R16/train-2026111712-42",
+    "model": "R15",
+    "seed": 42,
+    "start": 40,
+    "family": "reject"
+  },
+  "reject-7": {
+    "source": "panda-window-R16/train-2026111707-42",
+    "model": "R15",
+    "seed": 42,
+    "start": 39,
+    "family": "reject"
+  },
+  "reject-0": {
+    "source": "panda-handoff-R11/0-R8",
+    "model": "R24",
+    "seed": 45,
+    "start": 33,
+    "family": "reject"
+  },
+  "reject-0b": {
+    "source": "panda-handoff-R11/0-R8",
+    "model": "R24",
+    "seed": 42,
+    "start": 33,
+    "family": "reject"
+  },
+  "high-0b": {
+    "source": "panda-handoff-R11/0-R8",
+    "model": "R24",
+    "seed": 45,
+    "start": 33,
+    "family": "high",
+    "target": 11
+  },
+  "reject-7-cal": {
+    "source": "panda-window-R16/train-2026111707-42",
+    "model": "R15",
+    "seed": 42,
+    "start": 39,
+    "family": "reject",
+    "bias_mm": -0.72
+  },
+  "reject-12-r24": {
+    "source": "panda-window-R16/train-2026111712-42",
+    "model": "R24",
+    "seed": 42,
+    "start": 40,
+    "family": "reject"
+  },
+  "native-12": {
+    "source": "panda-window-R16/train-2026111712-42",
+    "model": "R24",
+    "seed": 42,
+    "start": 40,
+    "family": "reject",
+    "native_arrival": true
+  },
+  "native-1": {
+    "source": "panda-window-R16/train-2026111701-42",
+    "model": "R24",
+    "seed": 42,
+    "start": 41,
+    "family": "reject",
+    "native_arrival": true
+  },
+  "native-2": {
+    "source": "panda-window-R16/train-2026111702-42",
+    "model": "R24",
+    "seed": 44,
+    "start": 41,
+    "family": "reject",
+    "native_arrival": true
+  },
+  "native-7": {
+    "source": "panda-window-R16/train-2026111707-42",
+    "model": "R24",
+    "seed": 44,
+    "start": 39,
+    "family": "reject",
+    "native_arrival": true
+  },
+  "native-10-archive": {
+    "source": "panda-rank-20261121-R6/r2-control-10",
+    "model": "R6-control",
+    "seed": 42,
+    "start": 117,
+    "arrival": 120,
+    "family": "reject",
+    "native_arrival": true,
+    "checkpoint": "6cc681f33cd8150631b68831cbea10e121cf189aa123e6a0faa375b7e93ff807",
+    "selector": "7a0e48447a75850dea2af4b074090eca17b88294c00ed85d5d52ceb1a3ca6981"
+  }
+}
