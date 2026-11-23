@@ -1,0 +1,4 @@
+6fe2abc2a97a59177e334cf7db434e40cfe0c287609d3f91dde635d506f6199b  ../panda-takeover-R26/trained.pt
+8df0f3110f51748e26d3ce1db2e698068d498d86a85fd5db587e15128fcf3ba0  ../panda-adjacent-R28/pairs.json
+49a9bf9bdda9eec3d8aacab1270997b010846b0c88f44ed1d723675abd84bc0b  ../panda-depth-pilot-R30/metrics.json
+9dc0b73fe9e8df2724e7804a626aca7ab1e623e1fb9f1a4cfe24593574f814c0  ../panda-depth-pilot-R30/pilot.py

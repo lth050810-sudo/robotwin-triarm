@@ -1,0 +1,30 @@
+../panda-takeover-R26/trained.pt: OK
+../panda-adjacent-R28/pairs.json: OK
+../panda-depth-pilot-R30/metrics.json: OK
+../panda-depth-pilot-R30/pilot.py: OK
+28 Counter({2026111707: 8, 2026111701: 7, 2026111712: 5, 2026111704: 4, 2026111714: 2, 0: 1, 2026111710: 1})
+{'R26': {'early': 12, 'move': 13, 'release': 23, 'pair': 11}, 'XYZ': {'early': 2, 'move': 22, 'release': 26, 'pair': 21}, 'fusion': {'early': 6, 'move': 15, 'release': 24, 'pair': 14}, 'shuffle': {'early': 15, 'move': 11, 'release': 18, 'pair': 7}} {'R26': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'XYZ': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'fusion': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'shuffle': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}} {'pair': True, 'early': True, 'move': True, 'release': True}
+{'R26': {'early': 12, 'move': 13, 'release': 23, 'pair': 11}, 'XYZ': {'early': 2, 'move': 22, 'release': 26, 'pair': 21}, 'fusion': {'early': 6, 'move': 15, 'release': 24, 'pair': 14}, 'shuffle': {'early': 15, 'move': 11, 'release': 18, 'pair': 7}} {'R26': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'XYZ': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'fusion': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}, 'shuffle': {'early': 2, 'move': 1, 'release': 1, 'pair': 0}} {'pair': True, 'early': True, 'move': True, 'release': True}
+results.json: OK
+{
+  "pairs": 28,
+  "attempts": 36,
+  "physical_streaks_checked": 28,
+  "sensor_files": 224,
+  "duplicate_sensor_windows": [],
+  "metrics_verified": true,
+  "holdout_ids": [
+    "layout-1a0caff409d32b132d3d307d",
+    "layout-29767fe6491772a90d64e0f5",
+    "layout-32794b712f347934753bce44",
+    "layout-711246e2dc8d86fef0811b43",
+    "layout-c2e9801aee6cb8f0c1e67942",
+    "layout-e6b4182604ea5f7d8646f331",
+    "layout-e9edc3db09e0a282bd637f08"
+  ]
+}
+28 112415394
+../panda-takeover-R26/trained.pt: OK
+../panda-adjacent-R28/pairs.json: OK
+../panda-depth-pilot-R30/metrics.json: OK
+../panda-depth-pilot-R30/pilot.py: OK

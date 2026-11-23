@@ -1,0 +1,2370 @@
+{
+  "z0": 739.9494857431204,
+  "by_frame": {
+    "0/114": {
+      "roi_points": {
+        "head_camera": 10819,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 369,
+          "median": 0.049753507534148866,
+          "p95": 0.052637851255542496,
+          "maximum": 0.05393922073477597
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "0/115": {
+      "roi_points": {
+        "head_camera": 11267,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 268,
+          "median": 0.0490953951880897,
+          "p95": 0.0516975580364857,
+          "maximum": 0.05309894435066553
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "0/116": {
+      "roi_points": {
+        "head_camera": 10817,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 457,
+          "median": 0.0498341751551834,
+          "p95": 0.05297856729157502,
+          "maximum": 0.05408326662768559
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "0/117": {
+      "roi_points": {
+        "head_camera": 12716,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 41,
+          "median": 0.04978952024492855,
+          "p95": 0.05064340990867322,
+          "maximum": 0.05084578347776869
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "1/40": {
+      "roi_points": {
+        "head_camera": 10977,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 436,
+          "median": 0.05041497129076333,
+          "p95": 0.053451893060781686,
+          "maximum": 0.05479919372749009
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "1/41": {
+      "roi_points": {
+        "head_camera": 11205,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 401,
+          "median": 0.050493235368890055,
+          "p95": 0.05351710231832385,
+          "maximum": 0.0547028555801603
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "1/42": {
+      "roi_points": {
+        "head_camera": 11863,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 417,
+          "median": 0.05307841476002295,
+          "p95": 0.05612437922161462,
+          "maximum": 0.05702490039749364
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "1/43": {
+      "roi_points": {
+        "head_camera": 13099,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 67,
+          "median": 0.05064194549009926,
+          "p95": 0.05143615116336377,
+          "maximum": 0.05181351869350692
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "2/87": {
+      "roi_points": {
+        "head_camera": 10686,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 338,
+          "median": 0.04794546920791731,
+          "p95": 0.050828146828288824,
+          "maximum": 0.05211045060963215
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "2/88": {
+      "roi_points": {
+        "head_camera": 10875,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 456,
+          "median": 0.049874368497796695,
+          "p95": 0.05294542796811186,
+          "maximum": 0.05417278229128897
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "2/89": {
+      "roi_points": {
+        "head_camera": 10834,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 451,
+          "median": 0.049370707492698784,
+          "p95": 0.052402202129883335,
+          "maximum": 0.05369357170644662
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "2/90": {
+      "roi_points": {
+        "head_camera": 12517,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 33,
+          "median": 0.0518317783626685,
+          "p95": 0.05237837658513626,
+          "maximum": 0.052702357354689866
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "3/37": {
+      "roi_points": {
+        "head_camera": 10944,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 469,
+          "median": 0.04973404106351609,
+          "p95": 0.053012109059204705,
+          "maximum": 0.05424587567671324
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "3/38": {
+      "roi_points": {
+        "head_camera": 10859,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 454,
+          "median": 0.04943952543428054,
+          "p95": 0.05246774138616672,
+          "maximum": 0.05373048572647576
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "3/39": {
+      "roi_points": {
+        "head_camera": 10868,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 341,
+          "median": 0.04834185044012429,
+          "p95": 0.05121359597256969,
+          "maximum": 0.052473184901373315
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "3/40": {
+      "roi_points": {
+        "head_camera": 12004,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 36,
+          "median": 0.048463690984362984,
+          "p95": 0.04919809007240872,
+          "maximum": 0.049592276610724184
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "4/144": {
+      "roi_points": {
+        "head_camera": 12517,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 261,
+          "median": 0.04766838058912981,
+          "p95": 0.05008737282912534,
+          "maximum": 0.05116292466448158
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "4/145": {
+      "roi_points": {
+        "head_camera": 11401,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 55,
+          "median": 0.04965329878803004,
+          "p95": 0.05038038668756144,
+          "maximum": 0.050794766620242626
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "4/146": {
+      "roi_points": {
+        "head_camera": 10993,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 119,
+          "median": 0.05002564413189248,
+          "p95": 0.05140564421867566,
+          "maximum": 0.05206323256862788
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "4/147": {
+      "roi_points": {
+        "head_camera": 12573,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 67,
+          "median": 0.04895195442605882,
+          "p95": 0.05104275289243105,
+          "maximum": 0.05179273430030662
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "5/135": {
+      "roi_points": {
+        "head_camera": 9807,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 176,
+          "median": 0.04685802487463775,
+          "p95": 0.04896908583316417,
+          "maximum": 0.05073760454939702
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "5/136": {
+      "roi_points": {
+        "head_camera": 12130,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 243,
+          "median": 0.04889135905762032,
+          "p95": 0.05121904461814779,
+          "maximum": 0.05251613072437067
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "5/137": {
+      "roi_points": {
+        "head_camera": 11886,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 107,
+          "median": 0.050280616361987995,
+          "p95": 0.05152178695056477,
+          "maximum": 0.052009680984781426
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "5/138": {
+      "roi_points": {
+        "head_camera": 12440,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 47,
+          "median": 0.04989700667459829,
+          "p95": 0.05148784073778643,
+          "maximum": 0.05247708226687564
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "6/41": {
+      "roi_points": {
+        "head_camera": 11284,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 137,
+          "median": 0.04938965812391416,
+          "p95": 0.05153686989540347,
+          "maximum": 0.052609360797532645
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "6/42": {
+      "roi_points": {
+        "head_camera": 11333,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 154,
+          "median": 0.0494429211496481,
+          "p95": 0.05186039696279465,
+          "maximum": 0.05273323909500505
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "6/43": {
+      "roi_points": {
+        "head_camera": 12076,
+        "left_camera": 71360,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 92,
+          "median": 0.04979692124538815,
+          "p95": 0.0510993818253894,
+          "maximum": 0.05177044435009748
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "6/44": {
+      "roi_points": {
+        "head_camera": 12630,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 59,
+          "median": 0.04978078785734397,
+          "p95": 0.05194657381389334,
+          "maximum": 0.052651384412115476
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "7/40": {
+      "roi_points": {
+        "head_camera": 11525,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 212,
+          "median": 0.04937895528993863,
+          "p95": 0.051714266388671604,
+          "maximum": 0.05295293961506786
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "7/41": {
+      "roi_points": {
+        "head_camera": 11540,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 160,
+          "median": 0.049837790896845036,
+          "p95": 0.052185266673930635,
+          "maximum": 0.05298202602972424
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "7/42": {
+      "roi_points": {
+        "head_camera": 8708,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 82,
+          "median": 0.04792577459699032,
+          "p95": 0.048884046639622626,
+          "maximum": 0.04924409606883273
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "7/43": {
+      "roi_points": {
+        "head_camera": 12593,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 53,
+          "median": 0.0495470454856104,
+          "p95": 0.052092393400994294,
+          "maximum": 0.05246440469244362
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "8/41": {
+      "roi_points": {
+        "head_camera": 11409,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 220,
+          "median": 0.04984938656409099,
+          "p95": 0.052179582521355884,
+          "maximum": 0.05365328169352779
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "8/42": {
+      "roi_points": {
+        "head_camera": 11400,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 136,
+          "median": 0.05024165512162426,
+          "p95": 0.0520406461086651,
+          "maximum": 0.0535259324487356
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "8/43": {
+      "roi_points": {
+        "head_camera": 9404,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 79,
+          "median": 0.04820262261574726,
+          "p95": 0.04917378081306083,
+          "maximum": 0.04959339257140982
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "8/44": {
+      "roi_points": {
+        "head_camera": 12464,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 63,
+          "median": 0.050036933410979145,
+          "p95": 0.052109337675511826,
+          "maximum": 0.05282863406381466
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "9/40": {
+      "roi_points": {
+        "head_camera": 11432,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 213,
+          "median": 0.04978644691880163,
+          "p95": 0.05195952327695749,
+          "maximum": 0.05370177384600083
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "9/41": {
+      "roi_points": {
+        "head_camera": 11319,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 155,
+          "median": 0.0498077391548577,
+          "p95": 0.05225100544954557,
+          "maximum": 0.05302251214249054
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "9/42": {
+      "roi_points": {
+        "head_camera": 12128,
+        "left_camera": 69583,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 87,
+          "median": 0.04995586944545494,
+          "p95": 0.05139708298699475,
+          "maximum": 0.052120150085727346
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "9/43": {
+      "roi_points": {
+        "head_camera": 12619,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 61,
+          "median": 0.050021693778717236,
+          "p95": 0.05223128963200452,
+          "maximum": 0.05280225374588099
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "10/41": {
+      "roi_points": {
+        "head_camera": 11284,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 137,
+          "median": 0.04938965812391416,
+          "p95": 0.05153686989540347,
+          "maximum": 0.052609360797532645
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "10/42": {
+      "roi_points": {
+        "head_camera": 11515,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 147,
+          "median": 0.049434437995273584,
+          "p95": 0.05092770612196773,
+          "maximum": 0.05268032375477105
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "10/43": {
+      "roi_points": {
+        "head_camera": 11528,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 211,
+          "median": 0.04935488663340948,
+          "p95": 0.051786602933105996,
+          "maximum": 0.05295287097055734
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "10/44": {
+      "roi_points": {
+        "head_camera": 12616,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.04963728198475792,
+          "p95": 0.05066641976884512,
+          "maximum": 0.052173194797717315
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "11/40": {
+      "roi_points": {
+        "head_camera": 11525,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 212,
+          "median": 0.04937895528993863,
+          "p95": 0.051714266388671604,
+          "maximum": 0.05295293961506786
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "11/41": {
+      "roi_points": {
+        "head_camera": 10953,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 146,
+          "median": 0.04891730553538309,
+          "p95": 0.05081452312194301,
+          "maximum": 0.05233779621272561
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "11/42": {
+      "roi_points": {
+        "head_camera": 11424,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 201,
+          "median": 0.04934429082243241,
+          "p95": 0.051768273395566666,
+          "maximum": 0.05294066549186027
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "11/43": {
+      "roi_points": {
+        "head_camera": 12572,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 61,
+          "median": 0.049786307039141775,
+          "p95": 0.05202360625480651,
+          "maximum": 0.05264934445796143
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "12/41": {
+      "roi_points": {
+        "head_camera": 11409,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 220,
+          "median": 0.04984938656409099,
+          "p95": 0.052179582521355884,
+          "maximum": 0.05365328169352779
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "12/42": {
+      "roi_points": {
+        "head_camera": 11840,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 167,
+          "median": 0.05070517483858339,
+          "p95": 0.05267493353862847,
+          "maximum": 0.05409001033660843
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "12/43": {
+      "roi_points": {
+        "head_camera": 11551,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 191,
+          "median": 0.05019474851059158,
+          "p95": 0.0522043718605687,
+          "maximum": 0.05353176604216969
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "12/44": {
+      "roi_points": {
+        "head_camera": 12649,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 64,
+          "median": 0.050297123141177735,
+          "p95": 0.05200736320835801,
+          "maximum": 0.05288727527397441
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "13/40": {
+      "roi_points": {
+        "head_camera": 11432,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 213,
+          "median": 0.04978644691880163,
+          "p95": 0.05195952327695749,
+          "maximum": 0.05370177384600083
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "13/41": {
+      "roi_points": {
+        "head_camera": 11473,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 176,
+          "median": 0.0503664453329975,
+          "p95": 0.052764039589774825,
+          "maximum": 0.053428661032796754
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "13/42": {
+      "roi_points": {
+        "head_camera": 11581,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 231,
+          "median": 0.05009995715693094,
+          "p95": 0.05243465189136032,
+          "maximum": 0.05365998406358585
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "13/43": {
+      "roi_points": {
+        "head_camera": 12606,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 45,
+          "median": 0.04979547194875522,
+          "p95": 0.05062528795353956,
+          "maximum": 0.05077645997835134
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "14/44": {
+      "roi_points": {
+        "head_camera": 12657,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.04968146045649746,
+          "p95": 0.05064927261875596,
+          "maximum": 0.05071545127543686
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "14/45": {
+      "roi_points": {
+        "head_camera": 11284,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 122,
+          "median": 0.04931156536909498,
+          "p95": 0.051001251655321767,
+          "maximum": 0.052661606317371934
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "14/46": {
+      "roi_points": {
+        "head_camera": 12706,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 151,
+          "median": 0.051453160898518036,
+          "p95": 0.05369016563687978,
+          "maximum": 0.05445485545118345
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "14/47": {
+      "roi_points": {
+        "head_camera": 12657,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 50,
+          "median": 0.049510954029670984,
+          "p95": 0.05051453020494421,
+          "maximum": 0.05056476022861034
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "15/44": {
+      "roi_points": {
+        "head_camera": 12656,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 52,
+          "median": 0.04969029881789311,
+          "p95": 0.050604938364898544,
+          "maximum": 0.05074735331169222
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "15/45": {
+      "roi_points": {
+        "head_camera": 11298,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 121,
+          "median": 0.049307656791086174,
+          "p95": 0.05085330599428062,
+          "maximum": 0.0522084230470341
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "15/46": {
+      "roi_points": {
+        "head_camera": 12679,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 171,
+          "median": 0.05153922725821758,
+          "p95": 0.0535352666088329,
+          "maximum": 0.05435198989800938
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "15/47": {
+      "roi_points": {
+        "head_camera": 12657,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.04970384299832631,
+          "p95": 0.05066883051733839,
+          "maximum": 0.05076629431727042
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "16/43": {
+      "roi_points": {
+        "head_camera": 12767,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 57,
+          "median": 0.049952806502062685,
+          "p95": 0.051255085544562456,
+          "maximum": 0.05215605385194522
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "16/44": {
+      "roi_points": {
+        "head_camera": 11398,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 129,
+          "median": 0.049679644977061344,
+          "p95": 0.05157376840742245,
+          "maximum": 0.05292794786765853
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "16/45": {
+      "roi_points": {
+        "head_camera": 12832,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 164,
+          "median": 0.051909202281990474,
+          "p95": 0.05399236019253521,
+          "maximum": 0.05475254840916932
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "16/46": {
+      "roi_points": {
+        "head_camera": 12768,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 57,
+          "median": 0.04976594613583529,
+          "p95": 0.05106643538639446,
+          "maximum": 0.05197293869349551
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "17/43": {
+      "roi_points": {
+        "head_camera": 12774,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 60,
+          "median": 0.04990922297977818,
+          "p95": 0.051710967897545854,
+          "maximum": 0.052658937229978164
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "17/44": {
+      "roi_points": {
+        "head_camera": 11404,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 129,
+          "median": 0.049625804907975635,
+          "p95": 0.0515154857294533,
+          "maximum": 0.0528818262160371
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "17/45": {
+      "roi_points": {
+        "head_camera": 12782,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 179,
+          "median": 0.051904945961325666,
+          "p95": 0.054011924002730895,
+          "maximum": 0.05467481786160988
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "17/46": {
+      "roi_points": {
+        "head_camera": 12774,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 58,
+          "median": 0.05000721952686149,
+          "p95": 0.051845304281633274,
+          "maximum": 0.05276560627027038
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "18/44": {
+      "roi_points": {
+        "head_camera": 12623,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 50,
+          "median": 0.050207175904375845,
+          "p95": 0.05097870995325593,
+          "maximum": 0.05134574883544474
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "18/45": {
+      "roi_points": {
+        "head_camera": 11285,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 119,
+          "median": 0.049896113317515756,
+          "p95": 0.05139163041388315,
+          "maximum": 0.051835474973245255
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "18/46": {
+      "roi_points": {
+        "head_camera": 12692,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 141,
+          "median": 0.05209739363385779,
+          "p95": 0.054245213369995327,
+          "maximum": 0.054999938537662274
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "18/47": {
+      "roi_points": {
+        "head_camera": 12619,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 48,
+          "median": 0.05017078467673741,
+          "p95": 0.050934563973521564,
+          "maximum": 0.051254594621184424
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "19/44": {
+      "roi_points": {
+        "head_camera": 12623,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.049937264642039736,
+          "p95": 0.050712004244644504,
+          "maximum": 0.051079093978103174
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "19/45": {
+      "roi_points": {
+        "head_camera": 11295,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 119,
+          "median": 0.04988668889603787,
+          "p95": 0.051378576838357046,
+          "maximum": 0.0517998217933382
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "19/46": {
+      "roi_points": {
+        "head_camera": 12626,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 162,
+          "median": 0.05218449929412827,
+          "p95": 0.054181101542843634,
+          "maximum": 0.055132679363225634
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "19/47": {
+      "roi_points": {
+        "head_camera": 12621,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 50,
+          "median": 0.05006783051203456,
+          "p95": 0.05081905148303747,
+          "maximum": 0.05114348438132765
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "20/43": {
+      "roi_points": {
+        "head_camera": 12663,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.04975513663305264,
+          "p95": 0.05072138950276894,
+          "maximum": 0.05080437659000836
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "20/44": {
+      "roi_points": {
+        "head_camera": 11295,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 126,
+          "median": 0.04996545237918326,
+          "p95": 0.05184585947360176,
+          "maximum": 0.05325864810328085
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "20/45": {
+      "roi_points": {
+        "head_camera": 12702,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 135,
+          "median": 0.05190489472261106,
+          "p95": 0.054304759794950995,
+          "maximum": 0.05491231656247919
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "20/46": {
+      "roi_points": {
+        "head_camera": 12661,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 51,
+          "median": 0.049930378646365625,
+          "p95": 0.05089768720381471,
+          "maximum": 0.05098069006118067
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "21/43": {
+      "roi_points": {
+        "head_camera": 12664,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 53,
+          "median": 0.050052577462111,
+          "p95": 0.051012371278454795,
+          "maximum": 0.05144144218132851
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "21/44": {
+      "roi_points": {
+        "head_camera": 11314,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 124,
+          "median": 0.04986782775034726,
+          "p95": 0.051556215976521005,
+          "maximum": 0.053173709975453676
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "21/45": {
+      "roi_points": {
+        "head_camera": 12671,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 171,
+          "median": 0.052058576158458436,
+          "p95": 0.054084605109380846,
+          "maximum": 0.05486492903355611
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "21/46": {
+      "roi_points": {
+        "head_camera": 12664,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 52,
+          "median": 0.05006091992908068,
+          "p95": 0.051042699899463174,
+          "maximum": 0.05148559761960314
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "22/41": {
+      "roi_points": {
+        "head_camera": 12587,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 56,
+          "median": 0.04883584096526761,
+          "p95": 0.04971643502223344,
+          "maximum": 0.05167151773787282
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "22/42": {
+      "roi_points": {
+        "head_camera": 12587,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 57,
+          "median": 0.04869959889362008,
+          "p95": 0.049625928510533865,
+          "maximum": 0.051515005418309556
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "22/43": {
+      "roi_points": {
+        "head_camera": 12587,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 55,
+          "median": 0.04868025412247334,
+          "p95": 0.04942730596787896,
+          "maximum": 0.04972960649513425
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "22/44": {
+      "roi_points": {
+        "head_camera": 12588,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 55,
+          "median": 0.048469185650390045,
+          "p95": 0.04921556753604932,
+          "maximum": 0.049517732222625455
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "23/44": {
+      "roi_points": {
+        "head_camera": 12562,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 63,
+          "median": 0.05051716269173312,
+          "p95": 0.05268935262195669,
+          "maximum": 0.053289032962425154
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "23/45": {
+      "roi_points": {
+        "head_camera": 12559,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 63,
+          "median": 0.050426261564325614,
+          "p95": 0.052615490003989865,
+          "maximum": 0.05320495727642083
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "23/46": {
+      "roi_points": {
+        "head_camera": 12556,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 63,
+          "median": 0.050382513583599575,
+          "p95": 0.052560290862135164,
+          "maximum": 0.053156720135518754
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "23/47": {
+      "roi_points": {
+        "head_camera": 12556,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 63,
+          "median": 0.050384718268446704,
+          "p95": 0.052559341224855415,
+          "maximum": 0.05314992101898497
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "24/45": {
+      "roi_points": {
+        "head_camera": 12745,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 65,
+          "median": 0.04785322405336956,
+          "p95": 0.049363232673670154,
+          "maximum": 0.050087445285100785
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "24/46": {
+      "roi_points": {
+        "head_camera": 12750,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 66,
+          "median": 0.04782502154640156,
+          "p95": 0.049322384821238074,
+          "maximum": 0.050041699611767854
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "24/47": {
+      "roi_points": {
+        "head_camera": 12761,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 66,
+          "median": 0.047786972375917,
+          "p95": 0.049286977661935794,
+          "maximum": 0.05001359760444757
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "24/48": {
+      "roi_points": {
+        "head_camera": 12766,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 66,
+          "median": 0.04784209725980304,
+          "p95": 0.04937670677931294,
+          "maximum": 0.05005135787581594
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "25/41": {
+      "roi_points": {
+        "head_camera": 12658,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 167,
+          "median": 0.051589245995614874,
+          "p95": 0.05354264706853655,
+          "maximum": 0.054713765911401424
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "25/42": {
+      "roi_points": {
+        "head_camera": 12658,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 167,
+          "median": 0.051589245995614874,
+          "p95": 0.05354264706853655,
+          "maximum": 0.054713765911401424
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "25/43": {
+      "roi_points": {
+        "head_camera": 12658,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 167,
+          "median": 0.051589245995614874,
+          "p95": 0.05354264706853655,
+          "maximum": 0.054713765911401424
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "25/44": {
+      "roi_points": {
+        "head_camera": 12344,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 66,
+          "median": 0.04977856315917961,
+          "p95": 0.05192420714485024,
+          "maximum": 0.05268020374592197
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "26/45": {
+      "roi_points": {
+        "head_camera": 12560,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 64,
+          "median": 0.05009618829396345,
+          "p95": 0.05197937996565827,
+          "maximum": 0.052941853971901764
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "26/46": {
+      "roi_points": {
+        "head_camera": 11118,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 165,
+          "median": 0.04932994393021772,
+          "p95": 0.05136839020284469,
+          "maximum": 0.05296069117616753
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "26/47": {
+      "roi_points": {
+        "head_camera": 11118,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 165,
+          "median": 0.04932994393021772,
+          "p95": 0.05136839020284469,
+          "maximum": 0.05296069117616753
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "26/48": {
+      "roi_points": {
+        "head_camera": 12774,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 48,
+          "median": 0.05026994650808092,
+          "p95": 0.05113932431140995,
+          "maximum": 0.051377520731023196
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "27/117": {
+      "roi_points": {
+        "head_camera": 11839,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 136,
+          "median": 0.05252082854619289,
+          "p95": 0.05447595721021514,
+          "maximum": 0.05555836400941416
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "27/118": {
+      "roi_points": {
+        "head_camera": 11830,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 135,
+          "median": 0.05238709737204772,
+          "p95": 0.054139739308715205,
+          "maximum": 0.055422316177782704
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "27/119": {
+      "roi_points": {
+        "head_camera": 11830,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 135,
+          "median": 0.05238709737204772,
+          "p95": 0.054139739308715205,
+          "maximum": 0.055422316177782704
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    },
+    "27/120": {
+      "roi_points": {
+        "head_camera": 12152,
+        "left_camera": 76800,
+        "right_camera": 0,
+        "third_camera": 0
+      },
+      "overlap": {
+        "head_camera+left_camera": {
+          "n": 53,
+          "median": 0.04963723067282899,
+          "p95": 0.05126180284019029,
+          "maximum": 0.05246324087920584
+        },
+        "head_camera+right_camera": null,
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": null,
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      }
+    }
+  },
+  "pooled": {
+    "head_camera+left_camera": {
+      "n": 15856,
+      "median": 0.04997613610424878,
+      "p95": 0.053094275748819086,
+      "maximum": 0.05702490039749364
+    },
+    "head_camera+right_camera": null,
+    "head_camera+third_camera": null,
+    "left_camera+right_camera": null,
+    "left_camera+third_camera": null,
+    "right_camera+third_camera": null
+  }
+}
