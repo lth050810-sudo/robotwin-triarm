@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 139, in <module>
+    if __name__=="__main__":main()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 100, in main
+    rows=collect()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 72, in collect
+    f=fixed_fields(net,d,i)
+  File "/usr/local/lib/python3.10/dist-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 45, in fixed_fields
+    payload=decode_payload(pred,raw)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/policy/robofactory_dp_panda/codec.py", line 100, in decode_payload
+    _validate(result)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/policy/robofactory_dp_panda/codec.py", line 21, in _validate
+    _wire.parse_packet(packet,generation='codec-validation',sequence=0)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/policy_protocol.py", line 65, in parse_packet
+    raise ValueError('Incompatible simultaneous contact requests')
+ValueError: Incompatible simultaneous contact requests

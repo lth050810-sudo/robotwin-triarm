@@ -1,0 +1,55 @@
+{
+  "windows": 3434,
+  "both_exact_sources": 26,
+  "errors": [
+    {
+      "source": 0,
+      "seed": 2026111701,
+      "phase": "p100",
+      "version": "fresh",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "error": "Incompatible simultaneous contact requests"
+    },
+    {
+      "source": 0,
+      "seed": 2026111701,
+      "phase": "p100",
+      "version": "old",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "error": "Incompatible simultaneous contact requests"
+    },
+    {
+      "source": 22,
+      "seed": 0,
+      "phase": "p100",
+      "version": "fresh",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "error": "Incompatible simultaneous contact requests"
+    },
+    {
+      "source": 22,
+      "seed": 0,
+      "phase": "p100",
+      "version": "old",
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "error": "Incompatible simultaneous contact requests"
+    }
+  ],
+  "forbidden_fields_invariant": true
+}

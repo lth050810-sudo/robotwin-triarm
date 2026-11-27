@@ -1,0 +1,14 @@
+AttributeError: 'NoneType' object has no attribute 'log1p'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 139, in <module>
+    if __name__=="__main__":main()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 100, in main
+    rows=collect()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/experiment.py", line 69, in collect
+    item=dict(source=source,seed=pair["seed"],version=version,event=i,phase=phase,label=label,x=features(o).tolist())
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-continue-R31/readout.py", line 16, in features
+    fb.get("safety_abort") is True,np.log1p(fb.get("executed_steps",0))/6],dtype=np.float64)
+TypeError: loop of ufunc does not support argument 0 of type NoneType which has no callable log1p method
