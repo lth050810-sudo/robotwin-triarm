@@ -1,0 +1,46 @@
+{
+  "single_windows": 287,
+  "max_abs_logits": 8.58306884765625e-06,
+  "counts": {
+    "syntax_invalid": 5,
+    "multi_release": 5,
+    "missing_support": 4,
+    "move_omission": 6,
+    "two_continues": 27,
+    "p200_exact": 27,
+    "false_continue_cleared": 0
+  },
+  "gate": {
+    "complete": true,
+    "both": true,
+    "second": false,
+    "clear": true,
+    "blue_begin": true,
+    "blue_full_move": true,
+    "blue_pair": true,
+    "red": true,
+    "green": true,
+    "red_green_by_phase": true,
+    "fewer_missing": true,
+    "fewer_multi": true,
+    "grammar": true
+  },
+  "rechecked_folds": [
+    0,
+    2026111701,
+    2026111704,
+    2026111707,
+    2026111710,
+    2026111712,
+    2026111714
+  ],
+  "weights": {
+    "0.pt": "f675ee2ca1d176811c9c62af69dad86000a9b535fc17a4e7c8d703366f90baa6",
+    "2026111701.pt": "942e56b6d2645d70cf76cc3f532679ff2a0fbc49118429bc196c0513be866900",
+    "2026111704.pt": "76fa3d52a426cc3aaa4a873ced15abafab7a6a3a4bad5825a9d916645f667ab2",
+    "2026111707.pt": "c71165d8f61cd7f38e1b98efbb83f83d1d1ebf9f14a0158b4eb09dd8d6efa892",
+    "2026111710.pt": "44f4a19d77051925d30863531c90fef97cae9829499ba8998814b79ff592d03e",
+    "2026111712.pt": "a320123498505ca455e4cf0b93d18f669308c0248d02cf70cf48e45400ebbb0a",
+    "2026111714.pt": "ca5bc07d3fc445dafd557cfb2226c88210a9c1d9c71af70bf0eefe4b525553b9"
+  }
+}
