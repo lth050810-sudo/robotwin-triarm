@@ -1,0 +1,1430 @@
+[
+  {
+    "name": "blue-00",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-arrival-R15/anchor-2026111701-46/retest",
+    "goals": {
+      "117": [
+        0,
+        "begin"
+      ],
+      "118": [
+        0,
+        "p100"
+      ],
+      "119": [
+        0,
+        "p200"
+      ],
+      "120": [
+        0,
+        "cleared"
+      ],
+      "116": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-01",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-arrival-R15/anchor-2026111707-46/retest",
+    "goals": {
+      "43": [
+        0,
+        "begin"
+      ],
+      "44": [
+        0,
+        "p100"
+      ],
+      "45": [
+        0,
+        "p200"
+      ],
+      "46": [
+        0,
+        "cleared"
+      ],
+      "42": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-02",
+    "seed": 2026111714,
+    "layout": "layout-1a0caff409d32b132d3d307d",
+    "folder": "panda-arrival-R15/anchor-2026111714-46/retest",
+    "goals": {
+      "90": [
+        0,
+        "begin"
+      ],
+      "91": [
+        0,
+        "p100"
+      ],
+      "92": [
+        0,
+        "p200"
+      ],
+      "93": [
+        0,
+        "cleared"
+      ],
+      "89": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-03",
+    "seed": 2026111714,
+    "layout": "layout-1a0caff409d32b132d3d307d",
+    "folder": "panda-arrival-R15/target-2026111714-49/retest",
+    "goals": {
+      "40": [
+        0,
+        "begin"
+      ],
+      "41": [
+        0,
+        "p100"
+      ],
+      "42": [
+        0,
+        "p200"
+      ],
+      "43": [
+        0,
+        "cleared"
+      ],
+      "39": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-04",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-arrival-R15/warm-2026111701-44/retest",
+    "goals": {
+      "147": [
+        0,
+        "begin"
+      ],
+      "148": [
+        0,
+        "p100"
+      ],
+      "149": [
+        0,
+        "p200"
+      ],
+      "150": [
+        0,
+        "cleared"
+      ],
+      "146": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-05",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-arrival-R15/warm-2026111707-42/retest",
+    "goals": {
+      "138": [
+        0,
+        "begin"
+      ],
+      "139": [
+        0,
+        "p100"
+      ],
+      "140": [
+        0,
+        "p200"
+      ],
+      "141": [
+        0,
+        "cleared"
+      ],
+      "137": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-06",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-teacher-release-R19/horizontal-1-a/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-07",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-teacher-release-R19/horizontal-12-a/retest",
+    "goals": {
+      "43": [
+        0,
+        "begin"
+      ],
+      "44": [
+        0,
+        "p100"
+      ],
+      "45": [
+        0,
+        "p200"
+      ],
+      "46": [
+        0,
+        "cleared"
+      ],
+      "42": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-08",
+    "seed": 2026111704,
+    "layout": "layout-32794b712f347934753bce44",
+    "folder": "panda-teacher-release-R19/horizontal-4-b/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-09",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-teacher-release-R19/horizontal-7-b/retest",
+    "goals": {
+      "43": [
+        0,
+        "begin"
+      ],
+      "44": [
+        0,
+        "p100"
+      ],
+      "45": [
+        0,
+        "p200"
+      ],
+      "46": [
+        0,
+        "cleared"
+      ],
+      "42": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-10",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-teacher-release-R19/ee-1-a/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-11",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-teacher-release-R19/ee-12-a/retest",
+    "goals": {
+      "43": [
+        0,
+        "begin"
+      ],
+      "44": [
+        0,
+        "p100"
+      ],
+      "45": [
+        0,
+        "p200"
+      ],
+      "46": [
+        0,
+        "cleared"
+      ],
+      "42": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-12",
+    "seed": 2026111704,
+    "layout": "layout-32794b712f347934753bce44",
+    "folder": "panda-teacher-release-R19/ee-4-a/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-13",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-teacher-release-R19/ee-7-a/retest",
+    "goals": {
+      "43": [
+        0,
+        "begin"
+      ],
+      "44": [
+        0,
+        "p100"
+      ],
+      "45": [
+        0,
+        "p200"
+      ],
+      "46": [
+        0,
+        "cleared"
+      ],
+      "42": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-14",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-direction-R21/horizontal-1-a/retest",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "46": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-15",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-direction-R21/horizontal-1-b/retest",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "46": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-16",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-direction-R21/horizontal-12-a/retest",
+    "goals": {
+      "46": [
+        0,
+        "begin"
+      ],
+      "47": [
+        0,
+        "p100"
+      ],
+      "48": [
+        0,
+        "p200"
+      ],
+      "49": [
+        0,
+        "cleared"
+      ],
+      "45": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-17",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-direction-R21/horizontal-12-b/retest",
+    "goals": {
+      "46": [
+        0,
+        "begin"
+      ],
+      "47": [
+        0,
+        "p100"
+      ],
+      "48": [
+        0,
+        "p200"
+      ],
+      "49": [
+        0,
+        "cleared"
+      ],
+      "45": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-18",
+    "seed": 2026111704,
+    "layout": "layout-32794b712f347934753bce44",
+    "folder": "panda-direction-R21/horizontal-4-a/retest",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "46": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-19",
+    "seed": 2026111704,
+    "layout": "layout-32794b712f347934753bce44",
+    "folder": "panda-direction-R21/horizontal-4-b/retest",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "46": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-20",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-direction-R21/horizontal-7-a/retest",
+    "goals": {
+      "46": [
+        0,
+        "begin"
+      ],
+      "47": [
+        0,
+        "p100"
+      ],
+      "48": [
+        0,
+        "p200"
+      ],
+      "49": [
+        0,
+        "cleared"
+      ],
+      "45": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-21",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-direction-R21/horizontal-7-b/retest",
+    "goals": {
+      "46": [
+        0,
+        "begin"
+      ],
+      "47": [
+        0,
+        "p100"
+      ],
+      "48": [
+        0,
+        "p200"
+      ],
+      "49": [
+        0,
+        "cleared"
+      ],
+      "45": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-22",
+    "seed": 0,
+    "layout": "layout-e9edc3db09e0a282bd637f08",
+    "folder": "panda-takeover-R26/high-0/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-23",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-takeover-R26/high-7/retest",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "46": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-24",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-takeover-R26/high-12/retest",
+    "goals": {
+      "48": [
+        0,
+        "begin"
+      ],
+      "49": [
+        0,
+        "p100"
+      ],
+      "50": [
+        0,
+        "p200"
+      ],
+      "51": [
+        0,
+        "cleared"
+      ],
+      "47": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-25",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-takeover-R26/native-1/retest",
+    "goals": {
+      "44": [
+        0,
+        "begin"
+      ],
+      "45": [
+        0,
+        "p100"
+      ],
+      "46": [
+        0,
+        "p200"
+      ],
+      "47": [
+        0,
+        "cleared"
+      ],
+      "43": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-26",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-takeover-R26/native-7/retest",
+    "goals": {
+      "48": [
+        0,
+        "begin"
+      ],
+      "49": [
+        0,
+        "p100"
+      ],
+      "50": [
+        0,
+        "p200"
+      ],
+      "51": [
+        0,
+        "cleared"
+      ],
+      "47": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "blue-27",
+    "seed": 2026111710,
+    "layout": "layout-c2e9801aee6cb8f0c1e67942",
+    "folder": "panda-takeover-R26/native-10-archive/retest",
+    "goals": {
+      "120": [
+        0,
+        "begin"
+      ],
+      "121": [
+        0,
+        "p100"
+      ],
+      "122": [
+        0,
+        "p200"
+      ],
+      "123": [
+        0,
+        "cleared"
+      ],
+      "119": [
+        0,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-0",
+    "seed": 0,
+    "layout": "layout-e9edc3db09e0a282bd637f08",
+    "folder": "panda-teacher-20261116-ekwkkru_-data-v3/teacher-v3-0",
+    "goals": {
+      "55": [
+        0,
+        "begin"
+      ],
+      "56": [
+        0,
+        "p100"
+      ],
+      "57": [
+        0,
+        "p200"
+      ],
+      "58": [
+        0,
+        "cleared"
+      ],
+      "52": [
+        0,
+        "move"
+      ],
+      "53": [
+        0,
+        "move"
+      ],
+      "54": [
+        0,
+        "move"
+      ],
+      "71": [
+        1,
+        "begin"
+      ],
+      "72": [
+        1,
+        "p100"
+      ],
+      "73": [
+        1,
+        "p200"
+      ],
+      "74": [
+        1,
+        "cleared"
+      ],
+      "68": [
+        1,
+        "move"
+      ],
+      "69": [
+        1,
+        "move"
+      ],
+      "70": [
+        1,
+        "move"
+      ],
+      "110": [
+        2,
+        "begin"
+      ],
+      "111": [
+        2,
+        "p100"
+      ],
+      "112": [
+        2,
+        "p200"
+      ],
+      "113": [
+        2,
+        "cleared"
+      ],
+      "107": [
+        2,
+        "move"
+      ],
+      "108": [
+        2,
+        "move"
+      ],
+      "109": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111701",
+    "seed": 2026111701,
+    "layout": "layout-e6b4182604ea5f7d8646f331",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111701-v1",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "44": [
+        0,
+        "move"
+      ],
+      "45": [
+        0,
+        "move"
+      ],
+      "46": [
+        0,
+        "move"
+      ],
+      "67": [
+        1,
+        "begin"
+      ],
+      "68": [
+        1,
+        "p100"
+      ],
+      "69": [
+        1,
+        "p200"
+      ],
+      "70": [
+        1,
+        "cleared"
+      ],
+      "64": [
+        1,
+        "move"
+      ],
+      "65": [
+        1,
+        "move"
+      ],
+      "66": [
+        1,
+        "move"
+      ],
+      "105": [
+        2,
+        "begin"
+      ],
+      "106": [
+        2,
+        "p100"
+      ],
+      "107": [
+        2,
+        "p200"
+      ],
+      "108": [
+        2,
+        "cleared"
+      ],
+      "102": [
+        2,
+        "move"
+      ],
+      "103": [
+        2,
+        "move"
+      ],
+      "104": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111704",
+    "seed": 2026111704,
+    "layout": "layout-32794b712f347934753bce44",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111704-v2",
+    "goals": {
+      "48": [
+        0,
+        "begin"
+      ],
+      "49": [
+        0,
+        "p100"
+      ],
+      "50": [
+        0,
+        "p200"
+      ],
+      "51": [
+        0,
+        "cleared"
+      ],
+      "45": [
+        0,
+        "move"
+      ],
+      "46": [
+        0,
+        "move"
+      ],
+      "47": [
+        0,
+        "move"
+      ],
+      "68": [
+        1,
+        "begin"
+      ],
+      "69": [
+        1,
+        "p100"
+      ],
+      "70": [
+        1,
+        "p200"
+      ],
+      "71": [
+        1,
+        "cleared"
+      ],
+      "65": [
+        1,
+        "move"
+      ],
+      "66": [
+        1,
+        "move"
+      ],
+      "67": [
+        1,
+        "move"
+      ],
+      "106": [
+        2,
+        "begin"
+      ],
+      "107": [
+        2,
+        "p100"
+      ],
+      "108": [
+        2,
+        "p200"
+      ],
+      "109": [
+        2,
+        "cleared"
+      ],
+      "103": [
+        2,
+        "move"
+      ],
+      "104": [
+        2,
+        "move"
+      ],
+      "105": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111707",
+    "seed": 2026111707,
+    "layout": "layout-29767fe6491772a90d64e0f5",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111707-v2",
+    "goals": {
+      "51": [
+        0,
+        "begin"
+      ],
+      "52": [
+        0,
+        "p100"
+      ],
+      "53": [
+        0,
+        "p200"
+      ],
+      "54": [
+        0,
+        "cleared"
+      ],
+      "48": [
+        0,
+        "move"
+      ],
+      "49": [
+        0,
+        "move"
+      ],
+      "50": [
+        0,
+        "move"
+      ],
+      "75": [
+        1,
+        "begin"
+      ],
+      "76": [
+        1,
+        "p100"
+      ],
+      "77": [
+        1,
+        "p200"
+      ],
+      "78": [
+        1,
+        "cleared"
+      ],
+      "72": [
+        1,
+        "move"
+      ],
+      "73": [
+        1,
+        "move"
+      ],
+      "74": [
+        1,
+        "move"
+      ],
+      "114": [
+        2,
+        "begin"
+      ],
+      "115": [
+        2,
+        "p100"
+      ],
+      "116": [
+        2,
+        "p200"
+      ],
+      "117": [
+        2,
+        "cleared"
+      ],
+      "111": [
+        2,
+        "move"
+      ],
+      "112": [
+        2,
+        "move"
+      ],
+      "113": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111710",
+    "seed": 2026111710,
+    "layout": "layout-c2e9801aee6cb8f0c1e67942",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111710-v7",
+    "goals": {
+      "59": [
+        0,
+        "begin"
+      ],
+      "60": [
+        0,
+        "p100"
+      ],
+      "61": [
+        0,
+        "p200"
+      ],
+      "62": [
+        0,
+        "cleared"
+      ],
+      "56": [
+        0,
+        "move"
+      ],
+      "57": [
+        0,
+        "move"
+      ],
+      "58": [
+        0,
+        "move"
+      ],
+      "88": [
+        1,
+        "begin"
+      ],
+      "89": [
+        1,
+        "p100"
+      ],
+      "90": [
+        1,
+        "p200"
+      ],
+      "91": [
+        1,
+        "cleared"
+      ],
+      "85": [
+        1,
+        "move"
+      ],
+      "86": [
+        1,
+        "move"
+      ],
+      "87": [
+        1,
+        "move"
+      ],
+      "135": [
+        2,
+        "begin"
+      ],
+      "136": [
+        2,
+        "p100"
+      ],
+      "137": [
+        2,
+        "p200"
+      ],
+      "138": [
+        2,
+        "cleared"
+      ],
+      "132": [
+        2,
+        "move"
+      ],
+      "133": [
+        2,
+        "move"
+      ],
+      "134": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111712",
+    "seed": 2026111712,
+    "layout": "layout-711246e2dc8d86fef0811b43",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111712-v2",
+    "goals": {
+      "47": [
+        0,
+        "begin"
+      ],
+      "48": [
+        0,
+        "p100"
+      ],
+      "49": [
+        0,
+        "p200"
+      ],
+      "50": [
+        0,
+        "cleared"
+      ],
+      "44": [
+        0,
+        "move"
+      ],
+      "45": [
+        0,
+        "move"
+      ],
+      "46": [
+        0,
+        "move"
+      ],
+      "71": [
+        1,
+        "begin"
+      ],
+      "72": [
+        1,
+        "p100"
+      ],
+      "73": [
+        1,
+        "p200"
+      ],
+      "74": [
+        1,
+        "cleared"
+      ],
+      "68": [
+        1,
+        "move"
+      ],
+      "69": [
+        1,
+        "move"
+      ],
+      "70": [
+        1,
+        "move"
+      ],
+      "110": [
+        2,
+        "begin"
+      ],
+      "111": [
+        2,
+        "p100"
+      ],
+      "112": [
+        2,
+        "p200"
+      ],
+      "113": [
+        2,
+        "cleared"
+      ],
+      "107": [
+        2,
+        "move"
+      ],
+      "108": [
+        2,
+        "move"
+      ],
+      "109": [
+        2,
+        "move"
+      ]
+    }
+  },
+  {
+    "name": "full-2026111714",
+    "seed": 2026111714,
+    "layout": "layout-1a0caff409d32b132d3d307d",
+    "folder": "panda-teacher20-20261117-9qr3up_n/runs/teacher-2026111714-v3",
+    "goals": {
+      "59": [
+        0,
+        "begin"
+      ],
+      "60": [
+        0,
+        "p100"
+      ],
+      "61": [
+        0,
+        "p200"
+      ],
+      "62": [
+        0,
+        "cleared"
+      ],
+      "56": [
+        0,
+        "move"
+      ],
+      "57": [
+        0,
+        "move"
+      ],
+      "58": [
+        0,
+        "move"
+      ],
+      "79": [
+        1,
+        "begin"
+      ],
+      "80": [
+        1,
+        "p100"
+      ],
+      "81": [
+        1,
+        "p200"
+      ],
+      "82": [
+        1,
+        "cleared"
+      ],
+      "76": [
+        1,
+        "move"
+      ],
+      "77": [
+        1,
+        "move"
+      ],
+      "78": [
+        1,
+        "move"
+      ],
+      "113": [
+        2,
+        "begin"
+      ],
+      "114": [
+        2,
+        "p100"
+      ],
+      "115": [
+        2,
+        "p200"
+      ],
+      "116": [
+        2,
+        "cleared"
+      ],
+      "110": [
+        2,
+        "move"
+      ],
+      "111": [
+        2,
+        "move"
+      ],
+      "112": [
+        2,
+        "move"
+      ]
+    }
+  }
+]
