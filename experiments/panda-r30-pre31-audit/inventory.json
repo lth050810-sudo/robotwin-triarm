@@ -1,0 +1,5874 @@
+{
+  "xy": {
+    "n": 28,
+    "quantiles_mm": {
+      "min": 0.13206782451833574,
+      "p25": 2.785053048767971,
+      "median": 3.0745383312908654,
+      "p75": 5.540402153416084,
+      "p90": 11.102743701891622,
+      "p95": 14.463257973151274,
+      "max": 20.072879131706
+    },
+    "e40_mm": 24.719260277056847,
+    "greater_or_equal": 0,
+    "above_max_by_mm": 4.646381145350848,
+    "move_examples_at_or_above_e40": 14,
+    "individual": [
+      {
+        "idx": 0,
+        "seed": 2026111701,
+        "xy_mm": 8.192309954820466
+      },
+      {
+        "idx": 1,
+        "seed": 2026111707,
+        "xy_mm": 20.072879131706
+      },
+      {
+        "idx": 2,
+        "seed": 2026111714,
+        "xy_mm": 3.084330187320089
+      },
+      {
+        "idx": 3,
+        "seed": 2026111714,
+        "xy_mm": 15.809121627035607
+      },
+      {
+        "idx": 4,
+        "seed": 2026111701,
+        "xy_mm": 3.265740092951011
+      },
+      {
+        "idx": 5,
+        "seed": 2026111707,
+        "xy_mm": 7.87732810625286
+      },
+      {
+        "idx": 6,
+        "seed": 2026111701,
+        "xy_mm": 2.9519641706673103
+      },
+      {
+        "idx": 7,
+        "seed": 2026111712,
+        "xy_mm": 2.798607124891979
+      },
+      {
+        "idx": 8,
+        "seed": 2026111704,
+        "xy_mm": 3.1323052710542933
+      },
+      {
+        "idx": 9,
+        "seed": 2026111707,
+        "xy_mm": 2.706864009205531
+      },
+      {
+        "idx": 10,
+        "seed": 2026111701,
+        "xy_mm": 3.617074708194598
+      },
+      {
+        "idx": 11,
+        "seed": 2026111712,
+        "xy_mm": 3.6319434227259837
+      },
+      {
+        "idx": 12,
+        "seed": 2026111704,
+        "xy_mm": 3.6779088480821627
+      },
+      {
+        "idx": 13,
+        "seed": 2026111707,
+        "xy_mm": 4.7614268358038245
+      },
+      {
+        "idx": 14,
+        "seed": 2026111701,
+        "xy_mm": 3.002922804057722
+      },
+      {
+        "idx": 15,
+        "seed": 2026111701,
+        "xy_mm": 3.0647464752616425
+      },
+      {
+        "idx": 16,
+        "seed": 2026111712,
+        "xy_mm": 2.9308154572030167
+      },
+      {
+        "idx": 17,
+        "seed": 2026111712,
+        "xy_mm": 2.9863726207512737
+      },
+      {
+        "idx": 18,
+        "seed": 2026111704,
+        "xy_mm": 2.685329515714345
+      },
+      {
+        "idx": 19,
+        "seed": 2026111704,
+        "xy_mm": 2.792700662914195
+      },
+      {
+        "idx": 20,
+        "seed": 2026111707,
+        "xy_mm": 2.6694707963279045
+      },
+      {
+        "idx": 21,
+        "seed": 2026111707,
+        "xy_mm": 2.7621102063292993
+      },
+      {
+        "idx": 22,
+        "seed": 0,
+        "xy_mm": 0.13206782451833574
+      },
+      {
+        "idx": 23,
+        "seed": 2026111707,
+        "xy_mm": 0.16511284101009405
+      },
+      {
+        "idx": 24,
+        "seed": 2026111712,
+        "xy_mm": 0.1655452333418364
+      },
+      {
+        "idx": 25,
+        "seed": 2026111701,
+        "xy_mm": 10.733720901994396
+      },
+      {
+        "idx": 26,
+        "seed": 2026111707,
+        "xy_mm": 8.242766702825532
+      },
+      {
+        "idx": 27,
+        "seed": 2026111710,
+        "xy_mm": 11.963796901651813
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "idx": 0,
+      "layout": 2026111701,
+      "source": "panda-arrival-R15/anchor-2026111701-46",
+      "events": [
+        {
+          "event": 117,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 68.56800325680524,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            115,
+            116,
+            117
+          ],
+          "rgbd_frames": [
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "event": 118,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 68.96800327580422,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            116,
+            117,
+            118
+          ],
+          "rgbd_frames": [
+            116,
+            117
+          ]
+        }
+      ],
+      "stable_end": 17308,
+      "old_tail": [
+        {
+          "event": 118,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 68.96800327580422,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            116,
+            117,
+            118
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 119,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 69.3680032948032,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            117,
+            118,
+            119
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 120,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 69.76800331380218,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            118,
+            119,
+            120
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 1,
+      "layout": 2026111707,
+      "source": "panda-arrival-R15/anchor-2026111707-46",
+      "events": [
+        {
+          "event": 43,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.88400170439854,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.28400172339752,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43
+          ]
+        }
+      ],
+      "stable_end": 9138,
+      "old_tail": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.28400172339752,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.684001742396504,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 46,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.084001761395484,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "layout": 2026111714,
+      "source": "panda-arrival-R15/anchor-2026111714-46",
+      "events": [
+        {
+          "event": 90,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 51.9880024692975,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            88,
+            89,
+            90
+          ],
+          "rgbd_frames": [
+            88,
+            89,
+            90
+          ]
+        },
+        {
+          "event": 91,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 52.38800248829648,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            89,
+            90,
+            91
+          ],
+          "rgbd_frames": [
+            89,
+            90
+          ]
+        }
+      ],
+      "stable_end": 13165,
+      "old_tail": [
+        {
+          "event": 91,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 52.38800248829648,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            89,
+            90,
+            91
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 92,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 52.78800250729546,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            90,
+            91,
+            92
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 93,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 53.18800252629444,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            91,
+            92,
+            93
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "layout": 2026111714,
+      "source": "panda-arrival-R15/target-2026111714-49",
+      "events": [
+        {
+          "event": 40,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 33.744001602754,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            38,
+            39,
+            40
+          ],
+          "rgbd_frames": [
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "event": 41,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.14400162175298,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            39,
+            40,
+            41
+          ],
+          "rgbd_frames": [
+            39,
+            40
+          ]
+        }
+      ],
+      "stable_end": 8606,
+      "old_tail": [
+        {
+          "event": 41,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.14400162175298,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            39,
+            40,
+            41
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 42,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 34.54400164075196,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            40,
+            41,
+            42
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 43,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 34.94400165975094,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "layout": 2026111701,
+      "source": "panda-arrival-R15/warm-2026111701-44",
+      "events": [
+        {
+          "event": 147,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 98.66800468647853,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            145,
+            146,
+            147
+          ],
+          "rgbd_frames": [
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "event": 148,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 99.0680047054775,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            146,
+            147,
+            148
+          ],
+          "rgbd_frames": [
+            146,
+            147
+          ]
+        }
+      ],
+      "stable_end": 24836,
+      "old_tail": [
+        {
+          "event": 148,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 99.0680047054775,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            146,
+            147,
+            148
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 149,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 99.46800472447649,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            147,
+            148,
+            149
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 150,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 99.86800474347547,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            148,
+            149,
+            150
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "layout": 2026111707,
+      "source": "panda-arrival-R15/warm-2026111707-42",
+      "events": [
+        {
+          "event": 138,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 95.40400453144684,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            136,
+            137,
+            138
+          ],
+          "rgbd_frames": [
+            136,
+            137,
+            138
+          ]
+        },
+        {
+          "event": 139,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 95.80400455044582,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            137,
+            138,
+            139
+          ],
+          "rgbd_frames": [
+            137,
+            138
+          ]
+        }
+      ],
+      "stable_end": 24019,
+      "old_tail": [
+        {
+          "event": 139,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 95.80400455044582,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            137,
+            138,
+            139
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 140,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 96.2040045694448,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            138,
+            139,
+            140
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 141,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 96.60400458844379,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            139,
+            140,
+            141
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "layout": 2026111701,
+      "source": "panda-teacher-release-R19/horizontal-1-a",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.93600170686841,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.33600172586739,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 9155,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.33600172586739,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.73600174486637,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.13600176386535,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "layout": 2026111712,
+      "source": "panda-teacher-release-R19/horizontal-12-a",
+      "events": [
+        {
+          "event": 43,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.04800166469067,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.448001683689654,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43
+          ]
+        }
+      ],
+      "stable_end": 8933,
+      "old_tail": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.448001683689654,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 35.848001702688634,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 46,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 36.248001721687615,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "layout": 2026111704,
+      "source": "panda-teacher-release-R19/horizontal-4-b",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.55600168881938,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.95600170781836,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 9061,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.95600170781836,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.35600172681734,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 36.75600174581632,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "layout": 2026111707,
+      "source": "panda-teacher-release-R19/horizontal-7-b",
+      "events": [
+        {
+          "event": 43,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.56800168938935,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.96800170838833,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43
+          ]
+        }
+      ],
+      "stable_end": 9062,
+      "old_tail": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.96800170838833,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.36800172738731,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 46,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 36.76800174638629,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "layout": 2026111701,
+      "source": "panda-teacher-release-R19/ee-1-a",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.32800167798996,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.72800169698894,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 9000,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.72400169679895,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.12400171579793,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 36.52400173479691,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "layout": 2026111712,
+      "source": "panda-teacher-release-R19/ee-12-a",
+      "events": [
+        {
+          "event": 43,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.632001644931734,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.032001663930714,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43
+          ]
+        }
+      ],
+      "stable_end": 8824,
+      "old_tail": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.032001663930714,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 35.432001682929695,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 46,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 35.832001701928675,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "layout": 2026111704,
+      "source": "panda-teacher-release-R19/ee-4-a",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.792001652531326,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.192001671530306,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 8865,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.192001671530306,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 35.59200169052929,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 35.99200170952827,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "layout": 2026111707,
+      "source": "panda-teacher-release-R19/ee-7-a",
+      "events": [
+        {
+          "event": 43,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.89600165747106,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            41,
+            42,
+            43
+          ],
+          "rgbd_frames": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.29600167647004,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43
+          ]
+        }
+      ],
+      "stable_end": 8891,
+      "old_tail": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.29600167647004,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 35.69600169546902,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 46,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 36.096001714468,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "layout": 2026111701,
+      "source": "panda-direction-R21/horizontal-1-a",
+      "events": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.868001751136035,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.268001770135015,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47
+          ]
+        }
+      ],
+      "stable_end": 9386,
+      "old_tail": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.268001770135015,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.668001789133996,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 50,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 38.068001808132976,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "layout": 2026111701,
+      "source": "panda-direction-R21/horizontal-1-b",
+      "events": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.38800177583471,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.78800179483369,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47
+          ]
+        }
+      ],
+      "stable_end": 9516,
+      "old_tail": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.78800179483369,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 38.18800181383267,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 50,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 38.58800183283165,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "layout": 2026111712,
+      "source": "panda-direction-R21/horizontal-12-a",
+      "events": [
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.444001730997115,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": [
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.844001749996096,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46
+          ]
+        }
+      ],
+      "stable_end": 9280,
+      "old_tail": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.844001749996096,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.244001768995076,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 49,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.64400178799406,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 17,
+      "layout": 2026111712,
+      "source": "panda-direction-R21/horizontal-12-b",
+      "events": [
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.9600017555058,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": [
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.36000177450478,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46
+          ]
+        }
+      ],
+      "stable_end": 9409,
+      "old_tail": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.36000177450478,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.76000179350376,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 49,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 38.16000181250274,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 18,
+      "layout": 2026111704,
+      "source": "panda-direction-R21/horizontal-4-a",
+      "events": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.79600174771622,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.1960017667152,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47
+          ]
+        }
+      ],
+      "stable_end": 9367,
+      "old_tail": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.1960017667152,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.59600178571418,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 50,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.99600180471316,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 19,
+      "layout": 2026111704,
+      "source": "panda-direction-R21/horizontal-4-b",
+      "events": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.33200177317485,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.73200179217383,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47
+          ]
+        }
+      ],
+      "stable_end": 9501,
+      "old_tail": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.73200179217383,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 38.13200181117281,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 50,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 38.532001830171794,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 20,
+      "layout": 2026111707,
+      "source": "panda-direction-R21/horizontal-7-a",
+      "events": [
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.57600173726678,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": [
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.97600175626576,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46
+          ]
+        }
+      ],
+      "stable_end": 9312,
+      "old_tail": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.97600175626576,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.37600177526474,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 49,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.77600179426372,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 21,
+      "layout": 2026111707,
+      "source": "panda-direction-R21/horizontal-7-b",
+      "events": [
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.10000176215544,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": [
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.500001781154424,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46
+          ]
+        }
+      ],
+      "stable_end": 9443,
+      "old_tail": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 37.500001781154424,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.900001800153404,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 49,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 38.300001819152385,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 22,
+      "layout": 0,
+      "source": "panda-takeover-R26/high-0",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.448001731187105,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.848001750186086,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 9279,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.848001750186086,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.248001769185066,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.64800178818405,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 23,
+      "layout": 2026111707,
+      "source": "panda-takeover-R26/high-7",
+      "events": [
+        {
+          "event": 47,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.97200170857832,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.3720017275773,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47
+          ]
+        }
+      ],
+      "stable_end": 9159,
+      "old_tail": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.3720017275773,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.77200174657628,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 50,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.17200176557526,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 24,
+      "layout": 2026111712,
+      "source": "panda-takeover-R26/high-12",
+      "events": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 35.97600170876831,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.37600172776729,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": [
+            47,
+            48
+          ]
+        }
+      ],
+      "stable_end": 9160,
+      "old_tail": [
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.37600172776729,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 50,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 36.77600174676627,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 51,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.17600176576525,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            49,
+            50,
+            51
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 25,
+      "layout": 2026111701,
+      "source": "panda-takeover-R26/native-1",
+      "events": [
+        {
+          "event": 44,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.424001635052264,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            42,
+            43,
+            44
+          ],
+          "rgbd_frames": [
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.824001654051244,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": [
+            43,
+            44
+          ]
+        }
+      ],
+      "stable_end": 8778,
+      "old_tail": [
+        {
+          "event": 45,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 34.824001654051244,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            43,
+            44,
+            45
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 46,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 35.224001673050225,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            44,
+            45,
+            46
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 47,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 35.624001692049205,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            45,
+            46,
+            47
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 26,
+      "layout": 2026111707,
+      "source": "panda-takeover-R26/native-7",
+      "events": [
+        {
+          "event": 48,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.55600173631683,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            46,
+            47,
+            48
+          ],
+          "rgbd_frames": [
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.95600175531581,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": [
+            47,
+            48
+          ]
+        }
+      ],
+      "stable_end": 9308,
+      "old_tail": [
+        {
+          "event": 49,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 36.95600175531581,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            47,
+            48,
+            49
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 50,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 37.35600177431479,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            48,
+            49,
+            50
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 51,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 37.75600179331377,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            49,
+            50,
+            51
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    },
+    {
+      "idx": 27,
+      "layout": 2026111710,
+      "source": "panda-takeover-R26/native-10-archive",
+      "events": [
+        {
+          "event": 120,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "begin_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": null,
+          "after": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 53.94400256220251,
+          "states": {
+            "arm_0": "HELD",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            118,
+            119,
+            120
+          ],
+          "rgbd_frames": [
+            118,
+            119,
+            120
+          ]
+        },
+        {
+          "event": 121,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 54.344002581201494,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            119,
+            120,
+            121
+          ],
+          "rgbd_frames": [
+            119,
+            120
+          ]
+        }
+      ],
+      "stable_end": 13654,
+      "old_tail": [
+        {
+          "event": 121,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 100,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "public_time": 54.344002581201494,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            119,
+            120,
+            121
+          ],
+          "rgbd_frames": []
+        },
+        {
+          "event": 122,
+          "requests": [
+            {
+              "arm": "arm_0",
+              "object": "block_0",
+              "support": "table",
+              "op": "continue_release"
+            }
+          ],
+          "kind": "contact",
+          "ticks": 100,
+          "before": {
+            "kind": "release",
+            "cursor": 200,
+            "budget": 300,
+            "arms": [
+              "arm_0"
+            ]
+          },
+          "after": null,
+          "public_time": 54.744002600200474,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 100,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            120,
+            121,
+            122
+          ],
+          "rgbd_frames": []
+        }
+      ],
+      "old_after_clear": [
+        {
+          "event": 123,
+          "requests": [],
+          "kind": "move",
+          "ticks": null,
+          "before": null,
+          "after": null,
+          "public_time": 55.144002619199455,
+          "states": {
+            "arm_0": "FREE",
+            "arm_1": "HELD",
+            "arm_2": "HELD"
+          },
+          "accepted": true,
+          "steps": 50,
+          "previous_result": true,
+          "rgb_and_state_frames": [
+            121,
+            122,
+            123
+          ],
+          "rgbd_frames": []
+        }
+      ]
+    }
+  ]
+}
