@@ -11,6 +11,40 @@ sys.path.insert(0,str(B/"panda-rgbd-R30BC"))
 import collect as blue_collect
 pilot=blue_collect.pilot
 
+def bind_measured_targets(payload,src,i,obs):
+    """Rebind an archived teacher's relative wrist correction to public feedback."""
+    adjustment=obs["contact"].get("release_adjustment")
+    if payload["kind"]!="move" or not adjustment:
+        return payload,None
+    old=read(src/f"decision-{i:06}-request.json")["observation"]["contact"]["release_adjustment"]
+    if not old or old["arm"]!=adjustment["arm"]:
+        return payload,None
+    act=np.asarray(payload["action"]).reshape(3,8).copy()
+    with np.load(src/f"decision-{i:06}.npz") as archive:
+        if payload["action_type"]=="ee":
+            index=int(old["arm"][-1])
+            delta=act[:,:7]-archive["ee"]
+            reference_axes=[0,1,3,4,5,6]
+            old_reference=np.asarray(old["reference_pose"])
+            if not (np.allclose(np.delete(delta,index,axis=0),0,atol=1e-9,rtol=0)
+                    and np.allclose(act[index,reference_axes],old_reference[reference_axes],atol=1e-9,rtol=0)):
+                return payload,None
+            act[:,:7]=np.asarray(obs["ee"])
+            act[index,reference_axes]=np.asarray(adjustment["reference_pose"])[reference_axes]
+            measured_target=act[index,2]+delta[index,2]
+            old_increment=old["target_pose"][2]-(archive["ee"][index,2]+delta[index,2])
+            previous=adjustment["target_pose"][2]
+            # A zero increment in the teacher packet means retain the last Z target.
+            # For a descent retain both archived limits (increment and tracking).
+            act[index,2]=min(previous,max(previous-old_increment,measured_target))
+        else:
+            previous=archive["control_target"].reshape(3,8)
+            if not np.allclose(act[:,:7],previous[:,:7],atol=1e-9,rtol=0):
+                return payload,None
+            act[:,:7]=np.asarray(obs["control_target"]).reshape(3,8)[:,:7]
+    new=dict(payload,action=act.ravel().tolist())
+    return new,float(np.max(np.abs(np.asarray(payload["action"])-act.ravel())))
+
 def replay(case,out,result):
     folder=B/case["folder"]
     src=folder/"decisions"
@@ -39,6 +73,10 @@ def replay(case,out,result):
                 assert step==task._sim_step==obs["sim_step"]
             row=read(src/f"decision-{i:06}.json")
             p=row["payload"]
+            if case["name"].startswith("full") and result["attempt"]>=2:
+                p,change=bind_measured_targets(p,src,i,obs)
+                if change is not None:
+                    result.setdefault("measurement_bindings",[]).append([i,p["action_type"],change])
             n=len(task.factory_trace)
             guard.step(session,p)
             now=session.rows[-1]
@@ -84,7 +122,7 @@ if __name__=="__main__":
     if out.exists():
         sys.exit(0)
     out.mkdir()
-    result=dict(passed=False,source=case["name"])
+    result=dict(passed=False,source=case["name"],attempt=a)
     try:
         replay(case,out,result)
     except Exception:

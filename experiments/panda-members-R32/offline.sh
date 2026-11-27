@@ -10,11 +10,15 @@ while true; do
         "$py" -Bu prepare.py
     fi
     if (( ready==35 )); then
-        "$py" -Bu ablate.py
+        if [[ ! -s scores.json ]]; then
+            "$py" -Bu ablate.py
+        fi
+        "$py" -Bu verify.py
+        "$py" -Bu report.py
         sha256sum -c frozen.sha256
         break
     fi
-    if [[ -f queue.complete ]]; then
+    if [[ -f queue.complete ]] && python -c "from pathlib import Path; exit(any(not (p/'verdict.json').exists() for p in Path('.').glob('*-a4') if p.is_dir()))"; then
         echo "Collection ended with $ready of 35 admitted sources"
         exit 2
     fi

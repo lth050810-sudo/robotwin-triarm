@@ -1,0 +1,578 @@
+{
+  "attempts": {
+    "blue-00": [
+      {
+        "passed": true,
+        "last_event": 120,
+        "stable": 284,
+        "detail": null
+      }
+    ],
+    "blue-01": [
+      {
+        "passed": true,
+        "last_event": 46,
+        "stable": 283,
+        "detail": null
+      }
+    ],
+    "blue-02": [
+      {
+        "passed": true,
+        "last_event": 93,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-03": [
+      {
+        "passed": true,
+        "last_event": 43,
+        "stable": 280,
+        "detail": null
+      }
+    ],
+    "blue-04": [
+      {
+        "passed": true,
+        "last_event": 150,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-05": [
+      {
+        "passed": true,
+        "last_event": 141,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-06": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 279,
+        "detail": null
+      }
+    ],
+    "blue-07": [
+      {
+        "passed": true,
+        "last_event": 46,
+        "stable": 279,
+        "detail": null
+      }
+    ],
+    "blue-08": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 278,
+        "detail": null
+      }
+    ],
+    "blue-09": [
+      {
+        "passed": true,
+        "last_event": 46,
+        "stable": 280,
+        "detail": null
+      }
+    ],
+    "blue-10": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-11": [
+      {
+        "passed": true,
+        "last_event": 46,
+        "stable": 284,
+        "detail": null
+      }
+    ],
+    "blue-12": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 283,
+        "detail": null
+      }
+    ],
+    "blue-13": [
+      {
+        "passed": true,
+        "last_event": 46,
+        "stable": 283,
+        "detail": null
+      }
+    ],
+    "blue-14": [
+      {
+        "passed": true,
+        "last_event": 50,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-15": [
+      {
+        "passed": true,
+        "last_event": 50,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-16": [
+      {
+        "passed": true,
+        "last_event": 49,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-17": [
+      {
+        "passed": true,
+        "last_event": 49,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-18": [
+      {
+        "passed": true,
+        "last_event": 50,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-19": [
+      {
+        "passed": true,
+        "last_event": 50,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-20": [
+      {
+        "passed": true,
+        "last_event": 49,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-21": [
+      {
+        "passed": true,
+        "last_event": 49,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "blue-22": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 283,
+        "detail": null
+      }
+    ],
+    "blue-23": [
+      {
+        "passed": true,
+        "last_event": 50,
+        "stable": 284,
+        "detail": null
+      }
+    ],
+    "blue-24": [
+      {
+        "passed": true,
+        "last_event": 51,
+        "stable": 284,
+        "detail": null
+      }
+    ],
+    "blue-25": [
+      {
+        "passed": true,
+        "last_event": 47,
+        "stable": 278,
+        "detail": null
+      }
+    ],
+    "blue-26": [
+      {
+        "passed": true,
+        "last_event": 51,
+        "stable": 281,
+        "detail": null
+      }
+    ],
+    "blue-27": [
+      {
+        "passed": true,
+        "last_event": 123,
+        "stable": 282,
+        "detail": null
+      }
+    ],
+    "full-0": [
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    sys.exit(0)\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    if now[\"returned_accepted\"]!=row[\"returned_accepted\"]:\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 89, in <module>\n    else:\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 49, in replay\n    config[\"save_path\"]=str(out/\"unused\")\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 115,
+        "stable": 2570,
+        "detail": null
+      }
+    ],
+    "full-2026111701": [
+      {
+        "passed": false,
+        "last_event": 64,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    raise ValueError(f\"replay acceptance differs at {i}: {fb.get('reason')}\")\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    config=read(folder/\"binding.json\")[\"configuration\"]\nValueError: replay acceptance differs at 64: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 110,
+        "stable": 2720,
+        "detail": null
+      }
+    ],
+    "full-2026111704": [
+      {
+        "passed": false,
+        "last_event": 65,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    raise ValueError(f\"replay acceptance differs at {i}: {fb.get('reason')}\")\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    config=read(folder/\"binding.json\")[\"configuration\"]\nValueError: replay acceptance differs at 65: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 111,
+        "stable": 2673,
+        "detail": null
+      }
+    ],
+    "full-2026111707": [
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    sys.exit(0)\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    if now[\"returned_accepted\"]!=row[\"returned_accepted\"]:\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 89, in <module>\n    else:\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 49, in replay\n    config[\"save_path\"]=str(out/\"unused\")\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": false,
+        "last_event": 72,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 122, in <module>\n    replay(case,out,result)\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in replay\n    raise ValueError(f\"replay acceptance differs at {i}: {fb.get('reason')}\")\nValueError: replay acceptance differs at 72: Release adjustment target or cumulative budget exceeded\n"
+      },
+      {
+        "passed": true,
+        "last_event": 119,
+        "stable": 2839,
+        "detail": null
+      }
+    ],
+    "full-2026111710": [
+      {
+        "passed": false,
+        "last_event": 81,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    raise ValueError(f\"replay acceptance differs at {i}: {fb.get('reason')}\")\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    config=read(folder/\"binding.json\")[\"configuration\"]\nValueError: replay acceptance differs at 81: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 141,
+        "stable": 3222,
+        "detail": null
+      }
+    ],
+    "full-2026111712": [
+      {
+        "passed": false,
+        "last_event": 64,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    raise ValueError(f\"replay acceptance differs at {i}: {fb.get('reason')}\")\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    config=read(folder/\"binding.json\")[\"configuration\"]\nValueError: replay acceptance differs at 64: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 115,
+        "stable": 2850,
+        "detail": null
+      }
+    ],
+    "full-2026111714": [
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 82, in <module>\n    sys.exit(0)\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 48, in replay\n    if now[\"returned_accepted\"]!=row[\"returned_accepted\"]:\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": false,
+        "last_event": 48,
+        "stable": null,
+        "detail": "Traceback (most recent call last):\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 89, in <module>\n    else:\n  File \"/mnt/yy2607004_hs/robotwin-triarm/panda-members-R32/collect.py\", line 49, in replay\n    config[\"save_path\"]=str(out/\"unused\")\nValueError: replay acceptance differs at 48: Release adjustment must hold other arms at measured poses\n"
+      },
+      {
+        "passed": true,
+        "last_event": 118,
+        "stable": 2712,
+        "detail": null
+      }
+    ]
+  },
+  "sources": {
+    "2026111701": [
+      "blue-00",
+      "blue-04",
+      "blue-06",
+      "blue-10",
+      "blue-14",
+      "blue-15",
+      "blue-25",
+      "full-2026111701"
+    ],
+    "2026111707": [
+      "blue-01",
+      "blue-05",
+      "blue-09",
+      "blue-13",
+      "blue-20",
+      "blue-21",
+      "blue-23",
+      "blue-26",
+      "full-2026111707"
+    ],
+    "2026111714": [
+      "blue-02",
+      "blue-03",
+      "full-2026111714"
+    ],
+    "2026111712": [
+      "blue-07",
+      "blue-11",
+      "blue-16",
+      "blue-17",
+      "blue-24",
+      "full-2026111712"
+    ],
+    "2026111704": [
+      "blue-08",
+      "blue-12",
+      "blue-18",
+      "blue-19",
+      "full-2026111704"
+    ],
+    "0": [
+      "blue-22",
+      "full-0"
+    ],
+    "2026111710": [
+      "blue-27",
+      "full-2026111710"
+    ]
+  },
+  "shared_windows": 287,
+  "paired_files": {
+    "blue-00": {
+      ".json": "f01cd001538a14aaabbe0bc343057c12653f2138119dbdb36316c42fb222d75e",
+      ".npz": "8764dd703c80f43c7fe86646803057700b2e76f578cd62115f6dc83b94a7cdfb"
+    },
+    "blue-01": {
+      ".json": "bc3a9c022cc9355aa0f7328945457cec6568d7204bf80a159e7e4652426e6955",
+      ".npz": "e91c015b4ae1ef4712c360dfd89d39564ee4b7be6c926be8e0f6c2390b9bcbb6"
+    },
+    "blue-02": {
+      ".json": "f840917a86aaa27840ef5bb58cc60e58e55957fbb3633e13ff95a8f65d5adf7a",
+      ".npz": "6474bbeab57265f090f327e4c2074fe93fe9c9a2bd8494ddb61e7e1dd663578e"
+    },
+    "blue-03": {
+      ".json": "4fca166370bf1e6d18e290787d5db5384a2f71f3119d1c81607a4c35593dc59e",
+      ".npz": "bbaf745d395076e6ca8baaa8ea53b1e697e046852b9e2d5e822a15ace1735c7b"
+    },
+    "blue-04": {
+      ".json": "dd43c0bf8bf8116fdd47d6016a5b5cd19ba7a8237c17df77ea0a49646aa83472",
+      ".npz": "5b62f48ad34938eb32f51b88fad512174284f6acd651f2a2a21f4b7055a8a7c7"
+    },
+    "blue-05": {
+      ".json": "69e89b44572ae5bfdabdb421d9b0f372b1419bb893156ed592c226b463e83a95",
+      ".npz": "f0c54ecf91c0235e3476d965900465b19cca62a54b850354e5bb57804c5ad015"
+    },
+    "blue-06": {
+      ".json": "fa76a904fbe2c9bd556f921362e911b789e9ebf73c1d8a5b12c6284de6b981f8",
+      ".npz": "99b3e769b244a57e6b7870f063521b3e6bc8b87a8d14009f8b98ce618f42dfd7"
+    },
+    "blue-07": {
+      ".json": "65e3ce142e3b33e5990c181a5619a158b8fb8ec79c250f3d455ba21caf69055a",
+      ".npz": "e49b31a28c55a35b9d467a956887416f51c302ae37f2202bf50c2975f1cecff7"
+    },
+    "blue-08": {
+      ".json": "864e90885acfbdec6a0359de379a2f42d1e90962bb19c83a84e8a0e1323f3127",
+      ".npz": "d5d50cefe1474e026797b5cce924763f2d5bc879ae524f6504fcd5ae8710abca"
+    },
+    "blue-09": {
+      ".json": "3cb86bf96d92f57bd7b53c97dd28377f7189e2846617ad287cfabd8469b5ed93",
+      ".npz": "9545f746bc4c4b2a03df36f21c46475b4e7967566080789676f40008b0e4affa"
+    },
+    "blue-10": {
+      ".json": "e9292b1409f21e5df3e69ae40fba4e0b7ee3a5fbaf5835b2b90b6e23c121a33c",
+      ".npz": "d8a9c432e320c448962437f791ac184495b6a88357b5ba904b9ba6a25c548349"
+    },
+    "blue-11": {
+      ".json": "d60f2810a93c4a4e2943019442839a02aa19ecf1102eed96577903af404e2a4a",
+      ".npz": "8d3e63af3c621a14d6432a6b05929ac1dd7e4b7242462f2c3a7b9ae2c413da99"
+    },
+    "blue-12": {
+      ".json": "630246a795fe5e6ac802a0b7ce0687bb0476bfe318cf79d98e8d75a39d6c8e0b",
+      ".npz": "5300e2a22e4ad46c3f5867a79f5f370d452510804511ad2b505f9c4211e97c46"
+    },
+    "blue-13": {
+      ".json": "b820bea148613cec0da304fbcfe5298896b3164dfc17aece4e47fe4837aa0d0a",
+      ".npz": "90288ae54afe394b467e5455fba53a1ced5d602008a99d796d7366fdfa1acad7"
+    },
+    "blue-14": {
+      ".json": "da9d4218ff53ffac03982d075e29e7ef5d517c969754dc89f1d2bba69525b7e4",
+      ".npz": "92695f1b02171cf3ea01244e18fa981bc9359691b30e2137292ec769cc933678"
+    },
+    "blue-15": {
+      ".json": "a25873f5573a600f7ef2cfd23b97ddb2de86a838459ddf0e82bfb9a519e0ecda",
+      ".npz": "25ebc04523ad22c2a38ee85c7eeaaf581f396563ce10b4d3ef1fa460a54f3274"
+    },
+    "blue-16": {
+      ".json": "f844e66037ac0c295edacd4a7a1d9936ff7224123059907a1f6fb9ca6acb0eff",
+      ".npz": "f50aec5a500ed108484a8b08b646358f0fd3cac60d9e1c340d5236d357bf532f"
+    },
+    "blue-17": {
+      ".json": "582c0279fbd839818ceca6a9a3a1302facded46d3c2f0e236bae824033b91ab4",
+      ".npz": "aec2af69b5cad8ae687deb2ae0ea89ef7728495974d566764b9a1498d96aa5b5"
+    },
+    "blue-18": {
+      ".json": "a41e0649009ecbe0e7bcf26c5f73f9d308187065969f65e00f7b80778e316373",
+      ".npz": "6ffa41a76458d11853d8da58bd0ec19316a9bb5302c918a720a85c5d5b2162ce"
+    },
+    "blue-19": {
+      ".json": "2aa7a58c641cbb80894c6276d3bba0d4a696f1173c0ec106bee1d4edc3be28bf",
+      ".npz": "5007146b21a9d66729a8a999f82a9f70bb9ac8749d1c6fa5539d86b1b7920634"
+    },
+    "blue-20": {
+      ".json": "3410671a1339f320de9f072e130b525163137a7668a20f5f6bd3f5566e7a1dae",
+      ".npz": "0440ae719df5d5af53a494a0fe589f118251227463c5bbacd67c1b4888ae29c1"
+    },
+    "blue-21": {
+      ".json": "76e8df5087ee2b5c9348b48496f691add484f16c7cb6b8178a8129000e6b73d6",
+      ".npz": "e2ed78e8dec30f9bdf7a8ad175f1a79c772b25c963efac0ecda774cf0487d99a"
+    },
+    "blue-22": {
+      ".json": "c187f2349af6990e541f5478090ab5e8c3ecc2a6960b6653950a2fdd357100fc",
+      ".npz": "bd24a4ca49ba5ed287f7f0c3bbe91610bcade3b44f45adc183422b2a77348e51"
+    },
+    "blue-23": {
+      ".json": "b610a857fe611920c1b328adaf8bf55a38cbf40b84a6bf2219b5c6cce69b1f07",
+      ".npz": "5cdc69e0cb0455fc8c6bbbe392053827721f1e0f2270fbf7b16acec952305213"
+    },
+    "blue-24": {
+      ".json": "a44ec6cbabad7d4fdf50a4ce82d4b2df7428b5a199e09937efc0119ee9cae580",
+      ".npz": "f9ddc57e819442124f9c6e4005a5834947d4f12f9b83b1421b099681a02e5630"
+    },
+    "blue-25": {
+      ".json": "8d975ed0ff874f3537c477695c51a77ee696e09df3e3b5453d0e410c662dc163",
+      ".npz": "724f91455980e38db469f8569ff6865fdf9b28e8885cdaca1761cdc5061d213b"
+    },
+    "blue-26": {
+      ".json": "a2102c5eb82cfb6306170ede135552aef12ddf73a30665b7078a9b0ee3fdd0d6",
+      ".npz": "6a8b14e122411eba8f20d3640a0acdecb5aef27316b386f5c22960300335f6db"
+    },
+    "blue-27": {
+      ".json": "cfc8ebe030ee4ca76a0aeee69d49ce70b5e80028ad38bdb353b0f5eabb3ad33e",
+      ".npz": "4010ae5d7b6048b5908d68d8a6a9d5f155545ebe2f2f17a55ce24946605952e8"
+    },
+    "full-0": {
+      ".json": "48dcc3f6725c4b56de32e60bce2742bda2b4a06c7cfadafb4b10b0910858f9a9",
+      ".npz": "f6db71168d38336142c8e1d05088add4fb792bf2f4c67268b2b85f5e40eae7a0"
+    },
+    "full-2026111701": {
+      ".json": "8b826a3924b00317d6f6d3b239e0ce6f5d7bf39311d52351a2681cf622da4a00",
+      ".npz": "d39d0e013777fa8436f1d9acdd439943580a97f60b491f0dded09ec949d8b459"
+    },
+    "full-2026111704": {
+      ".json": "f56ae1997aec407aacb0a3be2b49cdbb3f64b02f0281e7367de56e74e7e5fd0b",
+      ".npz": "2363ad6667c6a71931c0d9e8993566c3e20dff63557d744e1226185e7d52573b"
+    },
+    "full-2026111707": {
+      ".json": "0f1cb9ca6fa8ad75a8cb1f98eb13426092c0a725f7f7fff2e32860d060fd8b3c",
+      ".npz": "8e4b932e85e611d90806bf113534d16077db900d3c72610cbe96419907782ede"
+    },
+    "full-2026111710": {
+      ".json": "15e34e076970e27e5f71f65689224e184cf3d128cecca88edb2ea85fe0904364",
+      ".npz": "07ecbd72bb09575435822d0258b046510f4eb0cb26da89310ea0cb969f899996"
+    },
+    "full-2026111712": {
+      ".json": "4c3cb0fb4a966e6fdb74db3802c363015d6b8a5eda91f1270fd889a12019d7b1",
+      ".npz": "7982a67038819693759ecac93f10c7db65b2e919e2d7c51cfe3bfec2db51f88e"
+    },
+    "full-2026111714": {
+      ".json": "7577369d6990cfa89aee5e09fdfc433b4000270c0d26a01427afb212de115dc9",
+      ".npz": "0683cc9eb1636af85cccd78b74f23a2da4fbfc578396dba5fc966c356c1aa57d"
+    }
+  },
+  "fold_weights": {
+    "folds/0-B.pt": "435c2b7a93a14b5c50d86cf35d99528e0ffc3f1eb7c75f67fdcf41123fb82364",
+    "folds/0-C.pt": "671f6c18453f04fef4b22d5dc6e051bda6c78b5f8a1449af882e7915518ee4ae",
+    "folds/0-D.pt": "d2868a59cb346b262ad204397c24edcdc7d59d73dc1834d140108487f1441dba",
+    "folds/2026111701-B.pt": "a09bbc57a59da073e78e87c8086b22ee88ea2eba0b9f68d2d18ebabd6fb43ebf",
+    "folds/2026111701-C.pt": "e7f29d6cd30fd139566007aba70ae015d9ebd3d8667ceb983c3ac18273092ae2",
+    "folds/2026111701-D.pt": "88c991ff5049cdde23d4b5895159886a8fdbae72073882e85dae9e8f814bdc4e",
+    "folds/2026111704-B.pt": "87acc05e391ee1409ea349e18ab018ab5b118f652adfb0d356f14b9b45d30ac6",
+    "folds/2026111704-C.pt": "10833422907e07356ce98d6c46880be95c1eb36136800ec5324288ebcd26b427",
+    "folds/2026111704-D.pt": "7bcff7392bf55c217e146de59c79786f7afb2dfe681fdc483a889bc3a20cfd15",
+    "folds/2026111707-B.pt": "806e2cc3357df15671b31377c1c40d900293f2baf00fffcec9e79ae8c0cd4874",
+    "folds/2026111707-C.pt": "a422ea5ce4459cbb1d4ab0f56c342fea384d2e70f8e336cae0af8bee6829c642",
+    "folds/2026111707-D.pt": "07e63c610c65d75da0c7f1dad5448a5bab26043593bedd00303fdbb6e86c1efa",
+    "folds/2026111710-B.pt": "30b62e486bdc96a188c12fae5e98f14e77ccfd701eed4afceb3589cf85ef35cd",
+    "folds/2026111710-C.pt": "94b97727c622a764203f9cd924efef2b81644f4e272d8342a5a59d3d88144ebd",
+    "folds/2026111710-D.pt": "2a43d63530d124797aaa2a661948af85f33407ca259804b365b8f56748f6460f",
+    "folds/2026111712-B.pt": "36662b3cfb911ae1e8d7797c67f8ab5d07bbf17b178f65eabc3ac6d8624f32e7",
+    "folds/2026111712-C.pt": "533177d39c6ea2fd5df925822607898cd7bbc0fbaca675ed41891a78e5c033fe",
+    "folds/2026111712-D.pt": "c339816a5185f82ba3967fc986abd6c54a37bdd8edf2ea0516688d80886c824f",
+    "folds/2026111714-B.pt": "1d69c6aa020d99e1bd0d4adc95d81610f713cdbd6e938a4bedaf0e796ee2ff92",
+    "folds/2026111714-C.pt": "bba636c7689753bf448f40c3a14499aaee312b8b0286f92d42d00e2330718112",
+    "folds/2026111714-D.pt": "c757f798c5033956c2cd69523186e8af2ed68d8d9319f440c16a789ee05e2ab5"
+  },
+  "max_source_pair_p95_mm": {
+    "head_camera+left_camera": 0.054831689411196295,
+    "head_camera+right_camera": 0.054792335461741004,
+    "head_camera+third_camera": 0.05152032306283445,
+    "left_camera+right_camera": 0.003350918886062004,
+    "left_camera+third_camera": 0.0029514563995007848,
+    "right_camera+third_camera": 0.0029417036339225433
+  },
+  "frozen_continuation_reference_sha": "1ecf9e34be0af5a97e305dc5a1aeaca42334ddd3d7257b37d75463e85f7bc5f9",
+  "results_sha": "6c77269afd6f6f009c026818a2d635caf651f4f86379b8b5283e2af3276c92ce",
+  "predictions_sha": "98126cbbab6e75ae630de229698f77cdbb9f3dee6e6b85006f2c6edf23fe4107"
+}

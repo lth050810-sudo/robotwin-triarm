@@ -54,7 +54,9 @@ def syntax(k,m,s,ticks):
     return [],None
 
 def assess(rows):
-    c=Counter()
+    c=Counter({key:0 for key in ("multi_release","missing_support","other_syntax","syntax_invalid",
+                                  "move_omission","move_with_wrong_kind","extra_move_arms","dual_hold_move_n",
+                                  "dual_hold_move_member_ok","triple_hold_move_n","triple_hold_move_member_ok")})
     blue=defaultdict(dict)
     for r in rows:
         k,m,s=r["pred"]
@@ -72,6 +74,12 @@ def assess(rows):
         if r["kind"]<2:
             c["teacher_moves"]+=1
             c["move_omission"]+=int(k<2 and r["member"] & ~m != 0)
+            c["extra_move_arms"]+=int(k<2 and m & ~r["member"] != 0)
+            c["move_with_wrong_kind"]+=int(k>=2)
+            if r["member"].bit_count() in (2,3):
+                key="dual_hold_move" if r["member"].bit_count()==2 else "triple_hold_move"
+                c[key+"_n"]+=1
+                c[key+"_member_ok"]+=int(k<2 and m==r["member"])
         if r["kind"] in (6,7):
             key=("blue","red","green")[r["arm"]]
             c[key+"_release_n"]+=1
@@ -167,8 +175,9 @@ def run():
             folds[int(seed)][name]=assess(test)
             preds[name].extend(test)
     total={g:assess(v) for g,v in preds.items()}
-    a,d=total["A"],total["D"]
-    gate=dict(complete=len(rows)==287 and d["blue_pairs"]==28,
+    a=total["A"]
+    def compare(d):
+        return dict(complete=len(rows)==287 and d["blue_pairs"]==28,
               both=d["two_continues"]>=max(26,a["two_continues"]),second=d["p200_exact"]==28,
               clear=d["false_continue_cleared"]==0,blue_begin=d["begin_exact"]>=a["begin_exact"],
               blue_full_move=d["complete_move"]>=a["complete_move"],blue_pair=d["pair_correct"]>=a["pair_correct"],
@@ -176,8 +185,10 @@ def run():
               red_green_by_phase=all(d[c+"_"+p+"_exact"]>=a[c+"_"+p+"_exact"] for c in ("red","green") for p in ("begin","p100","p200")),
               fewer_missing=d["move_omission"]<a["move_omission"],fewer_multi=d["multi_release"]<a["multi_release"],
               grammar=d["syntax_invalid"]<=a["syntax_invalid"])
+    gates={g:compare(total[g]) for g in "BCD"}
+    gate=gates["D"]
     save(J/"heldout.json",preds)
-    save(J/"scores.json",dict(folds=folds,total=total,gate=gate,passed=all(gate.values()),
+    save(J/"scores.json",dict(folds=folds,total=total,gates=gates,gate=gate,passed=all(gate.values()),
                               row_sha256=hashlib.sha256(repr([(r["source"],r["event"]) for r in rows]).encode()).hexdigest()))
 if __name__=="__main__":
     run()
