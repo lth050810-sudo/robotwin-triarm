@@ -1,0 +1,322 @@
+{
+  "60->60": {
+    "red_low": [
+      -20.833572116340868,
+      -27.093255440788514,
+      117.10828971987205
+    ],
+    "red_high": [
+      30.94454383673697,
+      23.386433288776463,
+      168.72273626130286
+    ],
+    "red_xy_mm": 6.988054893504618,
+    "red_gap_mm": 67.10828971987205,
+    "archive_gap": 67.12112499532175,
+    "archive_xy": 6.999726423700234,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 229,
+          "largest_component": 229
+        },
+        "blue": {
+          "pixels": 676,
+          "largest_component": 676
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10067,
+          "largest_component": 10067
+        },
+        "blue": {
+          "pixels": 5837,
+          "largest_component": 5837
+        }
+      }
+    },
+    "conservative_xy_max": 52.057134259600986,
+    "conservative_z_max": 203.8236653737656
+  },
+  "60->61": {
+    "red_low": [
+      -21.348361828662515,
+      -16.783529160468152,
+      89.13743792393711
+    ],
+    "red_high": [
+      29.436955228981606,
+      33.46417237372937,
+      139.9301721816737
+    ],
+    "red_xy_mm": 10.308013817502497,
+    "red_gap_mm": 39.137437923937114,
+    "archive_gap": 39.146991324526034,
+    "archive_xy": 10.385598926899373,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 167,
+          "largest_component": 167
+        },
+        "blue": {
+          "pixels": 527,
+          "largest_component": 527
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10060,
+          "largest_component": 10060
+        },
+        "blue": {
+          "pixels": 6759,
+          "largest_component": 6759
+        }
+      }
+    },
+    "conservative_xy_max": 55.443006762800124,
+    "conservative_z_max": 175.8495317029699
+  },
+  "60->62": {
+    "red_low": [
+      22.935211668351474,
+      -28.06521443676795,
+      50.023063147256195
+    ],
+    "red_high": [
+      85.28270646840416,
+      22.042201973828615,
+      112.33035408054089
+    ],
+    "red_xy_mm": 55.91313533435468,
+    "red_gap_mm": 0.023063147256195293,
+    "archive_gap": 0.03290085851970215,
+    "archive_xy": 55.90245037576702,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 322,
+          "largest_component": 322
+        },
+        "blue": {
+          "pixels": 841,
+          "largest_component": 841
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10044,
+          "largest_component": 10044
+        },
+        "blue": {
+          "pixels": 32890,
+          "largest_component": 32890
+        }
+      }
+    },
+    "conservative_xy_max": 100.95996810531081,
+    "conservative_z_max": 136.73544123696357
+  },
+  "60->69": {
+    "red_low": [
+      -31.209503151330296,
+      -31.622377507610476,
+      89.77527861292663
+    ],
+    "red_high": [
+      20.114148909888037,
+      19.502745936896442,
+      140.57430020477648
+    ],
+    "red_xy_mm": 6.99498783922895,
+    "red_gap_mm": 39.77527861292663,
+    "archive_gap": 39.78578987742476,
+    "archive_xy": 6.968712027670793,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 108,
+          "largest_component": 108
+        },
+        "blue": {
+          "pixels": 198,
+          "largest_component": 198
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10071,
+          "largest_component": 10071
+        },
+        "blue": {
+          "pixels": 4101,
+          "largest_component": 4101
+        }
+      }
+    },
+    "conservative_xy_max": 52.026340456828024,
+    "conservative_z_max": 176.48833025586862
+  },
+  "61->60": {
+    "red_low": [
+      -20.832504129382293,
+      -27.007501039092045,
+      117.11792235774736
+    ],
+    "red_high": [
+      30.946411149080447,
+      23.472165800371,
+      168.7327819274185
+    ],
+    "red_xy_mm": 6.9713801833328235,
+    "red_gap_mm": 67.11792235774736,
+    "archive_gap": 67.12112499532175,
+    "archive_xy": 6.999726423700234,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 229,
+          "largest_component": 229
+        },
+        "blue": {
+          "pixels": 676,
+          "largest_component": 676
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10054,
+          "largest_component": 10054
+        },
+        "blue": {
+          "pixels": 5838,
+          "largest_component": 5838
+        }
+      }
+    },
+    "conservative_xy_max": 52.057134259600986,
+    "conservative_z_max": 203.8236653737656
+  },
+  "61->61": {
+    "red_low": [
+      -21.347811757856533,
+      -16.698032055956144,
+      89.14737435748572
+    ],
+    "red_high": [
+      29.438313387844033,
+      33.55005689168665,
+      139.94093142881837
+    ],
+    "red_xy_mm": 10.380610430824461,
+    "red_gap_mm": 39.14737435748572,
+    "archive_gap": 39.146991324526034,
+    "archive_xy": 10.385598926899373,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 167,
+          "largest_component": 167
+        },
+        "blue": {
+          "pixels": 527,
+          "largest_component": 527
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10076,
+          "largest_component": 10076
+        },
+        "blue": {
+          "pixels": 6759,
+          "largest_component": 6759
+        }
+      }
+    },
+    "conservative_xy_max": 55.443006762800124,
+    "conservative_z_max": 175.8495317029699
+  },
+  "61->62": {
+    "red_low": [
+      22.933011888378672,
+      -27.979297517814604,
+      50.03321216086253
+    ],
+    "red_high": [
+      85.27996601524276,
+      22.1277317181701,
+      112.33983282283437
+    ],
+    "red_xy_mm": 55.90819083724573,
+    "red_gap_mm": 0.03321216086253287,
+    "archive_gap": 0.03290085851970215,
+    "archive_xy": 55.90245037576702,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 322,
+          "largest_component": 322
+        },
+        "blue": {
+          "pixels": 841,
+          "largest_component": 841
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10044,
+          "largest_component": 10044
+        },
+        "blue": {
+          "pixels": 32889,
+          "largest_component": 32889
+        }
+      }
+    },
+    "conservative_xy_max": 100.95996810531081,
+    "conservative_z_max": 136.73544123696357
+  },
+  "61->69": {
+    "red_low": [
+      -31.207766027746075,
+      -31.536939098882975,
+      89.78550460574822
+    ],
+    "red_high": [
+      20.116689949818145,
+      19.58857510228841,
+      140.58535162796827
+    ],
+    "red_xy_mm": 6.921207895939997,
+    "red_gap_mm": 39.785504605748216,
+    "archive_gap": 39.78578987742476,
+    "archive_xy": 6.968712027670793,
+    "views": {
+      "head_camera": {
+        "red": {
+          "pixels": 108,
+          "largest_component": 108
+        },
+        "blue": {
+          "pixels": 198,
+          "largest_component": 198
+        }
+      },
+      "right_camera": {
+        "red": {
+          "pixels": 10066,
+          "largest_component": 10066
+        },
+        "blue": {
+          "pixels": 4101,
+          "largest_component": 4101
+        }
+      }
+    },
+    "conservative_xy_max": 52.026340456828024,
+    "conservative_z_max": 176.48833025586862
+  }
+}

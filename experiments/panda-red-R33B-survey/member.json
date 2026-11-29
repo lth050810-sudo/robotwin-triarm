@@ -1,0 +1,573 @@
+{
+  "51": {
+    "kind": 0,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": true,
+      "safety_abort": false,
+      "reason": null,
+      "executed_steps": 98
+    },
+    "prior_reason": null,
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.7658532857894897,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "scores": {
+      "winner": 6,
+      "all": 0.34465286135673523,
+      "red_green": 5.7557878494262695,
+      "margin": -5.411135196685791
+    }
+  },
+  "52": {
+    "kind": 1,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Gripper targets must be in [0, 1]",
+    "features": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 7,
+      "all": 4.661661148071289,
+      "red_green": 4.648774147033691,
+      "margin": 0.012887001037597656
+    },
+    "only_change_to_move_qpos": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    },
+    "training_teacher_action": {
+      "exact": 0,
+      "same_action_held_pending": 6,
+      "members": {
+        "6": 6
+      }
+    },
+    "evaluation_r31_action": {
+      "exact": 0,
+      "same_action_held_pending": 4,
+      "members": {
+        "6": 4
+      }
+    }
+  },
+  "53": {
+    "kind": 1,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Move must identify every held object",
+    "features": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 7,
+      "all": 4.661661148071289,
+      "red_green": 4.648774147033691,
+      "margin": 0.012887001037597656
+    },
+    "only_change_to_move_qpos": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    },
+    "training_teacher_action": {
+      "exact": 0,
+      "same_action_held_pending": 6,
+      "members": {
+        "6": 6
+      }
+    },
+    "evaluation_r31_action": {
+      "exact": 0,
+      "same_action_held_pending": 4,
+      "members": {
+        "6": 4
+      }
+    }
+  },
+  "54": {
+    "kind": 0,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Move must identify every held object",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    }
+  },
+  "63": {
+    "kind": 0,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Release needs client approach: gap_m=3.290085851970215e-05",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    }
+  },
+  "74": {
+    "kind": 6,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": true,
+      "safety_abort": false,
+      "reason": null,
+      "executed_steps": 143
+    },
+    "prior_reason": null,
+    "features": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.8283022046089172,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "scores": {
+      "winner": 2,
+      "all": -3.7411139011383057,
+      "red_green": 0.5568214654922485,
+      "margin": -4.297935485839844
+    }
+  },
+  "75": {
+    "kind": 1,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Release needs client approach: gap_m=0.03648223035714293",
+    "features": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 7,
+      "all": 4.661661148071289,
+      "red_green": 4.648774147033691,
+      "margin": 0.012887001037597656
+    },
+    "only_change_to_move_qpos": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    },
+    "training_teacher_action": {
+      "exact": 0,
+      "same_action_held_pending": 6,
+      "members": {
+        "6": 6
+      }
+    },
+    "evaluation_r31_action": {
+      "exact": 0,
+      "same_action_held_pending": 4,
+      "members": {
+        "6": 4
+      }
+    }
+  },
+  "76": {
+    "kind": 1,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Move must identify every held object",
+    "features": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 7,
+      "all": 4.661661148071289,
+      "red_green": 4.648774147033691,
+      "margin": 0.012887001037597656
+    },
+    "only_change_to_move_qpos": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    },
+    "training_teacher_action": {
+      "exact": 0,
+      "same_action_held_pending": 6,
+      "members": {
+        "6": 6
+      }
+    },
+    "evaluation_r31_action": {
+      "exact": 0,
+      "same_action_held_pending": 4,
+      "members": {
+        "6": 4
+      }
+    }
+  },
+  "77": {
+    "kind": 0,
+    "contact": {
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "pending": null
+    },
+    "feedback": {
+      "accepted": false,
+      "safety_abort": false,
+      "reason": {
+        "code": "request_rejected"
+      },
+      "executed_steps": 0
+    },
+    "prior_reason": "Move must identify every held object",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scores": {
+      "winner": 6,
+      "all": 3.724571704864502,
+      "red_green": 5.276655673980713,
+      "margin": -1.552083969116211
+    }
+  }
+}
