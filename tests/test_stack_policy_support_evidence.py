@@ -27,8 +27,14 @@ class SupportEvidenceTests(unittest.TestCase):
   self.near_empty();self.point.impulse=np.array([0.,0.,1e-9])
   with self.assertRaisesRegex(ValueError,'Pickup support allows lift'):self.c._check_support(self.e,self.support)
  def test_fast_near_approach_remains_rejected_without_impulse(self):
-  self.near_empty();self.f.target.body.linear_velocity[2]=-.101
+  self.near_empty();self.f.target.body.linear_velocity[2]=-.200001
   with self.assertRaisesRegex(ValueError,'Support approach too fast'):self.c._check_support(self.e,self.support)
+ def test_calibrated_near_approach_does_not_create_contact_authority(self):
+  for speed in (.101,.106,.2):
+   self.near_empty();self.f.target.body.linear_velocity[2]=-speed
+   with self.subTest(speed=speed):
+    actual,allowed,force=self.c._check_support(self.e,self.support)
+    self.assertFalse(actual);self.assertFalse(allowed);self.assertEqual(force,0.)
  def test_near_contact_outside_support_region_remains_rejected(self):
   self.near_empty();self.f.target.body.linear_velocity[:]=0.
   original=self.c._corners

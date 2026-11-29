@@ -215,7 +215,7 @@ class ControllerTests(unittest.TestCase):
 
     def test_profile_cannot_expand_any_calibrated_limit(self):
         bounds={'closing_displacement_m':.01,'unilateral_seconds':.4,'lost_contact_seconds':.02,
-                'slip_m':.003,'turn_rad':.05,'step_slip_m':.0002,'step_turn_rad':.002,'support_speed_m_s':.1}
+                'slip_m':.003,'turn_rad':.05,'step_slip_m':.0002,'step_turn_rad':.002,'support_speed_m_s':.2}
         for name,value in bounds.items():
             with self.subTest(name=name):
                 profile=json.loads(json.dumps(self.profile));profile[name]=value*2

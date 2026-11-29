@@ -46,7 +46,7 @@ def model_reason(reason):
         try:
             gap=float(reason[len(prefix):])
             if math.isfinite(gap) and .0003<gap<=.003:
-                return dict(code='release_approach_required',gap_m=gap)
+                return dict(code='release_approach_required')
         except ValueError:pass
     # Do not recursively expose a full engineering result or arbitrary free text.
     return dict(code='request_rejected')

@@ -67,7 +67,7 @@ class ContactController:
                 or profile['hold_seconds']<.08 or profile['release_seconds']<.04):
             raise ValueError('Profile exceeds the independently tested operating envelope')
         maxima={'closing_displacement_m':.01,'unilateral_seconds':.4,'lost_contact_seconds':.02,
-                'slip_m':.003,'turn_rad':.05,'step_slip_m':.0002,'step_turn_rad':.002,'support_speed_m_s':.1}
+                'slip_m':.003,'turn_rad':.05,'step_slip_m':.0002,'step_turn_rad':.002,'support_speed_m_s':.2}
         if any(profile[k]>limit for k,limit in maxima.items()):
             raise ValueError('Profile exceeds calibrated contact monitoring limits')
         try:

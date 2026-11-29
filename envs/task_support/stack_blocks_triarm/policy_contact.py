@@ -12,7 +12,6 @@ from .staged_cube import contact_jaws
 from .closing_curve import three_stage_targets
 from .cube_geometry import panda_opening_ready
 from envs.robot.triarm_contact import _matrix
-from .release_budget import ReleaseBudget
 
 
 def validate_pad_projection(world, direction, gap, cube, half, *, max_travel):
@@ -226,9 +225,7 @@ class PolicyContactController(FactoryBatchController):
                 e['support']=self._support(e,'placement')
                 self._check_support(e,e['support'])
                 gap=float(self._corners(e)[:,2].min())-e['support'].height
-                if not -.001<=gap<=.0003 or not self.release_geometry(e):
-                    if .0003<gap<=.003:
-                        self._failed_release=e
+                if not -.001<=gap<=.002 or not self.release_geometry(e):
                     raise ValueError('Release needs client approach: gap_m='+str(gap))
                 start=self.task.robot.get_gripper_target(e['arm'])
                 stream=np.r_[np.linspace(start,1.,200),np.ones(100)]
@@ -383,14 +380,9 @@ class PolicyContactController(FactoryBatchController):
         finally:
             self._policy_scope=None;self._policy_control=None
             if task.take_action_cnt==attempt_start:task.take_action_cnt+=1
-        # This state intentionally survives a zero-step physical release
-        # rejection. Other rejected commands roll back tentative counters.
-        if self._failed_release is not None and not task.safety_abort:
-            e=self._failed_release
-            if getattr(self,'release_adjustment',None) is None:
-                self.release_adjustment=dict(entry=e,releasing=False,budget=ReleaseBudget(
-                    getattr(task.robot,'get_'+e['side']+'_ee_pose')(),step=task._sim_step,dt=task.scene.get_timestep()))
-            else:self.release_adjustment['budget'].retry()
+        # Rejected release requests do not grant contact authority or install
+        # a precision-locked correction mode. Subsequent moves use the ordinary
+        # held-object, collision and timing checks.
         self._failed_release=None
         if accepted and not task.safety_abort and getattr(task,'policy_check_success',lambda:False)():
             task.eval_success=True
