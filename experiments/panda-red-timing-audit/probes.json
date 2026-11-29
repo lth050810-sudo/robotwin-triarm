@@ -1,0 +1,522 @@
+{
+  "motion": {
+    "all": {
+      "n": 141,
+      "moves": 120,
+      "starts": 21,
+      "early": 34,
+      "correct_start": 15,
+      "auc": 0.7575
+    },
+    "near": {
+      "n": 110,
+      "moves": 89,
+      "starts": 21,
+      "early": 32,
+      "correct_start": 15,
+      "auc": 0.7245
+    },
+    "pairs_ranked": 19,
+    "pairs_both": 5,
+    "families": {
+      "original": {
+        "n": 28,
+        "moves": 21,
+        "starts": 7,
+        "early": 3,
+        "correct_start": 6,
+        "auc": 0.8367
+      },
+      "xy": {
+        "n": 58,
+        "moves": 51,
+        "starts": 7,
+        "early": 13,
+        "correct_start": 5,
+        "auc": 0.7619
+      },
+      "high": {
+        "n": 55,
+        "moves": 48,
+        "starts": 7,
+        "early": 18,
+        "correct_start": 4,
+        "auc": 0.6667
+      }
+    },
+    "folds": {
+      "0": {
+        "n": 11,
+        "moves": 8,
+        "starts": 3,
+        "early": 0,
+        "correct_start": 0,
+        "auc": 0.3333
+      },
+      "2026111701": {
+        "n": 15,
+        "moves": 12,
+        "starts": 3,
+        "early": 1,
+        "correct_start": 1,
+        "auc": 0.8333
+      },
+      "2026111704": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 6,
+        "correct_start": 2,
+        "auc": 0.75
+      },
+      "2026111707": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 8,
+        "correct_start": 3,
+        "auc": 1.0
+      },
+      "2026111710": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 6,
+        "correct_start": 3,
+        "auc": 0.9333
+      },
+      "2026111712": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 9,
+        "correct_start": 3,
+        "auc": 0.9333
+      },
+      "2026111714": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9333
+      }
+    }
+  },
+  "receipt": {
+    "all": {
+      "n": 141,
+      "moves": 120,
+      "starts": 21,
+      "early": 70,
+      "correct_start": 18,
+      "auc": 0.6294
+    },
+    "near": {
+      "n": 110,
+      "moves": 89,
+      "starts": 21,
+      "early": 56,
+      "correct_start": 18,
+      "auc": 0.5966
+    },
+    "pairs_ranked": 9,
+    "pairs_both": 9,
+    "families": {
+      "original": {
+        "n": 28,
+        "moves": 21,
+        "starts": 7,
+        "early": 0,
+        "correct_start": 6,
+        "auc": 0.966
+      },
+      "xy": {
+        "n": 58,
+        "moves": 51,
+        "starts": 7,
+        "early": 37,
+        "correct_start": 6,
+        "auc": 0.521
+      },
+      "high": {
+        "n": 55,
+        "moves": 48,
+        "starts": 7,
+        "early": 33,
+        "correct_start": 6,
+        "auc": 0.5357
+      }
+    },
+    "folds": {
+      "0": {
+        "n": 11,
+        "moves": 8,
+        "starts": 3,
+        "early": 3,
+        "correct_start": 0,
+        "auc": 0.25
+      },
+      "2026111701": {
+        "n": 15,
+        "moves": 12,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.7778
+      },
+      "2026111704": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 13,
+        "correct_start": 3,
+        "auc": 0.8
+      },
+      "2026111707": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 13,
+        "correct_start": 3,
+        "auc": 0.7
+      },
+      "2026111710": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 11,
+        "correct_start": 3,
+        "auc": 0.7667
+      },
+      "2026111712": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 13,
+        "correct_start": 3,
+        "auc": 0.8
+      },
+      "2026111714": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 13,
+        "correct_start": 3,
+        "auc": 0.6833
+      }
+    }
+  },
+  "request": {
+    "all": {
+      "n": 141,
+      "moves": 120,
+      "starts": 21,
+      "early": 26,
+      "correct_start": 16,
+      "auc": 0.8302
+    },
+    "near": {
+      "n": 110,
+      "moves": 89,
+      "starts": 21,
+      "early": 25,
+      "correct_start": 16,
+      "auc": 0.7991
+    },
+    "pairs_ranked": 18,
+    "pairs_both": 16,
+    "families": {
+      "original": {
+        "n": 28,
+        "moves": 21,
+        "starts": 7,
+        "early": 0,
+        "correct_start": 6,
+        "auc": 0.9286
+      },
+      "xy": {
+        "n": 58,
+        "moves": 51,
+        "starts": 7,
+        "early": 11,
+        "correct_start": 5,
+        "auc": 0.7899
+      },
+      "high": {
+        "n": 55,
+        "moves": 48,
+        "starts": 7,
+        "early": 15,
+        "correct_start": 5,
+        "auc": 0.75
+      }
+    },
+    "folds": {
+      "0": {
+        "n": 11,
+        "moves": 8,
+        "starts": 3,
+        "early": 0,
+        "correct_start": 0,
+        "auc": 0.4375
+      },
+      "2026111701": {
+        "n": 15,
+        "moves": 12,
+        "starts": 3,
+        "early": 2,
+        "correct_start": 1,
+        "auc": 0.8889
+      },
+      "2026111704": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9667
+      },
+      "2026111707": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9667
+      },
+      "2026111710": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 8,
+        "correct_start": 3,
+        "auc": 0.8667
+      },
+      "2026111712": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9667
+      },
+      "2026111714": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9083
+      }
+    }
+  },
+  "motion+receipt": {
+    "all": {
+      "n": 141,
+      "moves": 120,
+      "starts": 21,
+      "early": 31,
+      "correct_start": 15,
+      "auc": 0.7714
+    },
+    "near": {
+      "n": 110,
+      "moves": 89,
+      "starts": 21,
+      "early": 30,
+      "correct_start": 15,
+      "auc": 0.7426
+    },
+    "pairs_ranked": 18,
+    "pairs_both": 8,
+    "families": {
+      "original": {
+        "n": 28,
+        "moves": 21,
+        "starts": 7,
+        "early": 0,
+        "correct_start": 6,
+        "auc": 0.8844
+      },
+      "xy": {
+        "n": 58,
+        "moves": 51,
+        "starts": 7,
+        "early": 14,
+        "correct_start": 5,
+        "auc": 0.7591
+      },
+      "high": {
+        "n": 55,
+        "moves": 48,
+        "starts": 7,
+        "early": 17,
+        "correct_start": 4,
+        "auc": 0.6756
+      }
+    },
+    "folds": {
+      "0": {
+        "n": 11,
+        "moves": 8,
+        "starts": 3,
+        "early": 0,
+        "correct_start": 0,
+        "auc": 0.2917
+      },
+      "2026111701": {
+        "n": 15,
+        "moves": 12,
+        "starts": 3,
+        "early": 1,
+        "correct_start": 1,
+        "auc": 0.8889
+      },
+      "2026111704": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 5,
+        "correct_start": 2,
+        "auc": 0.7667
+      },
+      "2026111707": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 7,
+        "correct_start": 3,
+        "auc": 1.0
+      },
+      "2026111710": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 6,
+        "correct_start": 3,
+        "auc": 0.95
+      },
+      "2026111712": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 8,
+        "correct_start": 3,
+        "auc": 0.95
+      },
+      "2026111714": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.95
+      }
+    }
+  },
+  "motion+receipt+request": {
+    "all": {
+      "n": 141,
+      "moves": 120,
+      "starts": 21,
+      "early": 22,
+      "correct_start": 17,
+      "auc": 0.8393
+    },
+    "near": {
+      "n": 110,
+      "moves": 89,
+      "starts": 21,
+      "early": 22,
+      "correct_start": 17,
+      "auc": 0.8154
+    },
+    "pairs_ranked": 18,
+    "pairs_both": 17,
+    "families": {
+      "original": {
+        "n": 28,
+        "moves": 21,
+        "starts": 7,
+        "early": 0,
+        "correct_start": 6,
+        "auc": 0.8912
+      },
+      "xy": {
+        "n": 58,
+        "moves": 51,
+        "starts": 7,
+        "early": 8,
+        "correct_start": 6,
+        "auc": 0.8571
+      },
+      "high": {
+        "n": 55,
+        "moves": 48,
+        "starts": 7,
+        "early": 14,
+        "correct_start": 5,
+        "auc": 0.747
+      }
+    },
+    "folds": {
+      "0": {
+        "n": 11,
+        "moves": 8,
+        "starts": 3,
+        "early": 0,
+        "correct_start": 0,
+        "auc": 0.4583
+      },
+      "2026111701": {
+        "n": 15,
+        "moves": 12,
+        "starts": 3,
+        "early": 1,
+        "correct_start": 3,
+        "auc": 0.9444
+      },
+      "2026111704": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 2,
+        "auc": 0.9
+      },
+      "2026111707": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 5,
+        "correct_start": 3,
+        "auc": 1.0
+      },
+      "2026111710": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 3,
+        "correct_start": 3,
+        "auc": 0.95
+      },
+      "2026111712": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 5,
+        "correct_start": 3,
+        "auc": 1.0
+      },
+      "2026111714": {
+        "n": 23,
+        "moves": 20,
+        "starts": 3,
+        "early": 4,
+        "correct_start": 3,
+        "auc": 0.9833
+      }
+    }
+  }
+}
