@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-timing-R33B2/evaluate.py", line 110, in <module>
+    verify_saved()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-timing-R33B2/evaluate.py", line 26, in verify_saved
+    np.testing.assert_array_equal(x[i],expect)
+  File "/usr/local/lib/python3.10/dist-packages/numpy/testing/_private/utils.py", line 985, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/usr/local/lib/python3.10/dist-packages/numpy/testing/_private/utils.py", line 862, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 1 / 5 (20%)
+Max absolute difference: 5.55111512e-17
+Max relative difference: 2.00540038e-16
+ x: array([0.277055, 0.276808, 0.003421, 1.      , 1.      ])
+ y: array([0.277055, 0.276808, 0.003421, 1.      , 1.      ])

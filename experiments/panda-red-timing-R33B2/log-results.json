@@ -1,0 +1,2111 @@
+{
+  "metrics": {
+    "original": {
+      "multi_release": 0,
+      "missing_support": 0,
+      "other_syntax": 0,
+      "syntax_invalid": 0,
+      "move_omission": 0,
+      "move_with_wrong_kind": 11,
+      "extra_move_arms": 0,
+      "dual_hold_move_n": 56,
+      "dual_hold_move_member_ok": 52,
+      "triple_hold_move_n": 49,
+      "triple_hold_move_member_ok": 46,
+      "windows": 287,
+      "member_exact": 274,
+      "support_exact": 287,
+      "teacher_moves": 140,
+      "blue_release_n": 105,
+      "blue_release_exact": 101,
+      "blue_begin_exact": 31,
+      "blue_p100_exact": 35,
+      "blue_p200_exact": 35,
+      "red_release_n": 21,
+      "red_release_exact": 19,
+      "red_begin_exact": 5,
+      "red_p100_exact": 7,
+      "red_p200_exact": 7,
+      "green_release_n": 21,
+      "green_release_exact": 17,
+      "green_begin_exact": 3,
+      "green_p100_exact": 7,
+      "green_p200_exact": 7,
+      "blue_pairs": 28,
+      "p100_exact": 28,
+      "p200_exact": 28,
+      "begin_exact": 27,
+      "two_continues": 28,
+      "false_continue_cleared": 0,
+      "early": 2,
+      "complete_move": 26,
+      "pair_correct": 26
+    },
+    "red": {
+      "moves": 21,
+      "correct_move_kind": 17,
+      "early_begin": 4,
+      "complete_moves": 15,
+      "designated": 0,
+      "designated_early": 0,
+      "designated_chose_move": 0,
+      "starts": 7,
+      "chose_begin": 5,
+      "complete_begin": 5,
+      "release_confusion": {
+        "tp": 5,
+        "fn": 2,
+        "fp": 4,
+        "tn": 17
+      }
+    },
+    "original_color_phase": {
+      "blue": {
+        "move": [
+          46,
+          49
+        ],
+        "begin": [
+          31,
+          35
+        ],
+        "p100": [
+          35,
+          35
+        ],
+        "p200": [
+          35,
+          35
+        ],
+        "cleared": [
+          35,
+          35
+        ]
+      },
+      "red": {
+        "move": [
+          15,
+          21
+        ],
+        "begin": [
+          5,
+          7
+        ],
+        "p100": [
+          7,
+          7
+        ],
+        "p200": [
+          7,
+          7
+        ],
+        "cleared": [
+          7,
+          7
+        ]
+      },
+      "green": {
+        "move": [
+          17,
+          21
+        ],
+        "begin": [
+          3,
+          7
+        ],
+        "p100": [
+          7,
+          7
+        ],
+        "p200": [
+          7,
+          7
+        ],
+        "cleared": [
+          7,
+          7
+        ]
+      }
+    },
+    "new_all": {
+      "multi_release": 0,
+      "missing_support": 0,
+      "other_syntax": 0,
+      "syntax_invalid": 0,
+      "move_omission": 0,
+      "move_with_wrong_kind": 31,
+      "extra_move_arms": 0,
+      "dual_hold_move_n": 99,
+      "dual_hold_move_member_ok": 68,
+      "triple_hold_move_n": 0,
+      "triple_hold_move_member_ok": 0,
+      "windows": 141,
+      "member_exact": 105,
+      "support_exact": 141,
+      "teacher_moves": 99,
+      "red_release_n": 42,
+      "red_release_exact": 37,
+      "red_begin_exact": 9,
+      "red_p100_exact": 14,
+      "red_p200_exact": 14
+    },
+    "new_by_class": {
+      "high": {
+        "moves": 48,
+        "correct_move_kind": 34,
+        "early_begin": 14,
+        "complete_moves": 24,
+        "designated": 7,
+        "designated_early": 0,
+        "designated_chose_move": 7,
+        "starts": 7,
+        "chose_begin": 4,
+        "complete_begin": 4,
+        "release_confusion": {
+          "tp": 4,
+          "fn": 3,
+          "fp": 14,
+          "tn": 34
+        },
+        "trajectories": 7,
+        "trajectories_no_early": 2,
+        "trajectories_with_complete_start": 4,
+        "trajectories_no_early_and_complete_start": 1
+      },
+      "xy": {
+        "moves": 51,
+        "correct_move_kind": 34,
+        "early_begin": 17,
+        "complete_moves": 20,
+        "designated": 7,
+        "designated_early": 0,
+        "designated_chose_move": 7,
+        "starts": 7,
+        "chose_begin": 5,
+        "complete_begin": 5,
+        "release_confusion": {
+          "tp": 5,
+          "fn": 2,
+          "fp": 17,
+          "tn": 34
+        },
+        "trajectories": 7,
+        "trajectories_no_early": 2,
+        "trajectories_with_complete_start": 5,
+        "trajectories_no_early_and_complete_start": 1
+      }
+    },
+    "new_by_source": {
+      "red-0-height": {
+        "moves": 2,
+        "correct_move_kind": 2,
+        "early_begin": 0,
+        "complete_moves": 2,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 2
+        }
+      },
+      "red-0-xy": {
+        "moves": 3,
+        "correct_move_kind": 3,
+        "early_begin": 0,
+        "complete_moves": 2,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 3
+        }
+      },
+      "red-2026111701-height": {
+        "moves": 4,
+        "correct_move_kind": 4,
+        "early_begin": 0,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "tn": 4
+        }
+      },
+      "red-2026111701-xy": {
+        "moves": 5,
+        "correct_move_kind": 4,
+        "early_begin": 1,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 1,
+          "tn": 4
+        }
+      },
+      "red-2026111704-height": {
+        "moves": 8,
+        "correct_move_kind": 3,
+        "early_begin": 5,
+        "complete_moves": 2,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 5,
+          "tn": 3
+        }
+      },
+      "red-2026111704-xy": {
+        "moves": 9,
+        "correct_move_kind": 4,
+        "early_begin": 5,
+        "complete_moves": 2,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 5,
+          "tn": 4
+        }
+      },
+      "red-2026111707-height": {
+        "moves": 8,
+        "correct_move_kind": 5,
+        "early_begin": 3,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 3,
+          "tn": 5
+        }
+      },
+      "red-2026111707-xy": {
+        "moves": 9,
+        "correct_move_kind": 6,
+        "early_begin": 3,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 3,
+          "tn": 6
+        }
+      },
+      "red-2026111710-height": {
+        "moves": 8,
+        "correct_move_kind": 7,
+        "early_begin": 1,
+        "complete_moves": 5,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "tn": 7
+        }
+      },
+      "red-2026111710-xy": {
+        "moves": 9,
+        "correct_move_kind": 7,
+        "early_begin": 2,
+        "complete_moves": 4,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 2,
+          "tn": 7
+        }
+      },
+      "red-2026111712-height": {
+        "moves": 6,
+        "correct_move_kind": 4,
+        "early_begin": 2,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 2,
+          "tn": 4
+        }
+      },
+      "red-2026111712-xy": {
+        "moves": 11,
+        "correct_move_kind": 5,
+        "early_begin": 6,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 6,
+          "tn": 5
+        }
+      },
+      "red-2026111714-height": {
+        "moves": 12,
+        "correct_move_kind": 9,
+        "early_begin": 3,
+        "complete_moves": 6,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 3,
+          "tn": 9
+        }
+      },
+      "red-2026111714-xy": {
+        "moves": 5,
+        "correct_move_kind": 5,
+        "early_begin": 0,
+        "complete_moves": 3,
+        "designated": 1,
+        "designated_early": 0,
+        "designated_chose_move": 1,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "tn": 5
+        }
+      }
+    }
+  },
+  "folds": {
+    "0": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 2,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 5,
+        "dual_hold_move_member_ok": 5,
+        "triple_hold_move_n": 4,
+        "triple_hold_move_member_ok": 4,
+        "windows": 26,
+        "member_exact": 25,
+        "support_exact": 26,
+        "teacher_moves": 14,
+        "blue_release_n": 6,
+        "blue_release_exact": 6,
+        "blue_begin_exact": 2,
+        "blue_p100_exact": 2,
+        "blue_p200_exact": 2,
+        "red_release_n": 3,
+        "red_release_exact": 2,
+        "red_begin_exact": 0,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 3,
+        "green_begin_exact": 1,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 1,
+        "p100_exact": 1,
+        "p200_exact": 1,
+        "begin_exact": 1,
+        "two_continues": 1,
+        "false_continue_cleared": 0,
+        "early": 0,
+        "complete_move": 1,
+        "pair_correct": 1
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 3,
+        "early_begin": 0,
+        "complete_moves": 3,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 3
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            4,
+            4
+          ],
+          "begin": [
+            2,
+            2
+          ],
+          "p100": [
+            2,
+            2
+          ],
+          "p200": [
+            2,
+            2
+          ],
+          "cleared": [
+            2,
+            2
+          ]
+        },
+        "red": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            1,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 0,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 5,
+        "dual_hold_move_member_ok": 5,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 11,
+        "member_exact": 9,
+        "support_exact": 11,
+        "teacher_moves": 5,
+        "red_release_n": 6,
+        "red_release_exact": 4,
+        "red_begin_exact": 0,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 2,
+          "correct_move_kind": 2,
+          "early_begin": 0,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 2
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 1,
+          "trajectories_with_complete_start": 0,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 3,
+          "correct_move_kind": 3,
+          "early_begin": 0,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 3
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 1,
+          "trajectories_with_complete_start": 0,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-0-height": {
+          "moves": 2,
+          "correct_move_kind": 2,
+          "early_begin": 0,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 2
+          }
+        },
+        "red-0-xy": {
+          "moves": 3,
+          "correct_move_kind": 3,
+          "early_begin": 0,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 3
+          }
+        }
+      }
+    },
+    "2026111701": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 0,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 11,
+        "dual_hold_move_member_ok": 11,
+        "triple_hold_move_n": 10,
+        "triple_hold_move_member_ok": 10,
+        "windows": 56,
+        "member_exact": 55,
+        "support_exact": 56,
+        "teacher_moves": 26,
+        "blue_release_n": 24,
+        "blue_release_exact": 23,
+        "blue_begin_exact": 7,
+        "blue_p100_exact": 8,
+        "blue_p200_exact": 8,
+        "red_release_n": 3,
+        "red_release_exact": 3,
+        "red_begin_exact": 1,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 2,
+        "green_begin_exact": 0,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 7,
+        "p100_exact": 7,
+        "p200_exact": 7,
+        "begin_exact": 7,
+        "two_continues": 7,
+        "false_continue_cleared": 0,
+        "early": 0,
+        "complete_move": 7,
+        "pair_correct": 7
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 3,
+        "early_begin": 0,
+        "complete_moves": 3,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "tn": 3
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            10,
+            10
+          ],
+          "begin": [
+            7,
+            8
+          ],
+          "p100": [
+            8,
+            8
+          ],
+          "p200": [
+            8,
+            8
+          ],
+          "cleared": [
+            8,
+            8
+          ]
+        },
+        "red": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 1,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 9,
+        "dual_hold_move_member_ok": 8,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 15,
+        "member_exact": 14,
+        "support_exact": 15,
+        "teacher_moves": 9,
+        "red_release_n": 6,
+        "red_release_exact": 6,
+        "red_begin_exact": 2,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 4,
+          "correct_move_kind": 4,
+          "early_begin": 0,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 4
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 1,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 1
+        },
+        "xy": {
+          "moves": 5,
+          "correct_move_kind": 4,
+          "early_begin": 1,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 1,
+            "tn": 4
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-2026111701-height": {
+          "moves": 4,
+          "correct_move_kind": 4,
+          "early_begin": 0,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 4
+          }
+        },
+        "red-2026111701-xy": {
+          "moves": 5,
+          "correct_move_kind": 4,
+          "early_begin": 1,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 1,
+            "tn": 4
+          }
+        }
+      }
+    },
+    "2026111704": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 2,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 8,
+        "dual_hold_move_member_ok": 6,
+        "triple_hold_move_n": 7,
+        "triple_hold_move_member_ok": 7,
+        "windows": 41,
+        "member_exact": 38,
+        "support_exact": 41,
+        "teacher_moves": 20,
+        "blue_release_n": 15,
+        "blue_release_exact": 14,
+        "blue_begin_exact": 4,
+        "blue_p100_exact": 5,
+        "blue_p200_exact": 5,
+        "red_release_n": 3,
+        "red_release_exact": 3,
+        "red_begin_exact": 1,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 2,
+        "green_begin_exact": 0,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 4,
+        "p100_exact": 4,
+        "p200_exact": 4,
+        "begin_exact": 4,
+        "two_continues": 4,
+        "false_continue_cleared": 0,
+        "early": 0,
+        "complete_move": 4,
+        "pair_correct": 4
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 1,
+        "early_begin": 2,
+        "complete_moves": 1,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 2,
+          "tn": 1
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            7,
+            7
+          ],
+          "begin": [
+            4,
+            5
+          ],
+          "p100": [
+            5,
+            5
+          ],
+          "p200": [
+            5,
+            5
+          ],
+          "cleared": [
+            5,
+            5
+          ]
+        },
+        "red": {
+          "move": [
+            1,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 10,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 17,
+        "dual_hold_move_member_ok": 7,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 23,
+        "member_exact": 13,
+        "support_exact": 23,
+        "teacher_moves": 17,
+        "red_release_n": 6,
+        "red_release_exact": 6,
+        "red_begin_exact": 2,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 8,
+          "correct_move_kind": 3,
+          "early_begin": 5,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 5,
+            "tn": 3
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 9,
+          "correct_move_kind": 4,
+          "early_begin": 5,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 5,
+            "tn": 4
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-2026111704-height": {
+          "moves": 8,
+          "correct_move_kind": 3,
+          "early_begin": 5,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 5,
+            "tn": 3
+          }
+        },
+        "red-2026111704-xy": {
+          "moves": 9,
+          "correct_move_kind": 4,
+          "early_begin": 5,
+          "complete_moves": 2,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 5,
+            "tn": 4
+          }
+        }
+      }
+    },
+    "2026111707": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 3,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 12,
+        "dual_hold_move_member_ok": 11,
+        "triple_hold_move_n": 11,
+        "triple_hold_move_member_ok": 10,
+        "windows": 61,
+        "member_exact": 58,
+        "support_exact": 61,
+        "teacher_moves": 28,
+        "blue_release_n": 27,
+        "blue_release_exact": 26,
+        "blue_begin_exact": 8,
+        "blue_p100_exact": 9,
+        "blue_p200_exact": 9,
+        "red_release_n": 3,
+        "red_release_exact": 3,
+        "red_begin_exact": 1,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 3,
+        "green_begin_exact": 1,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 8,
+        "p100_exact": 8,
+        "p200_exact": 8,
+        "begin_exact": 7,
+        "two_continues": 8,
+        "false_continue_cleared": 0,
+        "early": 1,
+        "complete_move": 7,
+        "pair_correct": 7
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 2,
+        "early_begin": 1,
+        "complete_moves": 1,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 1,
+          "tn": 2
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            10,
+            11
+          ],
+          "begin": [
+            8,
+            9
+          ],
+          "p100": [
+            9,
+            9
+          ],
+          "p200": [
+            9,
+            9
+          ],
+          "cleared": [
+            9,
+            9
+          ]
+        },
+        "red": {
+          "move": [
+            1,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            2,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 6,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 17,
+        "dual_hold_move_member_ok": 11,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 23,
+        "member_exact": 17,
+        "support_exact": 23,
+        "teacher_moves": 17,
+        "red_release_n": 6,
+        "red_release_exact": 6,
+        "red_begin_exact": 2,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 8,
+          "correct_move_kind": 5,
+          "early_begin": 3,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 3,
+            "tn": 5
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 9,
+          "correct_move_kind": 6,
+          "early_begin": 3,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 3,
+            "tn": 6
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-2026111707-height": {
+          "moves": 8,
+          "correct_move_kind": 5,
+          "early_begin": 3,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 3,
+            "tn": 5
+          }
+        },
+        "red-2026111707-xy": {
+          "moves": 9,
+          "correct_move_kind": 6,
+          "early_begin": 3,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 3,
+            "tn": 6
+          }
+        }
+      }
+    },
+    "2026111710": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 0,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 5,
+        "dual_hold_move_member_ok": 5,
+        "triple_hold_move_n": 4,
+        "triple_hold_move_member_ok": 4,
+        "windows": 26,
+        "member_exact": 24,
+        "support_exact": 26,
+        "teacher_moves": 14,
+        "blue_release_n": 6,
+        "blue_release_exact": 5,
+        "blue_begin_exact": 1,
+        "blue_p100_exact": 2,
+        "blue_p200_exact": 2,
+        "red_release_n": 3,
+        "red_release_exact": 2,
+        "red_begin_exact": 0,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 2,
+        "green_begin_exact": 0,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 1,
+        "p100_exact": 1,
+        "p200_exact": 1,
+        "begin_exact": 1,
+        "two_continues": 1,
+        "false_continue_cleared": 0,
+        "early": 0,
+        "complete_move": 1,
+        "pair_correct": 1
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 3,
+        "early_begin": 0,
+        "complete_moves": 2,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 0,
+        "complete_begin": 0,
+        "release_confusion": {
+          "tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "tn": 3
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            4,
+            4
+          ],
+          "begin": [
+            1,
+            2
+          ],
+          "p100": [
+            2,
+            2
+          ],
+          "p200": [
+            2,
+            2
+          ],
+          "cleared": [
+            2,
+            2
+          ]
+        },
+        "red": {
+          "move": [
+            2,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 3,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 17,
+        "dual_hold_move_member_ok": 14,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 23,
+        "member_exact": 18,
+        "support_exact": 23,
+        "teacher_moves": 17,
+        "red_release_n": 6,
+        "red_release_exact": 4,
+        "red_begin_exact": 0,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 8,
+          "correct_move_kind": 7,
+          "early_begin": 1,
+          "complete_moves": 5,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 1,
+            "tn": 7
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 0,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 9,
+          "correct_move_kind": 7,
+          "early_begin": 2,
+          "complete_moves": 4,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 2,
+            "tn": 7
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 0,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-2026111710-height": {
+          "moves": 8,
+          "correct_move_kind": 7,
+          "early_begin": 1,
+          "complete_moves": 5,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 1,
+            "tn": 7
+          }
+        },
+        "red-2026111710-xy": {
+          "moves": 9,
+          "correct_move_kind": 7,
+          "early_begin": 2,
+          "complete_moves": 4,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 2,
+            "tn": 7
+          }
+        }
+      }
+    },
+    "2026111712": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 2,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 9,
+        "dual_hold_move_member_ok": 8,
+        "triple_hold_move_n": 8,
+        "triple_hold_move_member_ok": 8,
+        "windows": 46,
+        "member_exact": 45,
+        "support_exact": 46,
+        "teacher_moves": 22,
+        "blue_release_n": 18,
+        "blue_release_exact": 18,
+        "blue_begin_exact": 6,
+        "blue_p100_exact": 6,
+        "blue_p200_exact": 6,
+        "red_release_n": 3,
+        "red_release_exact": 3,
+        "red_begin_exact": 1,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 3,
+        "green_begin_exact": 1,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 5,
+        "p100_exact": 5,
+        "p200_exact": 5,
+        "begin_exact": 5,
+        "two_continues": 5,
+        "false_continue_cleared": 0,
+        "early": 0,
+        "complete_move": 5,
+        "pair_correct": 5
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 2,
+        "early_begin": 1,
+        "complete_moves": 2,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 1,
+          "tn": 2
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            8,
+            8
+          ],
+          "begin": [
+            6,
+            6
+          ],
+          "p100": [
+            6,
+            6
+          ],
+          "p200": [
+            6,
+            6
+          ],
+          "cleared": [
+            6,
+            6
+          ]
+        },
+        "red": {
+          "move": [
+            2,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            2,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 8,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 17,
+        "dual_hold_move_member_ok": 9,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 23,
+        "member_exact": 15,
+        "support_exact": 23,
+        "teacher_moves": 17,
+        "red_release_n": 6,
+        "red_release_exact": 6,
+        "red_begin_exact": 2,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 6,
+          "correct_move_kind": 4,
+          "early_begin": 2,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 2,
+            "tn": 4
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 11,
+          "correct_move_kind": 5,
+          "early_begin": 6,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 6,
+            "tn": 5
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 0
+        }
+      },
+      "new_by_source": {
+        "red-2026111712-height": {
+          "moves": 6,
+          "correct_move_kind": 4,
+          "early_begin": 2,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 2,
+            "tn": 4
+          }
+        },
+        "red-2026111712-xy": {
+          "moves": 11,
+          "correct_move_kind": 5,
+          "early_begin": 6,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 6,
+            "tn": 5
+          }
+        }
+      }
+    },
+    "2026111714": {
+      "original": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 2,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 6,
+        "dual_hold_move_member_ok": 6,
+        "triple_hold_move_n": 5,
+        "triple_hold_move_member_ok": 3,
+        "windows": 31,
+        "member_exact": 29,
+        "support_exact": 31,
+        "teacher_moves": 16,
+        "blue_release_n": 9,
+        "blue_release_exact": 9,
+        "blue_begin_exact": 3,
+        "blue_p100_exact": 3,
+        "blue_p200_exact": 3,
+        "red_release_n": 3,
+        "red_release_exact": 3,
+        "red_begin_exact": 1,
+        "red_p100_exact": 1,
+        "red_p200_exact": 1,
+        "green_release_n": 3,
+        "green_release_exact": 2,
+        "green_begin_exact": 0,
+        "green_p100_exact": 1,
+        "green_p200_exact": 1,
+        "blue_pairs": 2,
+        "p100_exact": 2,
+        "p200_exact": 2,
+        "begin_exact": 2,
+        "two_continues": 2,
+        "false_continue_cleared": 0,
+        "early": 1,
+        "complete_move": 1,
+        "pair_correct": 1
+      },
+      "red": {
+        "moves": 3,
+        "correct_move_kind": 3,
+        "early_begin": 0,
+        "complete_moves": 3,
+        "designated": 0,
+        "designated_early": 0,
+        "designated_chose_move": 0,
+        "starts": 1,
+        "chose_begin": 1,
+        "complete_begin": 1,
+        "release_confusion": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "tn": 3
+        }
+      },
+      "original_color_phase": {
+        "blue": {
+          "move": [
+            3,
+            5
+          ],
+          "begin": [
+            3,
+            3
+          ],
+          "p100": [
+            3,
+            3
+          ],
+          "p200": [
+            3,
+            3
+          ],
+          "cleared": [
+            3,
+            3
+          ]
+        },
+        "red": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            1,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        },
+        "green": {
+          "move": [
+            3,
+            3
+          ],
+          "begin": [
+            0,
+            1
+          ],
+          "p100": [
+            1,
+            1
+          ],
+          "p200": [
+            1,
+            1
+          ],
+          "cleared": [
+            1,
+            1
+          ]
+        }
+      },
+      "new_all": {
+        "multi_release": 0,
+        "missing_support": 0,
+        "other_syntax": 0,
+        "syntax_invalid": 0,
+        "move_omission": 0,
+        "move_with_wrong_kind": 3,
+        "extra_move_arms": 0,
+        "dual_hold_move_n": 17,
+        "dual_hold_move_member_ok": 14,
+        "triple_hold_move_n": 0,
+        "triple_hold_move_member_ok": 0,
+        "windows": 23,
+        "member_exact": 19,
+        "support_exact": 23,
+        "teacher_moves": 17,
+        "red_release_n": 6,
+        "red_release_exact": 5,
+        "red_begin_exact": 1,
+        "red_p100_exact": 2,
+        "red_p200_exact": 2
+      },
+      "new_by_class": {
+        "high": {
+          "moves": 12,
+          "correct_move_kind": 9,
+          "early_begin": 3,
+          "complete_moves": 6,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 3,
+            "tn": 9
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 0,
+          "trajectories_with_complete_start": 0,
+          "trajectories_no_early_and_complete_start": 0
+        },
+        "xy": {
+          "moves": 5,
+          "correct_move_kind": 5,
+          "early_begin": 0,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 5
+          },
+          "trajectories": 1,
+          "trajectories_no_early": 1,
+          "trajectories_with_complete_start": 1,
+          "trajectories_no_early_and_complete_start": 1
+        }
+      },
+      "new_by_source": {
+        "red-2026111714-height": {
+          "moves": 12,
+          "correct_move_kind": 9,
+          "early_begin": 3,
+          "complete_moves": 6,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 0,
+          "complete_begin": 0,
+          "release_confusion": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 3,
+            "tn": 9
+          }
+        },
+        "red-2026111714-xy": {
+          "moves": 5,
+          "correct_move_kind": 5,
+          "early_begin": 0,
+          "complete_moves": 3,
+          "designated": 1,
+          "designated_early": 0,
+          "designated_chose_move": 1,
+          "starts": 1,
+          "chose_begin": 1,
+          "complete_begin": 1,
+          "release_confusion": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 5
+          }
+        }
+      }
+    }
+  },
+  "gates": {
+    "red_begin": false,
+    "red_move": false,
+    "new_designated_no_early": true,
+    "blue": true,
+    "green": true,
+    "support": true,
+    "members": true,
+    "move_omission": true,
+    "legal": true
+  }
+}

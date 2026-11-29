@@ -1,0 +1,20 @@
+{
+  "baseline": "0d11b8d",
+  "group2": "1cf4741",
+  "audit": "ca28d0b",
+  "models": [
+    "linear",
+    "log"
+  ],
+  "folds": "original R33B seven leave-one-layout-out, with the corresponding frozen group2 and R33A checkpoints; all-layout refit for archived scores only",
+  "input": [
+    "speed over t-2 to t-1 (rad/s)",
+    "speed over t-1 to t (rad/s)",
+    "current control_target minus state L2 (rad)",
+    "first interval positive duration",
+    "second interval positive duration"
+  ],
+  "transform": "zero speed for identical physical step; linear unchanged; log1p(1000*x) on the three continuous values only, common train-only population standardization for continuous inputs; validity bits unchanged",
+  "fit": "six zero-initialized parameters (5 weights, 1 bias), no change to red phase activation. Weighted squared hinge at signed margin 2 of red start vs strongest frozen non-continuation alternative plus 0.001*||w||². Assert R31 continuation is strictly below strongest candidate on every training row. Same hierarchical R33B training weights for both scales. Deterministic CPU L-BFGS-B from zero; no threshold tuning",
+  "scope": "OOF 428 packets, summary 141 active supervised red windows; heldout e62/e69 only after locking both model fits; no live testing; frozen source and weights hash checks before and after"
+}
