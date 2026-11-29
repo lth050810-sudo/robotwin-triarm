@@ -1,0 +1,163 @@
+{
+  "passed": false,
+  "evidence_passed": true,
+  "full_four_layout_fairness_passed": false,
+  "attempts_completed": 12,
+  "runs": {
+    "R26-2026112201": {
+      "frames": 6032,
+      "decisions": 41,
+      "predictions": 41,
+      "passed": true
+    },
+    "R33A-2026112201": {
+      "frames": 17985,
+      "decisions": 256,
+      "predictions": 256,
+      "passed": true
+    },
+    "R33B-2026112201": {
+      "frames": 18204,
+      "decisions": 256,
+      "predictions": 256,
+      "passed": true
+    },
+    "R26-2026112202": {
+      "frames": 7531,
+      "decisions": 52,
+      "predictions": 53,
+      "passed": true
+    },
+    "R33A-2026112202": {
+      "frames": 9981,
+      "decisions": 77,
+      "predictions": 77,
+      "passed": true
+    },
+    "R33B-2026112202": {
+      "frames": 10112,
+      "decisions": 71,
+      "predictions": 71,
+      "passed": true
+    },
+    "R26-2026112203": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    },
+    "R33A-2026112203": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    },
+    "R33B-2026112203": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    },
+    "R26-2026112204": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    },
+    "R33A-2026112204": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    },
+    "R33B-2026112204": {
+      "frames": 2232,
+      "decisions": 20,
+      "predictions": 20,
+      "passed": true
+    }
+  },
+  "pairs": [
+    {
+      "seed": 2026112201,
+      "passed": true,
+      "matches": {
+        "prefix_payload_sha": true,
+        "prefix_execution_sha": true,
+        "prefix_public_sha": true,
+        "gate": true,
+        "gate_physics": true
+      },
+      "geometry_models_initial_xyz_equal": true
+    },
+    {
+      "seed": 2026112202,
+      "passed": true,
+      "matches": {
+        "prefix_payload_sha": true,
+        "prefix_execution_sha": true,
+        "prefix_public_sha": true,
+        "gate": true,
+        "gate_physics": true
+      },
+      "geometry_models_initial_xyz_equal": true
+    },
+    {
+      "seed": 2026112203,
+      "passed": false,
+      "strict_gate_error": "prefix did not complete",
+      "classification": "prefix_not_completed",
+      "required_prefix_requests": 33,
+      "recorded_prefix_requests": {
+        "R26-2026112203": 20,
+        "R33A-2026112203": 20,
+        "R33B-2026112203": 20
+      },
+      "compared_partial_prefix_requests": 20,
+      "partial_prefix_matches": {
+        "recorded_payload_equal": true,
+        "recorded_execution_equal": true,
+        "recorded_public_equal": true
+      },
+      "autonomous_started": {
+        "R26-2026112203": false,
+        "R33A-2026112203": false,
+        "R33B-2026112203": false
+      },
+      "note": "Partial-prefix equality is diagnostic only; the full comparison gate remains FAILED."
+    },
+    {
+      "seed": 2026112204,
+      "passed": false,
+      "strict_gate_error": "prefix did not complete",
+      "classification": "prefix_not_completed",
+      "required_prefix_requests": 33,
+      "recorded_prefix_requests": {
+        "R26-2026112204": 20,
+        "R33A-2026112204": 20,
+        "R33B-2026112204": 20
+      },
+      "compared_partial_prefix_requests": 20,
+      "partial_prefix_matches": {
+        "recorded_payload_equal": true,
+        "recorded_execution_equal": true,
+        "recorded_public_equal": true
+      },
+      "autonomous_started": {
+        "R26-2026112204": false,
+        "R33A-2026112204": false,
+        "R33B-2026112204": false
+      },
+      "note": "Partial-prefix equality is diagnostic only; the full comparison gate remains FAILED."
+    }
+  ],
+  "eligible_layouts": [
+    2026112201,
+    2026112202
+  ],
+  "frozen_files": 581,
+  "changed_frozen_files": [],
+  "source_equal": true,
+  "errors": {},
+  "scope": "Strict full-prefix fairness and evidence integrity are separate. Prefix failures are not autonomous candidate-model failures."
+}

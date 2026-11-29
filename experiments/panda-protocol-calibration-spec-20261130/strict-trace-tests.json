@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "input": "[{\"step\":11},{\"step\":12}]",
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "input": "[{\"step\":11},{\"step\":12}",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "input": "[{\"step\":11}]",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "input": "[{\"step\":11},{\"step\":11}]",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "input": "[{\"step\":11},{\"step\":13}]",
+      "accepted": false,
+      "expected": false
+    }
+  ]
+}

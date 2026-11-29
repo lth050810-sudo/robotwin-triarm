@@ -1,0 +1,87 @@
+{
+  "run": "R26-2026112202",
+  "event": 15,
+  "step": 5033,
+  "recorded_reason": null,
+  "method": "Measured recorded qpos plus URDF FK; FK checked against recorded public EE pose. Frozen pure closing-curve function called offline.",
+  "arms": [
+    {
+      "arm": "arm_0",
+      "fk_position_error_m": 3.2389691364382475e-08,
+      "fk_rotation_matrix_error": 6.309986052757783e-07,
+      "contact_q": [
+        0.025067051452318575,
+        0.025093397752505183
+      ],
+      "contact_spread_m": 2.6346300186608218e-05,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": true,
+      "error": null,
+      "evidence": [
+        {
+          "gap_m": 0.014924260276635747,
+          "coefficient": 1.0000000000000004,
+          "contact_q": 0.025067051452318575
+        },
+        {
+          "gap_m": 0.014904150112408764,
+          "coefficient": 1.0000000000000004,
+          "contact_q": 0.025093397752505183
+        }
+      ]
+    },
+    {
+      "arm": "arm_1",
+      "fk_position_error_m": 1.270685206589762e-07,
+      "fk_rotation_matrix_error": 1.5101923394223949e-07,
+      "contact_q": [
+        0.025087000915533376,
+        0.025071220104745245
+      ],
+      "contact_spread_m": 1.578081078813104e-05,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": true,
+      "error": null,
+      "evidence": [
+        {
+          "gap_m": 0.01491223450588577,
+          "coefficient": 1.0000000000000002,
+          "contact_q": 0.025087000915533376
+        },
+        {
+          "gap_m": 0.014918735618540433,
+          "coefficient": 1.0000000000000002,
+          "contact_q": 0.025071220104745245
+        }
+      ]
+    },
+    {
+      "arm": "arm_2",
+      "fk_position_error_m": 2.9786922285188194e-07,
+      "fk_rotation_matrix_error": 6.77791733912213e-07,
+      "contact_q": [
+        0.025084396243495698,
+        0.025073879820393545
+      ],
+      "contact_spread_m": 1.0516423102152617e-05,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": true,
+      "error": null,
+      "evidence": [
+        {
+          "gap_m": 0.01490950083692576,
+          "coefficient": 1.0000000000000007,
+          "contact_q": 0.025084396243495698
+        },
+        {
+          "gap_m": 0.01492254300685027,
+          "coefficient": 1.0000000000000007,
+          "contact_q": 0.025073879820393545
+        }
+      ]
+    }
+  ]
+}

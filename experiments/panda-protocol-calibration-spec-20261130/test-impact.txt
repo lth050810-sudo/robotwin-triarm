@@ -1,0 +1,6 @@
+Changed test_panda_learning_review.test_release_gap_has_explicit_safe_semantics -> test_release_gap_is_redacted_from_model_feedback: no numeric gap in model feedback.
+Changed test_triarm_contact_controller.test_profile_cannot_expand_any_calibrated_limit: speed ceiling .2; all other bounds unchanged, beyond-ceiling still rejects.
+Retained all test_policy_release_budget, explicit-budget controller tests, test_tri_panda_policy_settle, teacher fixtures and expert release_descent .3mm tests unchanged: helper/explicit legacy context still tested, no automatic policy activation.
+Added six calibration behavioral tests.
+Factory release_geometry and FactorySpec unchanged: existing 6.25mm center relation covers upright 2mm release; XY and lower ownership predicates retained.
+Full regression exposed test_stack_policy_support_evidence.test_fast_near_approach_remains_rejected_without_impulse: old .101m/s rejection changed to .200001; added .101/.106/.2 acceptance without granting actual contact authority. No tests removed.

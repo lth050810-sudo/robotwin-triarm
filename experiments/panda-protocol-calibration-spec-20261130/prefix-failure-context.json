@@ -1,0 +1,206 @@
+{
+  "closing_curve_unchanged": {
+    "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/closing_curve.py": "73935f2b46efb7cea63e85405ff01aafa784aa918f704ce2ea30d7f89947e7cd",
+    "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/runtime-src/envs/task_support/stack_blocks_triarm/closing_curve.py": "73935f2b46efb7cea63e85405ff01aafa784aa918f704ce2ea30d7f89947e7cd"
+  },
+  "layouts": [
+    {
+      "episode_seed": 2026112201,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026112201,
+        "mode": "development_import",
+        "starts": [
+          [
+            -0.24,
+            0.1
+          ],
+          [
+            0.24,
+            0.1
+          ],
+          [
+            0.0,
+            0.02
+          ]
+        ],
+        "stack_xy": [
+          0.004,
+          -0.083
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-045933f609fa4fadbeb387b3"
+      }
+    },
+    {
+      "episode_seed": 2026112202,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026112202,
+        "mode": "development_import",
+        "starts": [
+          [
+            -0.24,
+            0.1
+          ],
+          [
+            0.24,
+            0.1
+          ],
+          [
+            0.0,
+            0.02
+          ]
+        ],
+        "stack_xy": [
+          -0.004,
+          -0.077
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf"
+      }
+    },
+    {
+      "episode_seed": 2026112203,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026112203,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.24385027598,
+            0.106345227586
+          ],
+          [
+            0.245442952182,
+            0.094921435798
+          ],
+          [
+            0.002483429035,
+            0.017628498371
+          ]
+        ],
+        "stack_xy": [
+          -0.004267568443,
+          -0.073483778244
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-37e9a49371beceb8b46fbd23"
+      }
+    },
+    {
+      "episode_seed": 2026112204,
+      "split": "development",
+      "layout": {
+        "format": "panda_stack_layout_v1",
+        "layout_seed": 2026112204,
+        "mode": "bounded_xy",
+        "starts": [
+          [
+            -0.243830816584,
+            0.096783525921
+          ],
+          [
+            0.244062708197,
+            0.098633230685
+          ],
+          [
+            0.007965297951,
+            0.010825237345
+          ]
+        ],
+        "stack_xy": [
+          -0.006368481942,
+          -0.082073783123
+        ],
+        "configuration": {
+          "version": "panda_stack_layout_v1",
+          "max_offset_m": 0.01,
+          "cube_half_size_m": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "cube_mass_kg": 0.05,
+          "orientation_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "table_surface_z_m": 0.74,
+          "initial_center_z_m": 0.765,
+          "minimum_axis_separation_m": 0.075,
+          "sampling_attempts": 1
+        },
+        "configuration_sha256": "61566ea5848513b17a0485e24b3a0a6e03de75675cfd108128b98938672590f2",
+        "layout_id": "layout-240021355d71ad6bbe229ca4"
+      }
+    }
+  ],
+  "actual_formal_sessions_match_manifest": true,
+  "scope": "Read-only diagnosis of this formal round. Joint begin_close screens arm0 first and aborts there; arm1/2 spreads are offline counterfactual checks at the same recorded instant, not executed closing."
+}

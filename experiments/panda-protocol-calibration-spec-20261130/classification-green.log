@@ -1,0 +1,15 @@
+/root/robotwin-runtime-20261024/venv/lib/python3.10/site-packages/sapien/_vulkan_tricks.py:37: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+missing pytorch3d
+test_existing_factory_geometry_covers_two_mm_without_changing_xy_or_support (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_profile_and_loader_accept_point_two_but_not_more (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_rejection_does_not_arm_precision_lock_for_next_move (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_release_still_rejects_outside_window_and_bad_relation (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+
+OK

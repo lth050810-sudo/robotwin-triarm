@@ -1,0 +1,29 @@
+{
+  "models": [
+    "R26",
+    "R33A",
+    "R33B"
+  ],
+  "seeds": [
+    2026112201,
+    2026112202,
+    2026112203,
+    2026112204
+  ],
+  "prefix": "/mnt/yy2607004_hs/robotwin-triarm/panda-handoff-R11/0-R8/retest",
+  "first_autonomous_index": 33,
+  "inference_seed": 42,
+  "request_budget": 256,
+  "zero_step_limit": 5,
+  "execution": "serial, one independent process per model/layout, no successful retry substitution",
+  "source": "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/runtime-src",
+  "outputs": "/mnt/yy2607004_hs/robotwin-triarm/protocol-calibration-spec-20261130-5dmb19b1",
+  "model_commits": {
+    "R33A": "0d11b8d",
+    "R33B": "1cf4741"
+  },
+  "no_R33B2_timing": true,
+  "classification_preserved": true,
+  "environment_commit": "604dbe7ee348225b0b03b5862d27dfca504622ce",
+  "superseded_round": "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc"
+}

@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "checked_at_unix": 1795983504.6641552,
+  "files": {
+    "envs/stack_blocks_triarm.py": {
+      "root": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a",
+      "mirror": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a",
+      "before": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a",
+      "baseline": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a",
+      "runtime": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a"
+    },
+    "envs/task_support/stack_blocks_triarm/factory_contact.py": {
+      "root": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee",
+      "mirror": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee",
+      "before": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee",
+      "baseline": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee",
+      "runtime": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee"
+    },
+    "envs/task_support/stack_blocks_triarm/factory_criteria.py": {
+      "root": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6",
+      "mirror": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6",
+      "before": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6",
+      "baseline": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6",
+      "runtime": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6"
+    },
+    "envs/task_support/stack_blocks_triarm/policy_contact.py": {
+      "root": "9072e27668b4baa76ac004e2d620f2871bed44a7a59ed75aa1ca9538bbb3efde",
+      "mirror": "9072e27668b4baa76ac004e2d620f2871bed44a7a59ed75aa1ca9538bbb3efde",
+      "runtime": "9072e27668b4baa76ac004e2d620f2871bed44a7a59ed75aa1ca9538bbb3efde"
+    },
+    "envs/robot/triarm_contact.py": {
+      "root": "4fa412b754b6ae50cc1f66b0215cfdd5c7191e67f5193b81abb8fcd8bcfd01fb",
+      "mirror": "4fa412b754b6ae50cc1f66b0215cfdd5c7191e67f5193b81abb8fcd8bcfd01fb",
+      "runtime": "4fa412b754b6ae50cc1f66b0215cfdd5c7191e67f5193b81abb8fcd8bcfd01fb"
+    },
+    "env_cfg/stack_blocks_triarm_contact.json": {
+      "root": "c5711c1be08942a3bf27d44490f3e31624eac91fb805cbadbcb7f2f620db10be",
+      "mirror": "c5711c1be08942a3bf27d44490f3e31624eac91fb805cbadbcb7f2f620db10be",
+      "runtime": "c5711c1be08942a3bf27d44490f3e31624eac91fb805cbadbcb7f2f620db10be"
+    },
+    "scripts/panda_learning.py": {
+      "root": "957017bb1e04fb1d24fc5c68e79940907c42253846a884604551a315a4f1c20f",
+      "mirror": "957017bb1e04fb1d24fc5c68e79940907c42253846a884604551a315a4f1c20f",
+      "runtime": "957017bb1e04fb1d24fc5c68e79940907c42253846a884604551a315a4f1c20f"
+    },
+    "tests/test_panda_learning_review.py": {
+      "root": "afb1b688bb48814a1d8fafde54cdf3f28ee0d5b9d5b311711335a5813ceffe17",
+      "mirror": "afb1b688bb48814a1d8fafde54cdf3f28ee0d5b9d5b311711335a5813ceffe17"
+    },
+    "tests/test_triarm_contact_controller.py": {
+      "root": "e714c05464ed9052489fe5cd1cd85a4a0b676539b3de3ca136ab1d1ab535bf83",
+      "mirror": "e714c05464ed9052489fe5cd1cd85a4a0b676539b3de3ca136ab1d1ab535bf83"
+    },
+    "tests/test_stack_policy_support_evidence.py": {
+      "root": "529482dd111c04fb4e456d0c41d710d94e4f09e537d005a994dc292062fba367",
+      "mirror": "529482dd111c04fb4e456d0c41d710d94e4f09e537d005a994dc292062fba367"
+    },
+    "tests/test_policy_protocol_calibration.py": {
+      "root": "41bdb90a37e15765e4ee2997735855d60fed118e358caff79f0f6474a158ad61",
+      "mirror": "41bdb90a37e15765e4ee2997735855d60fed118e358caff79f0f6474a158ad61"
+    }
+  },
+  "service": {
+    "returncode": 0,
+    "stdout": "run: /opt/devmachine/init/service/robotwin-sync: (pid 47308) 3141379s; run: log: (pid 45915) 3141846s\n",
+    "stderr": ""
+  },
+  "sync_status": {
+    "returncode": 0,
+    "stdout": "{\n  \"status.json\": {\n    \"finished_at\": 1795983499.729744,\n    \"last_success\": 1795981563.8365402,\n    \"pid\": 47308,\n    \"result\": \"unchanged\",\n    \"started_at\": 1795983499.0270324\n  },\n  \"last-success.json\": {\n    \"completed_at\": 1795981563.8365402,\n    \"fingerprint\": \"e6d9386c846822bf53df24d488b6ec8ddcd6eee2ef86906ebf12bcb67e9b93be\",\n    \"generation\": \"/mnt/yy2607004_hs/robotwin-triarm/sync-backups/20261129T194522.303961Z-d8a76d5a\"\n  }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/postprocess.py", line 35, in <module>
+    final_verify()
+  File "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/verify_results.py", line 66, in main
+    pairs=[verify_pair(seed) for seed in range(2026112201,2026112205)]
+  File "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/verify_results.py", line 66, in <listcomp>
+    pairs=[verify_pair(seed) for seed in range(2026112201,2026112205)]
+  File "/root/robotwin-triarm/experiments/protocol-calibration-spec-20261130-5dmb19b1/verify_results.py", line 46, in verify_pair
+    rs=rows(run/'retest');assert len(rs)>=33, 'prefix did not complete'
+AssertionError: prefix did not complete

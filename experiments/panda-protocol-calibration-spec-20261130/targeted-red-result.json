@@ -1,0 +1,14 @@
+{
+  "run": 7,
+  "passed": false,
+  "skipped": 0,
+  "failures": [
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.0003')",
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.003000001')",
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.007309277905151235')",
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='-0.002')",
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='nan')",
+    "test_reason_classification_preserves_pre_calibration_contract (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='invalid')"
+  ],
+  "errors": []
+}

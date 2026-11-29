@@ -1,0 +1,8 @@
+{
+  "designation": "specified_corrected",
+  "started_date": "2026-11-30",
+  "environment_commit": "604dbe7ee348225b0b03b5862d27dfca504622ce",
+  "classification_preserved": true,
+  "regression_result": "regression-green-utf8-result.json",
+  "supersedes": "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc"
+}

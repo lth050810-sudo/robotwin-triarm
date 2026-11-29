@@ -1,0 +1,5 @@
+{
+  "path": "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc",
+  "environment_commit": "f78bbbee2b95a9c8ca93ea0d15b421f016aacc3e",
+  "reason": "Expanded release_approach_required classification was outside requested numeric-field redaction; preserve but do not mix these results with corrected round."
+}

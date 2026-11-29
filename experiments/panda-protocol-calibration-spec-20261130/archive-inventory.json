@@ -1,0 +1,158 @@
+[
+  {
+    "archive": "R26-2026112201.tar.gz",
+    "sha256": "27d10052207384ef92c2de4ca221d028da6bcf1adf4308f874aad91c503ea2e3",
+    "size": 18358950,
+    "parts": [
+      {
+        "name": "R26-2026112201.tar.gz",
+        "size": 18358950,
+        "sha256": "27d10052207384ef92c2de4ca221d028da6bcf1adf4308f874aad91c503ea2e3"
+      }
+    ]
+  },
+  {
+    "archive": "R33A-2026112201.tar.gz",
+    "sha256": "64e3c3ccf12de2e5c128ff61d3c598118b9078beecf0835c9429e12c0ca78902",
+    "size": 76203400,
+    "parts": [
+      {
+        "name": "R33A-2026112201.tar.gz",
+        "size": 76203400,
+        "sha256": "64e3c3ccf12de2e5c128ff61d3c598118b9078beecf0835c9429e12c0ca78902"
+      }
+    ]
+  },
+  {
+    "archive": "R33B-2026112201.tar.gz",
+    "sha256": "b8a006579075744037b62fda3857081a7c293dca19b1e4bf5cd48cb7e99c02fa",
+    "size": 76037261,
+    "parts": [
+      {
+        "name": "R33B-2026112201.tar.gz",
+        "size": 76037261,
+        "sha256": "b8a006579075744037b62fda3857081a7c293dca19b1e4bf5cd48cb7e99c02fa"
+      }
+    ]
+  },
+  {
+    "archive": "R26-2026112202.tar.gz",
+    "sha256": "ee157802d198ab7f5870fa15bebbd95a9ea398e1a73d70946c04dba4a899cf93",
+    "size": 24115031,
+    "parts": [
+      {
+        "name": "R26-2026112202.tar.gz",
+        "size": 24115031,
+        "sha256": "ee157802d198ab7f5870fa15bebbd95a9ea398e1a73d70946c04dba4a899cf93"
+      }
+    ]
+  },
+  {
+    "archive": "R33A-2026112202.tar.gz",
+    "sha256": "86c48df5ac1907aaf49e3b56fef3a0e85444c8e227497649cc6832e5051a8d78",
+    "size": 33392304,
+    "parts": [
+      {
+        "name": "R33A-2026112202.tar.gz",
+        "size": 33392304,
+        "sha256": "86c48df5ac1907aaf49e3b56fef3a0e85444c8e227497649cc6832e5051a8d78"
+      }
+    ]
+  },
+  {
+    "archive": "R33B-2026112202.tar.gz",
+    "sha256": "657e86816260a9fa52c46a1e653aee393f316c9ec3d00ede6c7c0172a2dc9002",
+    "size": 32339523,
+    "parts": [
+      {
+        "name": "R33B-2026112202.tar.gz",
+        "size": 32339523,
+        "sha256": "657e86816260a9fa52c46a1e653aee393f316c9ec3d00ede6c7c0172a2dc9002"
+      }
+    ]
+  },
+  {
+    "archive": "R26-2026112203.tar.gz",
+    "sha256": "100eaf0d394c9eab5f039098705d939de0b529441e0d8267fd248a8f81e308cd",
+    "size": 6276455,
+    "parts": [
+      {
+        "name": "R26-2026112203.tar.gz",
+        "size": 6276455,
+        "sha256": "100eaf0d394c9eab5f039098705d939de0b529441e0d8267fd248a8f81e308cd"
+      }
+    ]
+  },
+  {
+    "archive": "R33A-2026112203.tar.gz",
+    "sha256": "37728e3564561652719131c23dffea58bef7c872c2750b65b11c9864a4116440",
+    "size": 6276464,
+    "parts": [
+      {
+        "name": "R33A-2026112203.tar.gz",
+        "size": 6276464,
+        "sha256": "37728e3564561652719131c23dffea58bef7c872c2750b65b11c9864a4116440"
+      }
+    ]
+  },
+  {
+    "archive": "R33B-2026112203.tar.gz",
+    "sha256": "0783284e519c920f85e81e019d71080d0ee5f6e1e4119a7d872a582d43b35042",
+    "size": 6276505,
+    "parts": [
+      {
+        "name": "R33B-2026112203.tar.gz",
+        "size": 6276505,
+        "sha256": "0783284e519c920f85e81e019d71080d0ee5f6e1e4119a7d872a582d43b35042"
+      }
+    ]
+  },
+  {
+    "archive": "R26-2026112204.tar.gz",
+    "sha256": "21c451b03a026f7b2cc2172ec763aa2210244106aee5c88a9dd21b8eb43bc297",
+    "size": 6314749,
+    "parts": [
+      {
+        "name": "R26-2026112204.tar.gz",
+        "size": 6314749,
+        "sha256": "21c451b03a026f7b2cc2172ec763aa2210244106aee5c88a9dd21b8eb43bc297"
+      }
+    ]
+  },
+  {
+    "archive": "R33A-2026112204.tar.gz",
+    "sha256": "8dd01ee5eebf6813b5af0a88c67f8116cd68fcc8dc82d75179238cf317bcca36",
+    "size": 6314752,
+    "parts": [
+      {
+        "name": "R33A-2026112204.tar.gz",
+        "size": 6314752,
+        "sha256": "8dd01ee5eebf6813b5af0a88c67f8116cd68fcc8dc82d75179238cf317bcca36"
+      }
+    ]
+  },
+  {
+    "archive": "R33B-2026112204.tar.gz",
+    "sha256": "608413e3e3697636a5ea49e3543752333288eae5bfc31d04d750e85a86adb621",
+    "size": 6314768,
+    "parts": [
+      {
+        "name": "R33B-2026112204.tar.gz",
+        "size": 6314768,
+        "sha256": "608413e3e3697636a5ea49e3543752333288eae5bfc31d04d750e85a86adb621"
+      }
+    ]
+  },
+  {
+    "archive": "runtime-src.tar.gz",
+    "sha256": "d9521d14f1ba9c4cf5f54548f4569355cbf1b30f98095bf11ab71037ceef3a1a",
+    "size": 63482901,
+    "parts": [
+      {
+        "name": "runtime-src.tar.gz",
+        "size": 63482901,
+        "sha256": "d9521d14f1ba9c4cf5f54548f4569355cbf1b30f98095bf11ab71037ceef3a1a"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "last_event": 39,
+      "free": true,
+      "ticket_complete": false,
+      "expected": false
+    },
+    {
+      "last_event": 41,
+      "free": true,
+      "ticket_complete": true,
+      "expected": true
+    }
+  ]
+}
