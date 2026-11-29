@@ -1,0 +1,136 @@
+/root/robotwin-runtime-20261024/venv/lib/python3.10/site-packages/sapien/_vulkan_tricks.py:37: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+test_existing_factory_geometry_covers_two_mm_without_changing_xy_or_support (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+test_profile_and_loader_accept_point_two_but_not_more (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ERROR
+test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) ... test_rejection_does_not_arm_precision_lock_for_next_move (test_policy_protocol_calibration.ProtocolCalibrationTests) ... FAIL
+test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) ... test_release_still_rejects_outside_window_and_bad_relation (test_policy_protocol_calibration.ProtocolCalibrationTests) ... ok
+
+======================================================================
+ERROR: test_profile_and_loader_accept_point_two_but_not_more (test_policy_protocol_calibration.ProtocolCalibrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 71, in test_profile_and_loader_accept_point_two_but_not_more
+    c=ContactController(f.task,profile)
+  File "/root/robotwin-triarm/RoboTwin-src/envs/robot/triarm_contact.py", line 72, in __init__
+    raise ValueError('Profile exceeds calibrated contact monitoring limits')
+ValueError: Profile exceeds calibrated contact monitoring limits
+
+======================================================================
+ERROR: test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap=0.00032)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 43, in test_release_accepts_calibrated_vertical_window
+    self.assertEqual(c.prepare_contact(self.packet())['kind'],'release')
+  File "/root/robotwin-triarm/RoboTwin-src/envs/task_support/stack_blocks_triarm/policy_contact.py", line 232, in prepare_contact
+    raise ValueError('Release needs client approach: gap_m='+str(gap))
+ValueError: Release needs client approach: gap_m=0.00032
+
+======================================================================
+ERROR: test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap=0.00059)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 43, in test_release_accepts_calibrated_vertical_window
+    self.assertEqual(c.prepare_contact(self.packet())['kind'],'release')
+  File "/root/robotwin-triarm/RoboTwin-src/envs/task_support/stack_blocks_triarm/policy_contact.py", line 232, in prepare_contact
+    raise ValueError('Release needs client approach: gap_m='+str(gap))
+ValueError: Release needs client approach: gap_m=0.00059
+
+======================================================================
+ERROR: test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap=0.001081)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 43, in test_release_accepts_calibrated_vertical_window
+    self.assertEqual(c.prepare_contact(self.packet())['kind'],'release')
+  File "/root/robotwin-triarm/RoboTwin-src/envs/task_support/stack_blocks_triarm/policy_contact.py", line 232, in prepare_contact
+    raise ValueError('Release needs client approach: gap_m='+str(gap))
+ValueError: Release needs client approach: gap_m=0.001081
+
+======================================================================
+ERROR: test_release_accepts_calibrated_vertical_window (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap=0.002)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 43, in test_release_accepts_calibrated_vertical_window
+    self.assertEqual(c.prepare_contact(self.packet())['kind'],'release')
+  File "/root/robotwin-triarm/RoboTwin-src/envs/task_support/stack_blocks_triarm/policy_contact.py", line 232, in prepare_contact
+    raise ValueError('Release needs client approach: gap_m='+str(gap))
+ValueError: Release needs client approach: gap_m=0.002
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.00032')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'release_approach_required', 'gap_m': 0.00032} != {'code': 'release_approach_required'}
+- {'code': 'release_approach_required', 'gap_m': 0.00032}
+?                                     ------------------
+
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.001081')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'release_approach_required', 'gap_m': 0.001081} != {'code': 'release_approach_required'}
+- {'code': 'release_approach_required', 'gap_m': 0.001081}
+?                                     -------------------
+
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='0.0025')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'release_approach_required', 'gap_m': 0.0025} != {'code': 'release_approach_required'}
+- {'code': 'release_approach_required', 'gap_m': 0.0025}
+?                                     -----------------
+
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='-0.002')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'request_rejected'} != {'code': 'release_approach_required'}
+- {'code': 'request_rejected'}
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='nan')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'request_rejected'} != {'code': 'release_approach_required'}
+- {'code': 'request_rejected'}
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_public_release_reason_is_numeric_free_for_all_gaps (test_policy_protocol_calibration.ProtocolCalibrationTests) (gap='invalid')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 63, in test_public_release_reason_is_numeric_free_for_all_gaps
+    self.assertEqual(model_reason('Release needs client approach: gap_m='+gap),
+AssertionError: {'code': 'request_rejected'} != {'code': 'release_approach_required'}
+- {'code': 'request_rejected'}
++ {'code': 'release_approach_required'}
+
+======================================================================
+FAIL: test_rejection_does_not_arm_precision_lock_for_next_move (test_policy_protocol_calibration.ProtocolCalibrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/test_policy_protocol_calibration.py", line 54, in test_rejection_does_not_arm_precision_lock_for_next_move
+    self.assertIsNone(c.release_adjustment)
+AssertionError: {'entry': {'entity': <object object at 0x7fa65a1b1210>, 'side': 'left', 'arm': 'arm_0', 'index': 0, 'joints': []}, 'releasing': False, 'budget': <envs.task_support.stack_blocks_triarm.release_budget.ReleaseBudget object at 0x7fa65a06fdf0>} is not None
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+FAILED (failures=7, errors=5)
+missing pytorch3d

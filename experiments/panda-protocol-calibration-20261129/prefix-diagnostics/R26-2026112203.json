@@ -1,0 +1,87 @@
+{
+  "run": "R26-2026112203",
+  "event": 15,
+  "step": 5033,
+  "recorded_reason": "Invalid or uncentered cube closing geometry",
+  "method": "Measured recorded qpos plus URDF FK; FK checked against recorded public EE pose. Frozen pure closing-curve function called offline.",
+  "arms": [
+    {
+      "arm": "arm_0",
+      "fk_position_error_m": 3.2389691364382475e-08,
+      "fk_rotation_matrix_error": 6.309986052757783e-07,
+      "contact_q": [
+        0.018721733895056963,
+        0.03143869052086006
+      ],
+      "contact_spread_m": 0.012716956625803098,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": false,
+      "error": "Invalid or uncentered cube closing geometry",
+      "evidence": [
+        {
+          "gap_m": 0.021269577833897362,
+          "coefficient": 1.0000000000000004,
+          "contact_q": 0.018721733895056963
+        },
+        {
+          "gap_m": 0.008558857344053882,
+          "coefficient": 1.0000000000000004,
+          "contact_q": 0.03143869052086006
+        }
+      ]
+    },
+    {
+      "arm": "arm_1",
+      "fk_position_error_m": 1.270685206589762e-07,
+      "fk_rotation_matrix_error": 1.5101923394223949e-07,
+      "contact_q": [
+        0.02000844300864567,
+        0.030149786843016675
+      ],
+      "contact_spread_m": 0.010141343834371007,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": false,
+      "error": "Invalid or uncentered cube closing geometry",
+      "evidence": [
+        {
+          "gap_m": 0.01999079241277348,
+          "coefficient": 1.0000000000000002,
+          "contact_q": 0.02000844300864567
+        },
+        {
+          "gap_m": 0.009840168880269003,
+          "coefficient": 1.0000000000000002,
+          "contact_q": 0.030149786843016675
+        }
+      ]
+    },
+    {
+      "arm": "arm_2",
+      "fk_position_error_m": 2.9786922285188194e-07,
+      "fk_rotation_matrix_error": 6.77791733912213e-07,
+      "contact_q": [
+        0.02260095085371956,
+        0.027557320940782212
+      ],
+      "contact_spread_m": 0.004956370087062654,
+      "spread_limit_m": 0.001,
+      "recorded_start": 0.03999999910593033,
+      "mathematical_schedule_accepted": false,
+      "error": "Invalid or uncentered cube closing geometry",
+      "evidence": [
+        {
+          "gap_m": 0.0173929462267019,
+          "coefficient": 1.0000000000000007,
+          "contact_q": 0.02260095085371956
+        },
+        {
+          "gap_m": 0.0124391018864616,
+          "coefficient": 1.0000000000000007,
+          "contact_q": 0.027557320940782212
+        }
+      ]
+    }
+  ]
+}

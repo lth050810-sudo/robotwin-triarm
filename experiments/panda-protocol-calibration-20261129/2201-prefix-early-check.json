@@ -1,0 +1,7 @@
+{
+  "prefix_payload_equal": true,
+  "prefix_execution_equal": true,
+  "prefix_public_equal": true,
+  "gate_equal": true,
+  "initial_xyz_equal": true
+}

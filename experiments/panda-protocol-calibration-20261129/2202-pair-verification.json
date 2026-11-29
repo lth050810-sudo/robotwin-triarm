@@ -1,0 +1,12 @@
+{
+  "seed": 2026112202,
+  "passed": true,
+  "matches": {
+    "prefix_payload_sha": true,
+    "prefix_execution_sha": true,
+    "prefix_public_sha": true,
+    "gate": true,
+    "gate_physics": true
+  },
+  "geometry_models_initial_xyz_equal": true
+}

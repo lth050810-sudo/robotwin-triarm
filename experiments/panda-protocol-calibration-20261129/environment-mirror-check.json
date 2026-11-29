@@ -1,0 +1,14 @@
+{
+  "checked_at": 1795965953.0558772,
+  "files": {
+    "envs/task_support/stack_blocks_triarm/policy_contact.py": true,
+    "envs/robot/triarm_contact.py": true,
+    "env_cfg/stack_blocks_triarm_contact.json": true,
+    "scripts/panda_learning.py": true,
+    "tests/test_panda_learning_review.py": true,
+    "tests/test_triarm_contact_controller.py": true,
+    "tests/test_stack_policy_support_evidence.py": true,
+    "tests/test_policy_protocol_calibration.py": true
+  },
+  "passed": true
+}

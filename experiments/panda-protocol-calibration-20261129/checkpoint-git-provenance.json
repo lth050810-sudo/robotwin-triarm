@@ -1,0 +1,44 @@
+[
+  {
+    "commit": "0d11b8d",
+    "path": "panda-public-R33A-TF/weights/combined/all.pt",
+    "git_sha256": "c4674ebe7c17f488990507399378668e5f1d1e0b7b09929c46cbe2dfbb7ea40d",
+    "runtime_sha256": "c4674ebe7c17f488990507399378668e5f1d1e0b7b09929c46cbe2dfbb7ea40d",
+    "match": true
+  },
+  {
+    "commit": "0d11b8d",
+    "path": "panda-public-R33A-TF/adapter.py",
+    "git_sha256": "f87404ac9260a99ce803c2406ffad3d9696bbb9941730f7442c83efc8b3977dd",
+    "runtime_sha256": "f87404ac9260a99ce803c2406ffad3d9696bbb9941730f7442c83efc8b3977dd",
+    "match": true
+  },
+  {
+    "commit": "1cf4741",
+    "path": "panda-red-R33B/weights/group2/all.pt",
+    "git_sha256": "43e5b24e1996aa3f6380273b0874d49eb727cff94c5ac277fd37e22ae5147ba5",
+    "runtime_sha256": "43e5b24e1996aa3f6380273b0874d49eb727cff94c5ac277fd37e22ae5147ba5",
+    "match": true
+  },
+  {
+    "commit": "1cf4741",
+    "path": "panda-red-R33B/fit_model.py",
+    "git_sha256": "ca104486d668b4ae21e1699e1cc9fd618df2e9d90480433d598ca87bb1ecd60d",
+    "runtime_sha256": "ca104486d668b4ae21e1699e1cc9fd618df2e9d90480433d598ca87bb1ecd60d",
+    "match": true
+  },
+  {
+    "commit": "1cf4741",
+    "path": "panda-red-R33B/archive_score.py",
+    "git_sha256": "2d25ad29c29766f13f456425b84c3fc240292d4a9c1dec7c69a3c33f858dac29",
+    "runtime_sha256": "2d25ad29c29766f13f456425b84c3fc240292d4a9c1dec7c69a3c33f858dac29",
+    "match": true
+  },
+  {
+    "commit": "f78bbbe",
+    "path": "panda-takeover-R26/trained.pt",
+    "provenance": "checkpoint not committed; matched Git training.json weights digest",
+    "runtime_sha256": "6fe2abc2a97a59177e334cf7db434e40cfe0c287609d3f91dde635d506f6199b",
+    "match": true
+  }
+]

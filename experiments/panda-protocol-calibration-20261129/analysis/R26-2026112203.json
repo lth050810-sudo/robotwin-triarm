@@ -1,0 +1,465 @@
+{
+  "model": "R26",
+  "seed": 2026112203,
+  "requests": 20,
+  "predictions": 20,
+  "first_release_event": [
+    null,
+    null,
+    null
+  ],
+  "physical_free_observed": [
+    false,
+    false,
+    false
+  ],
+  "first_free_event": [
+    null,
+    null,
+    null
+  ],
+  "release_ticket_completed": [
+    false,
+    false,
+    false
+  ],
+  "blue_stable_steps": 0,
+  "red_stable_steps": 0,
+  "blue_stable": false,
+  "red_stable": false,
+  "physical_stack": false,
+  "all_home": false,
+  "complete": false,
+  "terminal": {
+    "physical_task_success": false,
+    "arms": {
+      "left": {
+        "valid": true,
+        "position_error_m": 0.12775920760707032,
+        "rotation_error_rad": 0.12734154585675533,
+        "at_home": false
+      },
+      "right": {
+        "valid": true,
+        "position_error_m": 0.1277484992086676,
+        "rotation_error_rad": 0.12729378749781625,
+        "at_home": false
+      },
+      "third": {
+        "valid": true,
+        "position_error_m": 0.20369456275900608,
+        "rotation_error_rad": 0.12685040636824887,
+        "at_home": false
+      }
+    },
+    "position_tolerance_m": 0.005,
+    "rotation_tolerance_rad": 0.05,
+    "all_arms_home": false,
+    "pending": null,
+    "safety_abort": false
+  },
+  "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+  "timing": {
+    "passed": true,
+    "failures": [],
+    "counts": {
+      "collision_rejected": 0,
+      "internal_query_timeout": 0,
+      "outer_query_overrun": 0
+    }
+  },
+  "source_unchanged": true,
+  "frames": 2232,
+  "trace_discontinuities": [],
+  "gap_leaks": [],
+  "events": [],
+  "gate_physics": null,
+  "prefix_payload_sha": "67a5734f583dfd032bbfdda1e7f6758c13e075b8878bb31105aa3211e26f18e1",
+  "prefix_execution_sha": "d9cc071c6cd3b02a8a526653a51efe891be1115c4d04270a1b48b5f557e77a5d",
+  "prefix_public_sha": [
+    "6c4b21423d9a60e7eee0ef13bf05c445a115263325ad0359a5d538cf50fbabdc",
+    "cbfa7a10b0a29591a10b575f1551ac9cf5114ba417d564ae7c58f69e651f81be",
+    "ba879e20c2008282b3a3cccef9f16e759dfd39ace84eb750450b53e05c018742",
+    "feabbd91fd7bd20bf031353b75ceaf784cf7dd06988e419ee0ef8e65538887ce",
+    "acd4c8ea8c5baeecbaee58c59d457ec9d32b7a8e193d5bf15555cb7c6c274156",
+    "1b5ce0eddcc91c8afb1632af4504b7afd4e10f4021b97015904358b82a51b1ed",
+    "6ec01b357847800ff9a3ba69b4324810610821b2a393f181be9e69533a951144",
+    "16a28122c19cf45d47cd2e0049c1cd88763cf15c066688a477f696f251959624",
+    "f5e76631b8eab3b94a15b818aaf096800647cb5fdb1c8db594a28c8b5311d081",
+    "a64b779a614c7b1d174b9be30102d6f1095f9ad4c9e829a1d29b08da42521d80",
+    "8decba17df94e86869406a286179bb16b33a849fda96580ca5300cf148d4542b",
+    "cd35e314bb145d41408af1342a0ae3e00b2b1164f8f33b23fdf1c950f880a843",
+    "da80693b0ff2b7afa50736ab8a21ebcb2c516f6d79b8a306e5fde66b4aabb391",
+    "936e9921a600afffc1ed4ff9a5ff880e239e73e923315f232da6ce6f5e11fc26",
+    "c9efd934d483981afe240863be9b45664106326562dc0f74713f721f17547b1b",
+    "2f45da8495921ea127989ee7216dfaba23e6a57553769ebb054dafaf28d5d55d",
+    "b885db14036f4c387fe4e0f1c809aef9e6dfcb6586a4640acc1e4ad7f1018d79",
+    "b885db14036f4c387fe4e0f1c809aef9e6dfcb6586a4640acc1e4ad7f1018d79",
+    "b885db14036f4c387fe4e0f1c809aef9e6dfcb6586a4640acc1e4ad7f1018d79",
+    "b885db14036f4c387fe4e0f1c809aef9e6dfcb6586a4640acc1e4ad7f1018d79"
+  ],
+  "gate": null,
+  "prefix_events": [
+    {
+      "event": 15,
+      "step": 5033,
+      "kind": 2,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "submitted": true,
+      "accepted": false,
+      "executed_steps": 0,
+      "reason": "Invalid or uncentered cube closing geometry",
+      "action_scores": null,
+      "member_scores": null,
+      "support_scores": null,
+      "phase": "frozen_R8_prefix",
+      "scores_applicable": false,
+      "geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_step": 5033,
+      "end_geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_grasp_samples": [
+        null,
+        null,
+        null
+      ],
+      "end_contact_states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "Invalid or uncentered cube closing geometry"
+    },
+    {
+      "event": 16,
+      "step": 5033,
+      "kind": 3,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "submitted": true,
+      "accepted": false,
+      "executed_steps": 0,
+      "reason": "No operation to continue",
+      "action_scores": null,
+      "member_scores": null,
+      "support_scores": null,
+      "phase": "frozen_R8_prefix",
+      "scores_applicable": false,
+      "geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_step": 5033,
+      "end_geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_grasp_samples": [
+        null,
+        null,
+        null
+      ],
+      "end_contact_states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "No operation to continue"
+    },
+    {
+      "event": 17,
+      "step": 5033,
+      "kind": 3,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "submitted": true,
+      "accepted": false,
+      "executed_steps": 0,
+      "reason": "No operation to continue",
+      "action_scores": null,
+      "member_scores": null,
+      "support_scores": null,
+      "phase": "frozen_R8_prefix",
+      "scores_applicable": false,
+      "geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_step": 5033,
+      "end_geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_grasp_samples": [
+        null,
+        null,
+        null
+      ],
+      "end_contact_states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "No operation to continue"
+    },
+    {
+      "event": 18,
+      "step": 5033,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "submitted": true,
+      "accepted": false,
+      "executed_steps": 0,
+      "reason": "Move must identify every held object",
+      "action_scores": null,
+      "member_scores": null,
+      "support_scores": null,
+      "phase": "frozen_R8_prefix",
+      "scores_applicable": false,
+      "geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_step": 5033,
+      "end_geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_grasp_samples": [
+        null,
+        null,
+        null
+      ],
+      "end_contact_states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "Move must identify every held object"
+    },
+    {
+      "event": 19,
+      "step": 5033,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        false,
+        false,
+        false
+      ],
+      "submitted": true,
+      "accepted": false,
+      "executed_steps": 0,
+      "reason": "Move must identify every held object",
+      "action_scores": null,
+      "member_scores": null,
+      "support_scores": null,
+      "phase": "frozen_R8_prefix",
+      "scores_applicable": false,
+      "geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_step": 5033,
+      "end_geometry": {
+        "gaps_mm": [
+          -0.0002358844960470563,
+          -50.000526106435906,
+          -50.00040239424375
+        ],
+        "errors_xy_mm": [
+          299.56409838503936,
+          489.42657354721086,
+          254.95790073128154
+        ],
+        "states": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ]
+      },
+      "end_grasp_samples": [
+        null,
+        null,
+        null
+      ],
+      "end_contact_states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "Move must identify every held object"
+    }
+  ],
+  "end_state_audit_version": 1
+}

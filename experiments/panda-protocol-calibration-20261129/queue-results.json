@@ -1,0 +1,465 @@
+[
+  {
+    "model": "R26",
+    "seed": 2026112201,
+    "started": 1795964893.9594705,
+    "returncode": 0,
+    "finished": 1795965604.4439542,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 93, in main\n    finally:\nValueError: Safety stop\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.23825727415783063,
+          "rotation_error_rad": 0.1233254808386713,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.11392805267097773,
+          "rotation_error_rad": 0.14566708750309013,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.024671133527490167,
+          "rotation_error_rad": 0.1443748338515673,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": true
+    }
+  },
+  {
+    "model": "R33A",
+    "seed": 2026112201,
+    "started": 1795965606.2030518,
+    "returncode": 0,
+    "finished": 1795967444.9969568,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 95, in main\n    save('timing.json',timing)\nValueError: Request budget exhausted\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.0184155820754854,
+          "rotation_error_rad": 0.04080789048765258,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.07690579133667275,
+          "rotation_error_rad": 0.14339322630178733,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.041569542818015344,
+          "rotation_error_rad": 0.11827493994108745,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33B",
+    "seed": 2026112201,
+    "started": 1795967446.77166,
+    "returncode": 0,
+    "finished": 1795969258.6295507,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 95, in main\n    save('timing.json',timing)\nValueError: Request budget exhausted\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.015971494766357397,
+          "rotation_error_rad": 0.020926411256060075,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.07634132786578834,
+          "rotation_error_rad": 0.13917821807634678,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.04173869405607103,
+          "rotation_error_rad": 0.11648957908935366,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R26",
+    "seed": 2026112202,
+    "started": 1795969260.4244819,
+    "returncode": 0,
+    "finished": 1795970118.300312,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 81, in main\n    if reference is not None and accepted!=reference[index]['returned_accepted']:raise ValueError('Replay acceptance diverged')\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/policy/robofactory_dp_panda/codec.py\", line 100, in decode_payload\n    _validate(result)\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/policy/robofactory_dp_panda/codec.py\", line 21, in _validate\n    _wire.parse_packet(packet,generation='codec-validation',sequence=0)\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/envs/task_support/stack_blocks_triarm/policy_protocol.py\", line 62, in parse_packet\n    for item in requests:_identity(item,operation=True)\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/envs/task_support/stack_blocks_triarm/policy_protocol.py\", line 27, in _identity\n    raise ValueError('Release requires explicit support')\nValueError: Release requires explicit support\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.23695040146052387,
+          "rotation_error_rad": 0.12655578929232572,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.11391540577315817,
+          "rotation_error_rad": 0.14560367046164513,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.024668934328183144,
+          "rotation_error_rad": 0.1443823870690241,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": {
+        "kind": "release",
+        "cursor": 100,
+        "budget": 300,
+        "arms": [
+          "arm_0"
+        ]
+      },
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33A",
+    "seed": 2026112202,
+    "started": 1795970120.0584586,
+    "returncode": 0,
+    "finished": 1795971261.884568,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 93, in main\n    finally:\nValueError: Safety stop\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.04873704509615154,
+          "rotation_error_rad": 0.06439481599259411,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.22325099408526722,
+          "rotation_error_rad": 0.33861788610147836,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.03053953110660752,
+          "rotation_error_rad": 0.12408234319122198,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": true
+    }
+  },
+  {
+    "model": "R33B",
+    "seed": 2026112202,
+    "started": 1795971263.6458488,
+    "returncode": 0,
+    "finished": 1795972374.7877183,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 93, in main\n    finally:\nValueError: Safety stop\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.04874546262677677,
+          "rotation_error_rad": 0.0643591189441083,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.22393574482992679,
+          "rotation_error_rad": 0.11487425031569724,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.030501223548377716,
+          "rotation_error_rad": 0.1241819431275825,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": true
+    }
+  },
+  {
+    "model": "R26",
+    "seed": 2026112203,
+    "started": 1795972376.5505888,
+    "returncode": 0,
+    "finished": 1795972615.333874,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33A",
+    "seed": 2026112203,
+    "started": 1795972617.0859213,
+    "returncode": 0,
+    "finished": 1795972856.163032,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33B",
+    "seed": 2026112203,
+    "started": 1795972857.9120295,
+    "returncode": 0,
+    "finished": 1795973103.5664134,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R26",
+    "seed": 2026112204,
+    "started": 1795973105.32223,
+    "returncode": 0,
+    "finished": 1795973344.4299283,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33A",
+    "seed": 2026112204,
+    "started": 1795973346.1850615,
+    "returncode": 0,
+    "finished": 1795973584.194392,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  },
+  {
+    "model": "R33B",
+    "seed": 2026112204,
+    "started": 1795973585.952054,
+    "returncode": 0,
+    "finished": 1795973831.6792958,
+    "has_result": true,
+    "passed": false,
+    "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 96, in main\n    if session is not None:\nValueError: Consecutive zero-step refusal budget exceeded\n",
+    "terminal": {
+      "physical_task_success": false,
+      "arms": {
+        "left": {
+          "valid": true,
+          "position_error_m": 0.12775920760707032,
+          "rotation_error_rad": 0.12734154585675533,
+          "at_home": false
+        },
+        "right": {
+          "valid": true,
+          "position_error_m": 0.1277484992086676,
+          "rotation_error_rad": 0.12729378749781625,
+          "at_home": false
+        },
+        "third": {
+          "valid": true,
+          "position_error_m": 0.20369456275900608,
+          "rotation_error_rad": 0.12685040636824887,
+          "at_home": false
+        }
+      },
+      "position_tolerance_m": 0.005,
+      "rotation_tolerance_rad": 0.05,
+      "all_arms_home": false,
+      "pending": null,
+      "safety_abort": false
+    }
+  }
+]

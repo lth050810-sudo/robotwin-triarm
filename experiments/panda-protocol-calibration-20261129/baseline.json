@@ -1,0 +1,11 @@
+{
+  "envs/task_support/stack_blocks_triarm/policy_contact.py": "34ad4fea36f5fc481e029c79edf0b7f14596c21866a2c41ab1f389ea01eff9b6",
+  "envs/task_support/stack_blocks_triarm/factory_contact.py": "0994fc3870103c693296021a19a7ff10528be18128446a58b462c931862f66ee",
+  "envs/task_support/stack_blocks_triarm/factory_criteria.py": "24b1b8562dcf364fec52b4d64bf1acaf5b210bac5d6158eacc6014114dc401e6",
+  "envs/stack_blocks_triarm.py": "e0911705f53b7dbfef3b17aad03dc09a0d3869963036790b4195da7d9409927a",
+  "env_cfg/stack_blocks_triarm_contact.json": "243939bc8b1b926d9a783423d2effe0082cf40eebbd8692c54c4e9118d487e36",
+  "envs/robot/triarm_contact.py": "be29efbbf2644f2c865ffe3400ba1dd79888f620b1193ea0a632cba6295b7606",
+  "scripts/panda_learning.py": "539f0835d9ad889641849c7b53587749bfe4d65c801439b1605b63ab6923f811",
+  "tests/test_panda_learning_review.py": "636c9e8f3876cdcf17d99b3ec3d03d214ebf6f702bc0ca3b2c75a8d53db88d61",
+  "tests/test_triarm_contact_controller.py": "2d7c170650fa6b12b8dcc4d08e3d4df3fb79d426715abb3fdbfcbdd0d501a25a"
+}

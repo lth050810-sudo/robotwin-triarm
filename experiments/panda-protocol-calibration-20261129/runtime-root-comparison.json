@@ -1,0 +1,27 @@
+{
+  "matched": 1975,
+  "different": [
+    "tests/test_panda_learning_review.py",
+    "tests/test_stack_policy_support_evidence.py",
+    "tests/test_triarm_contact_controller.py",
+    "env_cfg/task_config/stack_blocks_triarm_teacher.yml"
+  ],
+  "missing": [
+    "scripts/run_panda_dp.py",
+    "tests/run_panda_dp_teacher_probe.py",
+    "tests/test_panda_dp_codec.py",
+    "tests/test_panda_dp_dataset.py",
+    "tests/test_panda_dp_policy.py",
+    "tests/test_panda_dp_rotation6d.py",
+    "tests/test_panda_dp_runtime.py",
+    "env_cfg/layouts/stack_blocks_triarm_dp20_eval.json"
+  ],
+  "scope": "runtime binding native source vs current working source; read-only comparison",
+  "explanation": {
+    "test_files": "The frozen historical runtime contains baseline test files; calibrated regression tests ran against working source. No runtime business envs differences.",
+    "teacher_config": "Only inactive layout-manifest name/hash differ. rollout.py overrides stack_layout_v1 before task setup for every case.",
+    "missing": "Historical evaluation runner, its tests and original inactive layout are additional files in frozen candidate; bundled in runtime-source archive.",
+    "active_layout": "/mnt/yy2607004_hs/robotwin-triarm/panda-onpolicy-R13/layouts.json",
+    "active_layout_sha256": "7eecd0ef57c2bc06dba3a1376a76a0d251ed9b223a3d23005f3949de5c5e1a8b"
+  }
+}

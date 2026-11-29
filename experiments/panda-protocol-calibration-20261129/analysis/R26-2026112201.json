@@ -1,0 +1,1020 @@
+{
+  "model": "R26",
+  "seed": 2026112201,
+  "requests": 40,
+  "predictions": 40,
+  "first_release_event": [
+    null,
+    null,
+    null
+  ],
+  "physical_free_observed": [
+    false,
+    false,
+    false
+  ],
+  "first_free_event": [
+    null,
+    null,
+    null
+  ],
+  "release_ticket_completed": [
+    false,
+    false,
+    false
+  ],
+  "blue_stable_steps": 0,
+  "red_stable_steps": 0,
+  "blue_stable": false,
+  "red_stable": false,
+  "physical_stack": false,
+  "all_home": false,
+  "complete": false,
+  "terminal": {
+    "physical_task_success": false,
+    "arms": {
+      "left": {
+        "valid": true,
+        "position_error_m": 0.23825727415783063,
+        "rotation_error_rad": 0.1233254808386713,
+        "at_home": false
+      },
+      "right": {
+        "valid": true,
+        "position_error_m": 0.11392805267097773,
+        "rotation_error_rad": 0.14566708750309013,
+        "at_home": false
+      },
+      "third": {
+        "valid": true,
+        "position_error_m": 0.024671133527490167,
+        "rotation_error_rad": 0.1443748338515673,
+        "at_home": false
+      }
+    },
+    "position_tolerance_m": 0.005,
+    "rotation_tolerance_rad": 0.05,
+    "all_arms_home": false,
+    "pending": null,
+    "safety_abort": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/protocol-calibration-20261129-wh2ekwsc/runtime-src/scripts/run_panda_dp.py\", line 93, in main\n    finally:\nValueError: Safety stop\n",
+  "timing": {
+    "passed": true,
+    "failures": [],
+    "counts": {
+      "collision_rejected": 0,
+      "internal_query_timeout": 0,
+      "outer_query_overrun": 0
+    }
+  },
+  "source_unchanged": true,
+  "frames": 5912,
+  "trace_discontinuities": [],
+  "gap_leaks": [],
+  "events": [
+    {
+      "event": 33,
+      "step": 8171,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": true,
+      "action_scores": [
+        12.135315895080566,
+        3.3171749114990234,
+        -13.266446113586426,
+        -22.745973587036133,
+        -12.172805786132812,
+        -16.47889518737793,
+        -0.03458668664097786,
+        1.1939579248428345
+      ],
+      "member_scores": [
+        -6.894735336303711,
+        28.16419219970703,
+        -4.623719692230225,
+        13.255720138549805,
+        -6.490418910980225,
+        12.240761756896973,
+        11.438003540039062,
+        43.51911163330078
+      ],
+      "support_scores": [
+        35.33292770385742,
+        -28.193437576293945,
+        -21.16860580444336
+      ],
+      "reason": null,
+      "executed_steps": 89,
+      "geometry": {
+        "gaps_mm": [
+          78.58250376535581,
+          -48.41800018912179,
+          -40.00391054432839
+        ],
+        "errors_xy_mm": [
+          26.041090293714294,
+          309.53133378929834,
+          261.7502836397487
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8260,
+      "end_geometry": {
+        "gaps_mm": [
+          69.46098794229327,
+          -39.59691827185452,
+          -39.99588927254083
+        ],
+        "errors_xy_mm": [
+          21.760750658080276,
+          305.7176090561376,
+          261.7485377010905
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8260,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.0003815727406078741,
+          "turn_rad": 0.013069355920366763
+        },
+        {
+          "step": 8260,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006950652250369416,
+          "turn_rad": 0.013964825834280457
+        },
+        {
+          "step": 8260,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018283377207036133,
+          "turn_rad": 0.03785869219693564
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": null
+    },
+    {
+      "event": 34,
+      "step": 8260,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": true,
+      "action_scores": [
+        11.295706748962402,
+        -0.5250498056411743,
+        -16.42074203491211,
+        -26.6887264251709,
+        -18.929859161376953,
+        -28.395938873291016,
+        3.933192014694214,
+        -15.2723388671875
+      ],
+      "member_scores": [
+        6.97707986831665,
+        26.44565773010254,
+        -11.505455017089844,
+        -0.2413208931684494,
+        -1.0060914754867554,
+        2.993265151977539,
+        2.4554126262664795,
+        39.81407165527344
+      ],
+      "support_scores": [
+        23.566823959350586,
+        -51.080841064453125,
+        -33.49896240234375
+      ],
+      "reason": null,
+      "executed_steps": 144,
+      "geometry": {
+        "gaps_mm": [
+          69.46098794229327,
+          -39.59691827185452,
+          -39.99588927254083
+        ],
+        "errors_xy_mm": [
+          21.760750658080276,
+          305.7176090561376,
+          261.7485377010905
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8404,
+      "end_geometry": {
+        "gaps_mm": [
+          36.80234496074264,
+          -6.980864002252951,
+          -39.9886553524994
+        ],
+        "errors_xy_mm": [
+          12.444451418665643,
+          308.01176174867044,
+          261.74684221187704
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8404,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.00038548249743471037,
+          "turn_rad": 0.01305004293177075
+        },
+        {
+          "step": 8404,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006952083124285752,
+          "turn_rad": 0.013946657750451869
+        },
+        {
+          "step": 8404,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018285485146281467,
+          "turn_rad": 0.0378612226523221
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": null
+    },
+    {
+      "event": 35,
+      "step": 8404,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": true,
+      "action_scores": [
+        6.666123867034912,
+        2.8667359352111816,
+        -9.632526397705078,
+        -22.012325286865234,
+        -18.444669723510742,
+        -18.84836196899414,
+        -3.9181904792785645,
+        -5.044320106506348
+      ],
+      "member_scores": [
+        -1.0277777910232544,
+        20.31186866760254,
+        -9.270776748657227,
+        1.9053550958633423,
+        -2.363981246948242,
+        3.720287799835205,
+        5.851390838623047,
+        29.343231201171875
+      ],
+      "support_scores": [
+        27.735958099365234,
+        -39.57107162475586,
+        -28.074417114257812
+      ],
+      "reason": null,
+      "executed_steps": 108,
+      "geometry": {
+        "gaps_mm": [
+          36.80234496074264,
+          -6.980864002252951,
+          -39.9886553524994
+        ],
+        "errors_xy_mm": [
+          12.444451418665643,
+          308.01176174867044,
+          261.74684221187704
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8512,
+      "end_geometry": {
+        "gaps_mm": [
+          22.774774606805327,
+          7.373282150365479,
+          -39.9865130078978
+        ],
+        "errors_xy_mm": [
+          19.485783862846805,
+          304.5378270251502,
+          261.7462649781913
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8512,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.00038250267810032107,
+          "turn_rad": 0.013056183676358007
+        },
+        {
+          "step": 8512,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006951939111624734,
+          "turn_rad": 0.01394705601244876
+        },
+        {
+          "step": 8512,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018287009619936106,
+          "turn_rad": 0.037861069654929955
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": null
+    },
+    {
+      "event": 36,
+      "step": 8512,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": true,
+      "action_scores": [
+        9.28187370300293,
+        -9.53864860534668,
+        -15.72828197479248,
+        -24.73895263671875,
+        -11.661767959594727,
+        -18.7382869720459,
+        -0.7365766763687134,
+        -8.073229789733887
+      ],
+      "member_scores": [
+        0.8270543813705444,
+        21.953950881958008,
+        -9.534795761108398,
+        2.4475255012512207,
+        -1.6331437826156616,
+        4.6807074546813965,
+        10.434901237487793,
+        24.902128219604492
+      ],
+      "support_scores": [
+        29.419164657592773,
+        -38.84786605834961,
+        -27.11627960205078
+      ],
+      "reason": null,
+      "executed_steps": 89,
+      "geometry": {
+        "gaps_mm": [
+          22.774774606805327,
+          7.373282150365479,
+          -39.9865130078978
+        ],
+        "errors_xy_mm": [
+          19.485783862846805,
+          304.5378270251502,
+          261.7462649781913
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8601,
+      "end_geometry": {
+        "gaps_mm": [
+          7.309277905151235,
+          22.415468620602063,
+          -39.985196164343485
+        ],
+        "errors_xy_mm": [
+          16.893222298341264,
+          315.3302828372054,
+          261.7460378989848
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8601,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.0003897926903475654,
+          "turn_rad": 0.01305882449474177
+        },
+        {
+          "step": 8601,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006951376168743091,
+          "turn_rad": 0.013944402177182636
+        },
+        {
+          "step": 8601,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018284656872449337,
+          "turn_rad": 0.037855503253784346
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": null
+    },
+    {
+      "event": 37,
+      "step": 8601,
+      "kind": 6,
+      "members": [
+        true,
+        false,
+        false
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": false,
+      "action_scores": [
+        8.04116153717041,
+        10.054363250732422,
+        -14.788843154907227,
+        -23.709280014038086,
+        -17.716693878173828,
+        -18.153221130371094,
+        10.518573760986328,
+        -10.988224983215332
+      ],
+      "member_scores": [
+        -3.4668922424316406,
+        28.741764068603516,
+        -3.2298495769500732,
+        5.3989577293396,
+        -10.532476425170898,
+        4.270209789276123,
+        6.1864824295043945,
+        28.57721519470215
+      ],
+      "support_scores": [
+        29.544092178344727,
+        -23.59555435180664,
+        -23.01837921142578
+      ],
+      "reason": "Release needs client approach: gap_m=0.007309277905151235",
+      "executed_steps": 0,
+      "geometry": {
+        "gaps_mm": [
+          7.309277905151235,
+          22.415468620602063,
+          -39.985196164343485
+        ],
+        "errors_xy_mm": [
+          16.893222298341264,
+          315.3302828372054,
+          261.7460378989848
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8601,
+      "end_geometry": {
+        "gaps_mm": [
+          7.309277905151235,
+          22.415468620602063,
+          -39.985196164343485
+        ],
+        "errors_xy_mm": [
+          16.893222298341264,
+          315.3302828372054,
+          261.7460378989848
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8601,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.0003897926903475654,
+          "turn_rad": 0.01305882449474177
+        },
+        {
+          "step": 8601,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006951376168743091,
+          "turn_rad": 0.013944402177182636
+        },
+        {
+          "step": 8601,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018284656872449337,
+          "turn_rad": 0.037855503253784346
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": "Release needs client approach: gap_m=0.007309277905151235"
+    },
+    {
+      "event": 38,
+      "step": 8601,
+      "kind": 1,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": true,
+      "action_scores": [
+        3.2888994216918945,
+        9.592925071716309,
+        -24.971229553222656,
+        -31.178041458129883,
+        -17.21587371826172,
+        -33.80509567260742,
+        7.329663276672363,
+        -24.646522521972656
+      ],
+      "member_scores": [
+        8.622976303100586,
+        24.511247634887695,
+        -23.2554931640625,
+        -6.824403285980225,
+        4.965485572814941,
+        0.7040808200836182,
+        0.04556030035018921,
+        31.977113723754883
+      ],
+      "support_scores": [
+        15.449052810668945,
+        -66.52392578125,
+        -29.697256088256836
+      ],
+      "reason": null,
+      "executed_steps": 112,
+      "geometry": {
+        "gaps_mm": [
+          7.309277905151235,
+          22.415468620602063,
+          -39.985196164343485
+        ],
+        "errors_xy_mm": [
+          16.893222298341264,
+          315.3302828372054,
+          261.7460378989848
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8713,
+      "end_geometry": {
+        "gaps_mm": [
+          1.24980702763422,
+          29.1597967036068,
+          -39.96051916619769
+        ],
+        "errors_xy_mm": [
+          6.076112889833511,
+          304.8329640221426,
+          261.8246623753363
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8713,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.00040669366359678,
+          "turn_rad": 0.0130091953179513
+        },
+        {
+          "step": 8713,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006951643190929831,
+          "turn_rad": 0.013969363670383919
+        },
+        {
+          "step": 8713,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018284409915910516,
+          "turn_rad": 0.03785513199633225
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "stop_stage": null,
+      "safety_abort": false,
+      "top_reason": null
+    },
+    {
+      "event": 39,
+      "step": 8713,
+      "kind": 0,
+      "members": [
+        true,
+        true,
+        true
+      ],
+      "support": [
+        true,
+        false,
+        false
+      ],
+      "duration": 100,
+      "submitted": true,
+      "accepted": false,
+      "action_scores": [
+        6.6973958015441895,
+        -2.52634596824646,
+        -8.392778396606445,
+        -18.94767951965332,
+        -14.023300170898438,
+        -13.158516883850098,
+        -2.2588980197906494,
+        -10.527546882629395
+      ],
+      "member_scores": [
+        0.23061718046665192,
+        17.637100219726562,
+        -4.547393321990967,
+        6.828108310699463,
+        -3.6307058334350586,
+        4.180581569671631,
+        7.349194049835205,
+        25.514509201049805
+      ],
+      "support_scores": [
+        23.328651428222656,
+        -34.332576751708984,
+        -20.4188175201416
+      ],
+      "reason": "Support penetration",
+      "executed_steps": 0,
+      "geometry": {
+        "gaps_mm": [
+          1.24980702763422,
+          29.1597967036068,
+          -39.96051916619769
+        ],
+        "errors_xy_mm": [
+          6.076112889833511,
+          304.8329640221426,
+          261.8246623753363
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_step": 8713,
+      "end_geometry": {
+        "gaps_mm": [
+          1.24980702763422,
+          29.1597967036068,
+          -39.96051916619769
+        ],
+        "errors_xy_mm": [
+          6.076112889833511,
+          304.8329640221426,
+          261.8246623753363
+        ],
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ]
+      },
+      "end_grasp_samples": [
+        {
+          "step": 8713,
+          "arm": "arm_0",
+          "state": "HELD",
+          "slip_m": 0.00040669366359678,
+          "turn_rad": 0.0130091953179513
+        },
+        {
+          "step": 8713,
+          "arm": "arm_1",
+          "state": "HELD",
+          "slip_m": 0.0006951643190929831,
+          "turn_rad": 0.013969363670383919
+        },
+        {
+          "step": 8713,
+          "arm": "arm_2",
+          "state": "HELD",
+          "slip_m": 0.0018284409915910516,
+          "turn_rad": 0.03785513199633225
+        }
+      ],
+      "end_contact_states": {
+        "arm_0": "FAULT",
+        "arm_1": "FAULT",
+        "arm_2": "FAULT"
+      },
+      "stop_stage": "preflight",
+      "safety_abort": true,
+      "top_reason": "WORLD_UNVERIFIED"
+    }
+  ],
+  "gate_physics": "b6175c913ffeade2f95d808642333f6884de171f3a6b7cf39813905537949f15",
+  "prefix_payload_sha": "626300b04b490c8e6f5438729d0d64ed149efe38d6b75c5d651d8c6e8dc39d5b",
+  "prefix_execution_sha": "dd25007a5779562f6f33b25781bd172a363e0d5073d6be61db682c5f2cef7cd4",
+  "prefix_public_sha": [
+    "0df00652989768d0baddb331f7e0ccb826e1254e4b17f8ecb06e64f066de6e70",
+    "293a7684329fc0b09ecd1626474eaaaea38a6b6e9ac9e9f85f04062e7eec5eb8",
+    "3c26e872a97243b0a39755c1eaf745291db075dc8b8beaae8eda6c8dbb5a941b",
+    "be659f055926b74ef31dbb4b3ee8c6bb4deb2429e8b59f26783da46bf10df99f",
+    "4cdea9148e47516e6de69754c1db92843c21968b715890d5b4b3641192e51b56",
+    "ec05e38a24c9d8c6c8c49061de183d4e5de6f08507cc568d4e81c0f19673fc4b",
+    "2eb37087c49da3787137c840519b3e56b7f51bf1619fcb435583479dd992a0f9",
+    "ebdfe3760972d89256ed86a3e32106497f44f8a85e40091727243cf94f8fcc79",
+    "0730697017513a6228b1541e2112afd624d7fa2a6bf609d0ffee826d389fff5a",
+    "0d2d208c54949868eb1bdf0d45f9c649f5ff657fb328d3efb1324ce547455e3c",
+    "4eb98af060fb393743ac78dc6db32982271d51bee54132a10e4689a87f1d05c9",
+    "80537ee1111fb561cb7c1c97f5cc820588eb0f8c8aff4d988f9a89f1f67c768c",
+    "3675cdc1b6dcb50a6eea1b7eb384e5eb72d3b486a197bc63e5da0945e8daa8df",
+    "996117b435dbe530dbf3f86abe81675337801ba7f6b2d2b902c80b69fbfed2d3",
+    "cdc7abee1d80e6ea72e9bc5ee6c341087ede9bf3733f70380eb0b893602b542a",
+    "0af4ad3558aa7f6e72849caf75835a1a6e18faff00241a0853d2a5f476a2fc03",
+    "86dd91203259d9378ed520816491a4b3f7d25651844027563bd28eeac301f995",
+    "4dd8d67719210f70a96691f1331e5dc5064fe3024062d565c62b3d97a1f1b7d2",
+    "230fb5c992d17ecfa99caa9c833e05fee2da916e7994c34ea70eff96d999d517",
+    "49fe14d0ba871a94d2b5189d286377358ff2942da8dc88b96750d607d490d986",
+    "27d93832df377b4a65caf3cb9655cc1ffd571c95e6bb465b9cb0381d68920e33",
+    "0cb4282219a3109e999711ff19084e52b07b8aa2b096e8ae5e835bde7b848023",
+    "143d415f7a8ecd3fecbb67380a4b3ed1b3175b8b91544f5fd3dd245ee8156a08",
+    "5b7fba53a5d8bbd9b796850b6897fcdcbdb33b9da17bdc6dc3a6363247ca104f",
+    "63ca5606be67c5957b7e09191057e9418dbcbefca3c8bdc9749d5804d2c68f42",
+    "5a42908295b433418ceef1bd38195620b77f3f151ebc36b919ad94bc8d55f54e",
+    "8810cf0208c416b0ad89355f35a38c96693ab6f12bcb34bbc79ff6475b7e3784",
+    "47441323638b137f8c07938a1a080eb32e5a410ded4cf4de9ee858db0e843aa0",
+    "6421f536d96bf5122dcded94fd3d1ae9ebae81bc560803f1836e6142d7cd95ac",
+    "7db262db8b44c076838cadef1cae398fd978bfc00e496cabbfe030e6886a4b9d",
+    "7a033af51a0600c4b03ae772fa3e2071d41d5739ded236afcfd36fada23a3b24",
+    "dc54dee2f58a5489a1c1197aae2b5a9d807c1be1558ee73f6df1b70349c53f0a",
+    "1106d43e3e93ead0d9f42d1d8afe13c197057d244f44bc2e36323f7bde8bdcca"
+  ],
+  "gate": {
+    "index": 33,
+    "inputs": {
+      "head_camera": "df56317ae7d293b9ed2898d791c2aa2f95ea238332f2d89ada2e5d7937c74b8c",
+      "left_camera": "aa33959e3b6126c58fb6672f5d5817b99acf7dbaebf5d3a260357b4492f14d00",
+      "right_camera": "611fc7b1a319f211b2e7638951114a5f1c70e73453d30f418b952c4decbe7a6f",
+      "third_camera": "c651579c32ca91286366c85e0d170d44eb8915b7b6dba7e7c69e23e1704670a9",
+      "low": "4247d736b382b269537c5e04200aa71f72c495a52a2e6b0c802a4883bbe81dd5",
+      "copy_lag_feedback": "c08ba3256bbd6e7849b6f23a74e8de10ba60f8c2e244c8769f6a2210af33070a",
+      "opening_view": "a25c59bcf5f5e57d9999f7764bfbe4bd19e8d198d7fcf0470b91e9d853d53609"
+    },
+    "history": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.912045112278579,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8709577789522002,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8458623025389711,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8247933150630281,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9349119658641599,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8351058823493759,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8020307258954028,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9782161521889624,
+      1.0
+    ],
+    "rng": "bee8b0a79e6539aa2acd7587c358b74345792dd543dbb57f029ae074c060420d"
+  },
+  "end_state_audit_version": 1
+}
