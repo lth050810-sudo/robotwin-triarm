@@ -1,0 +1,1224 @@
+{
+  "2026112201": {
+    "prefix": {
+      "equal_length": true,
+      "compared": 33,
+      "mismatches": [],
+      "gate_fields": {
+        "index": true,
+        "inputs": true,
+        "history": true,
+        "rng": true
+      },
+      "physical_equal": true,
+      "steps": [
+        8171,
+        8171
+      ],
+      "xyz_window_equal": true,
+      "first_execution_divergence": 39
+    },
+    "archived_input": {
+      "37": {
+        "kind": 1,
+        "member": [
+          true,
+          false,
+          false
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "m": [
+          -5.1784234046936035,
+          32.59983444213867,
+          -8.506966590881348,
+          5.39840030670166,
+          -8.799354553222656,
+          4.269524574279785,
+          11.09843921661377,
+          24.640504837036133
+        ],
+        "s": [
+          27.604209899902344,
+          -23.74688148498535,
+          -21.8104248046875
+        ],
+        "same_history": true,
+        "same_xyz": true,
+        "same_action_scores": true,
+        "same_upstream_members": true
+      }
+    },
+    "blue_stable_steps": 0,
+    "stack": false,
+    "home": false,
+    "summary": {
+      "predictions": 41,
+      "requests": 41,
+      "gate": true,
+      "first_rejection": {
+        "event": 37,
+        "reason": "Move must identify every held object"
+      },
+      "last_event": 40,
+      "terminal": "ValueError: Safety stop",
+      "complete": false,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "blue_stable": false,
+      "home": false,
+      "safety_abort": true,
+      "counts": {
+        "eligible": 8,
+        "ready": 1,
+        "missed": 1,
+        "early": 0,
+        "wrong_members": 0,
+        "wrong_support": 0,
+        "missing_support_for_named_arm": 0,
+        "release_chosen": 0,
+        "release_submitted": 0,
+        "release_accepted": 0,
+        "premature_continue": 0
+      },
+      "decisions": [
+        {
+          "event": 33,
+          "step": 8171,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 78.58250376535581,
+          "xy_mm": 26.041090293714294,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -2.5361552238464355,
+          "move_score": 14.259485244750977,
+          "gaps_mm": [
+            78.58250376535581,
+            -48.41800018912179,
+            -40.00391054432839
+          ],
+          "horizontal_mm": [
+            26.041090293714294,
+            309.53133378929834,
+            261.7502836397487
+          ],
+          "action": [
+            14.259485244750977,
+            4.498261451721191,
+            -13.266446113586426,
+            -22.745973587036133,
+            -12.172805786132812,
+            -16.47889518737793,
+            -2.5361552238464355,
+            7.603455066680908
+          ],
+          "member": [
+            -5.146938323974609,
+            15.812028884887695,
+            -7.286332130432129,
+            13.255584716796875,
+            -6.881274223327637,
+            12.2410306930542,
+            15.411550521850586,
+            55.59502029418945
+          ],
+          "support_scores": [
+            34.28129959106445,
+            -27.789993286132812,
+            -19.298845291137695
+          ]
+        },
+        {
+          "event": 34,
+          "step": 8260,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 69.46098794229327,
+          "xy_mm": 21.760750658080276,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": 0.813819408416748,
+          "move_score": 14.747261047363281,
+          "gaps_mm": [
+            69.46098794229327,
+            -39.59691827185452,
+            -39.99588927254083
+          ],
+          "horizontal_mm": [
+            21.760750658080276,
+            305.7176090561376,
+            261.7485377010905
+          ],
+          "action": [
+            14.747261047363281,
+            -1.949759602546692,
+            -16.42074203491211,
+            -26.6887264251709,
+            -18.929859161376953,
+            -28.395938873291016,
+            0.813819408416748,
+            8.086615562438965
+          ],
+          "member": [
+            8.36977481842041,
+            13.71505355834961,
+            -15.305420875549316,
+            -0.24141348898410797,
+            -0.9435017108917236,
+            2.993438482284546,
+            7.555332183837891,
+            52.26060104370117
+          ],
+          "support_scores": [
+            24.373802185058594,
+            -50.5601806640625,
+            -32.395362854003906
+          ]
+        },
+        {
+          "event": 35,
+          "step": 8404,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 36.80234496074264,
+          "xy_mm": 12.444451418665643,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -5.654064178466797,
+          "move_score": 8.023354530334473,
+          "gaps_mm": [
+            36.80234496074264,
+            -6.980864002252951,
+            -39.9886553524994
+          ],
+          "horizontal_mm": [
+            12.444451418665643,
+            308.01176174867044,
+            261.74684221187704
+          ],
+          "action": [
+            8.023354530334473,
+            3.5566163063049316,
+            -9.632526397705078,
+            -22.012325286865234,
+            -18.444669723510742,
+            -18.84836196899414,
+            -5.654064178466797,
+            1.3643165826797485
+          ],
+          "member": [
+            -0.14852207899093628,
+            9.055828094482422,
+            -12.872121810913086,
+            1.905447006225586,
+            -2.052633762359619,
+            3.720515012741089,
+            10.68299388885498,
+            40.34330749511719
+          ],
+          "support_scores": [
+            25.761484146118164,
+            -39.66412353515625,
+            -27.11420249938965
+          ]
+        },
+        {
+          "event": 36,
+          "step": 8512,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 22.774774606805327,
+          "xy_mm": 19.485783862846805,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -1.3753563165664673,
+          "move_score": 9.356791496276855,
+          "gaps_mm": [
+            22.774774606805327,
+            7.373282150365479,
+            -39.9865130078978
+          ],
+          "horizontal_mm": [
+            19.485783862846805,
+            304.5378270251502,
+            261.7462649781913
+          ],
+          "action": [
+            9.356791496276855,
+            -8.730947494506836,
+            -15.72828197479248,
+            -24.73895263671875,
+            -11.661767959594727,
+            -18.7382869720459,
+            -1.3753563165664673,
+            2.696791887283325
+          ],
+          "member": [
+            -0.046817004680633545,
+            18.833314895629883,
+            -14.357341766357422,
+            2.4469776153564453,
+            -0.20930814743041992,
+            4.679673671722412,
+            15.461921691894531,
+            27.914682388305664
+          ],
+          "support_scores": [
+            28.38776206970215,
+            -38.3029670715332,
+            -26.024133682250977
+          ]
+        },
+        {
+          "event": 37,
+          "step": 8601,
+          "kind": 1,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 7.309277905151235,
+          "xy_mm": 16.893222298341264,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "begin_score": 9.969404220581055,
+          "move_score": 8.149802207946777,
+          "gaps_mm": [
+            7.309277905151235,
+            22.415468620602063,
+            -39.985196164343485
+          ],
+          "horizontal_mm": [
+            16.893222298341264,
+            315.3302828372054,
+            261.7460378989848
+          ],
+          "action": [
+            8.149802207946777,
+            10.312982559204102,
+            -14.788843154907227,
+            -23.709280014038086,
+            -17.716693878173828,
+            -18.153221130371094,
+            9.969404220581055,
+            3.6523373126983643
+          ],
+          "member": [
+            -5.1784234046936035,
+            32.59983444213867,
+            -8.506966590881348,
+            5.39840030670166,
+            -8.799354553222656,
+            4.269524574279785,
+            11.09843921661377,
+            24.640504837036133
+          ],
+          "support_scores": [
+            27.604209899902344,
+            -23.74688148498535,
+            -21.8104248046875
+          ]
+        },
+        {
+          "event": 38,
+          "step": 8601,
+          "kind": 1,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 7.309277905151235,
+          "xy_mm": 16.893222298341264,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": 5.728346347808838,
+          "move_score": 4.570549011230469,
+          "gaps_mm": [
+            7.309277905151235,
+            22.415468620602063,
+            -39.985196164343485
+          ],
+          "horizontal_mm": [
+            16.893222298341264,
+            315.3302828372054,
+            261.7460378989848
+          ],
+          "action": [
+            4.570549011230469,
+            10.053483009338379,
+            -24.971229553222656,
+            -31.178041458129883,
+            -17.217405319213867,
+            -33.80509567260742,
+            5.728346347808838,
+            3.3361988067626953
+          ],
+          "member": [
+            7.2226457595825195,
+            24.2593994140625,
+            -28.740360260009766,
+            -6.824018478393555,
+            6.613953113555908,
+            0.7045662999153137,
+            5.512864112854004,
+            32.122920989990234
+          ],
+          "support_scores": [
+            16.041160583496094,
+            -66.69784545898438,
+            -29.27228355407715
+          ]
+        },
+        {
+          "event": 39,
+          "step": 8713,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 1.24980702763422,
+          "xy_mm": 6.076112889833511,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -3.4915213584899902,
+          "move_score": 7.637011528015137,
+          "gaps_mm": [
+            1.24980702763422,
+            29.191877250559607,
+            -39.98758388916035
+          ],
+          "horizontal_mm": [
+            6.076112889833511,
+            304.7924646143342,
+            261.7865246907305
+          ],
+          "action": [
+            7.637011528015137,
+            -3.179452657699585,
+            -8.290393829345703,
+            -18.890453338623047,
+            -14.60442066192627,
+            -13.115324974060059,
+            -3.4915213584899902,
+            0.9771332740783691
+          ],
+          "member": [
+            0.48355531692504883,
+            16.78570556640625,
+            -8.068840980529785,
+            7.589236736297607,
+            -2.465921401977539,
+            4.706993103027344,
+            12.052085876464844,
+            27.777706146240234
+          ],
+          "support_scores": [
+            20.791587829589844,
+            -34.75681686401367,
+            -20.184616088867188
+          ]
+        },
+        {
+          "event": 40,
+          "step": 8833,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": true,
+          "gap_mm": -0.001721618391403723,
+          "xy_mm": 24.719260277056847,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Support penetration",
+          "begin_score": -5.893268585205078,
+          "move_score": 11.703020095825195,
+          "gaps_mm": [
+            -0.001721618391403723,
+            30.700576013259706,
+            -39.98531659599402
+          ],
+          "horizontal_mm": [
+            24.719260277056847,
+            316.164399888956,
+            261.79213759484094
+          ],
+          "action": [
+            11.703020095825195,
+            -2.9319071769714355,
+            -7.698737621307373,
+            -19.752498626708984,
+            -13.796316146850586,
+            -13.629796981811523,
+            -5.893268585205078,
+            5.04337215423584
+          ],
+          "member": [
+            -7.984604835510254,
+            22.123764038085938,
+            -3.9926066398620605,
+            8.774393081665039,
+            -2.4198079109191895,
+            7.062526226043701,
+            10.37476634979248,
+            30.04999351501465
+          ],
+          "support_scores": [
+            22.26761245727539,
+            -22.331485748291016,
+            -17.160755157470703
+          ]
+        }
+      ],
+      "first_accepted": null,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 26.041090293714294,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": -0.005870514578454333,
+        "first_geometry_ready_step": 8749,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "distinct_ready_states": 1
+    }
+  },
+  "2026112202": {
+    "prefix": {
+      "equal_length": true,
+      "compared": 33,
+      "mismatches": [],
+      "gate_fields": {
+        "index": true,
+        "inputs": true,
+        "history": true,
+        "rng": true
+      },
+      "physical_equal": true,
+      "steps": [
+        8171,
+        8171
+      ],
+      "xyz_window_equal": true,
+      "first_execution_divergence": 37
+    },
+    "archived_input": {
+      "64": {
+        "kind": 6,
+        "member": [
+          false,
+          true,
+          true
+        ],
+        "support": [
+          false,
+          true,
+          false
+        ],
+        "m": [
+          -19.789945602416992,
+          -0.6581079363822937,
+          10.167978286743164,
+          -17.273582458496094,
+          -1.8609708547592163,
+          -16.359264373779297,
+          10.296977043151855,
+          -8.411530494689941
+        ],
+        "s": [
+          -21.35011100769043,
+          27.904460906982422,
+          -9.039978981018066
+        ]
+      }
+    },
+    "blue_stable_steps": 0,
+    "stack": false,
+    "home": false,
+    "summary": {
+      "predictions": 39,
+      "requests": 38,
+      "gate": true,
+      "first_rejection": {
+        "event": 37,
+        "reason": "Move must identify every held object"
+      },
+      "last_event": 38,
+      "terminal": "ValueError: Release requires explicit support",
+      "complete": false,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "blue_stable": false,
+      "home": false,
+      "safety_abort": false,
+      "counts": {
+        "eligible": 6,
+        "ready": 0,
+        "missed": 0,
+        "early": 1,
+        "wrong_members": 1,
+        "wrong_support": 0,
+        "missing_support_for_named_arm": 1,
+        "release_chosen": 1,
+        "release_submitted": 0,
+        "release_accepted": 0,
+        "premature_continue": 0
+      },
+      "decisions": [
+        {
+          "event": 33,
+          "step": 8171,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 78.58250376535581,
+          "xy_mm": 16.662436291894988,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -3.304727792739868,
+          "move_score": 15.141168594360352,
+          "gaps_mm": [
+            78.58250376535581,
+            -48.41800018912179,
+            -40.00391054432839
+          ],
+          "horizontal_mm": [
+            16.662436291894988,
+            309.53133378929834,
+            261.7502836397487
+          ],
+          "action": [
+            15.141168594360352,
+            4.702878475189209,
+            -13.293718338012695,
+            -22.790966033935547,
+            -12.182549476623535,
+            -16.34996223449707,
+            -3.304727792739868,
+            8.485138893127441
+          ],
+          "member": [
+            -5.397757053375244,
+            15.07934284210205,
+            -7.213564872741699,
+            12.85885238647461,
+            -7.189401149749756,
+            11.721264839172363,
+            15.424737930297852,
+            55.17854309082031
+          ],
+          "support_scores": [
+            34.250370025634766,
+            -27.19754409790039,
+            -19.293729782104492
+          ]
+        },
+        {
+          "event": 34,
+          "step": 8267,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 68.49223169498143,
+          "xy_mm": 10.510612037102355,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -5.539492130279541,
+          "move_score": 13.491442680358887,
+          "gaps_mm": [
+            68.49223169498143,
+            -38.631845021154795,
+            -39.99523731181398
+          ],
+          "horizontal_mm": [
+            10.510612037102355,
+            306.1018643226448,
+            261.7483959425811
+          ],
+          "action": [
+            13.491442680358887,
+            1.857337474822998,
+            -16.393810272216797,
+            -21.904449462890625,
+            -10.449505805969238,
+            -19.391319274902344,
+            -5.539492130279541,
+            6.831049919128418
+          ],
+          "member": [
+            2.3053553104400635,
+            7.185886383056641,
+            -13.994417190551758,
+            1.9943689107894897,
+            -1.3877007961273193,
+            5.41717004776001,
+            12.478826522827148,
+            44.26077651977539
+          ],
+          "support_scores": [
+            24.746238708496094,
+            -37.2895393371582,
+            -24.002840042114258
+          ]
+        },
+        {
+          "event": 35,
+          "step": 8419,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 31.783818630501614,
+          "xy_mm": 5.22479837947339,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -6.032991886138916,
+          "move_score": 9.782455444335938,
+          "gaps_mm": [
+            31.783818630501614,
+            -2.0303724450059235,
+            -39.987955603282835
+          ],
+          "horizontal_mm": [
+            5.22479837947339,
+            308.8955753998969,
+            261.74669763667185
+          ],
+          "action": [
+            9.782455444335938,
+            -0.3981911540031433,
+            -12.430283546447754,
+            -20.670326232910156,
+            -12.709877014160156,
+            -13.414219856262207,
+            -6.032991886138916,
+            3.123598575592041
+          ],
+          "member": [
+            -4.959104061126709,
+            11.529253005981445,
+            -8.499543190002441,
+            5.7537922859191895,
+            -8.444233894348145,
+            6.344619274139404,
+            13.292478561401367,
+            37.047935485839844
+          ],
+          "support_scores": [
+            33.056427001953125,
+            -22.411426544189453,
+            -14.322336196899414
+          ]
+        },
+        {
+          "event": 36,
+          "step": 8529,
+          "kind": 0,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 22.267757300287517,
+          "xy_mm": 4.573891939787101,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": true,
+          "reason": null,
+          "begin_score": -0.3853158950805664,
+          "move_score": 5.287753105163574,
+          "gaps_mm": [
+            22.267757300287517,
+            6.509923422709174,
+            -39.986154646612704
+          ],
+          "horizontal_mm": [
+            4.573891939787101,
+            316.03032805446304,
+            261.74626840629884
+          ],
+          "action": [
+            5.287753105163574,
+            0.4468027353286743,
+            -12.109044075012207,
+            -14.168828010559082,
+            -6.327459335327148,
+            -16.486141204833984,
+            -0.3853158950805664,
+            -1.3721853494644165
+          ],
+          "member": [
+            -2.084437608718872,
+            10.668916702270508,
+            -6.61461067199707,
+            -1.2110896110534668,
+            -4.000361442565918,
+            0.38216689229011536,
+            3.3022377490997314,
+            24.359088897705078
+          ],
+          "support_scores": [
+            14.991327285766602,
+            -23.914403915405273,
+            -15.701237678527832
+          ]
+        },
+        {
+          "event": 37,
+          "step": 8706,
+          "kind": 0,
+          "members": [
+            true,
+            false,
+            false
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 19.126683208160134,
+          "xy_mm": 40.06238035478478,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": true,
+          "accepted": false,
+          "reason": "Move must identify every held object",
+          "begin_score": 2.659605026245117,
+          "move_score": 11.52182388305664,
+          "gaps_mm": [
+            19.126683208160134,
+            10.179285763297298,
+            -39.984430640470194
+          ],
+          "horizontal_mm": [
+            40.06238035478478,
+            304.65521316238824,
+            261.7459473978056
+          ],
+          "action": [
+            11.52182388305664,
+            -6.716261386871338,
+            -11.880544662475586,
+            -29.858652114868164,
+            -18.550085067749023,
+            -24.626415252685547,
+            2.659605026245117,
+            4.863476753234863
+          ],
+          "member": [
+            5.67218017578125,
+            33.233375549316406,
+            -11.13472843170166,
+            4.316471099853516,
+            1.4270315170288086,
+            6.477811336517334,
+            18.939687728881836,
+            31.24189567565918
+          ],
+          "support_scores": [
+            22.996475219726562,
+            -41.88280487060547,
+            -28.744579315185547
+          ]
+        },
+        {
+          "event": 38,
+          "step": 8706,
+          "kind": 6,
+          "members": [
+            true,
+            true,
+            true
+          ],
+          "support": [
+            true,
+            false,
+            false
+          ],
+          "ticks": 100,
+          "eligible": true,
+          "ready": false,
+          "gap_mm": 19.126683208160134,
+          "xy_mm": 40.06238035478478,
+          "state": "HELD",
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "submitted": false,
+          "accepted": null,
+          "reason": "ValueError: Release requires explicit support",
+          "begin_score": 7.444396018981934,
+          "move_score": 6.852175712585449,
+          "gaps_mm": [
+            19.126683208160134,
+            10.179285763297298,
+            -39.984430640470194
+          ],
+          "horizontal_mm": [
+            40.06238035478478,
+            304.65521316238824,
+            261.7459473978056
+          ],
+          "action": [
+            6.852175712585449,
+            4.778743267059326,
+            -15.694588661193848,
+            -27.30528450012207,
+            -24.86573600769043,
+            -33.5144157409668,
+            7.444396018981934,
+            0.7271117568016052
+          ],
+          "member": [
+            4.7679290771484375,
+            24.719846725463867,
+            -18.443866729736328,
+            -6.763638019561768,
+            4.041394233703613,
+            -3.883195638656616,
+            13.61662483215332,
+            28.323816299438477
+          ],
+          "support_scores": [
+            6.543609142303467,
+            -55.026031494140625,
+            -39.04893493652344
+          ]
+        }
+      ],
+      "first_accepted": null,
+      "geometry": {
+        "start": {
+          "step": 8171,
+          "states": [
+            "HELD",
+            "HELD",
+            "HELD"
+          ],
+          "xy_mm": 16.662436291894988,
+          "gap_mm": 78.58250376535581
+        },
+        "minimum_held_gap_in_zone_mm": 19.661298338323864,
+        "first_geometry_ready_step": null,
+        "stable_steps": 0,
+        "first_100_step": null
+      },
+      "distinct_ready_states": 0
+    }
+  },
+  "2026112203": {
+    "prefix": {
+      "equal_length": true,
+      "compared": 20,
+      "mismatches": []
+    },
+    "archived_input": {},
+    "blue_stable_steps": 0,
+    "stack": false,
+    "home": false,
+    "summary": {
+      "predictions": 20,
+      "requests": 20,
+      "gate": false,
+      "first_rejection": {
+        "event": 15,
+        "reason": "Invalid or uncentered cube closing geometry"
+      },
+      "last_event": 19,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "complete": false,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "blue_stable": false,
+      "home": false,
+      "safety_abort": false,
+      "counts": null,
+      "decisions": []
+    }
+  },
+  "2026112204": {
+    "prefix": {
+      "equal_length": true,
+      "compared": 20,
+      "mismatches": []
+    },
+    "archived_input": {},
+    "blue_stable_steps": 0,
+    "stack": false,
+    "home": false,
+    "summary": {
+      "predictions": 20,
+      "requests": 20,
+      "gate": false,
+      "first_rejection": {
+        "event": 15,
+        "reason": "Invalid or uncentered cube closing geometry"
+      },
+      "last_event": 19,
+      "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+      "complete": false,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "blue_stable": false,
+      "home": false,
+      "safety_abort": false,
+      "counts": null,
+      "decisions": []
+    }
+  }
+}
