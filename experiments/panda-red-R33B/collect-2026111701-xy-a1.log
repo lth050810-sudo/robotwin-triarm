@@ -1,0 +1,10 @@
+missing pytorch3d
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+stack_blocks_triarm not in step limit file, set to 1000
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-R33B/collect_run.py", line 89, in <module>
+    verdict = dict(source=source,seed=args.seed,category=args.category,attempt=args.attempt,
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-R33B/collect_run.py", line 68, in run
+    raise ValueError(f"Prefix changed at {i}: {(fb or {}).get('reason')}")
+ValueError: Prefix changed at 47: Release needs client approach: gap_m=0.00030284261680213476
+

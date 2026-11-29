@@ -1,0 +1,80 @@
+{
+  "baseline": "0d11b8dec97a45cab29981587054a65c8446ea8a",
+  "baseline_weights": "c4674ebe7c17f488990507399378668e5f1d1e0b7b09929c46cbe2dfbb7ea40d",
+  "training_layouts": [
+    0,
+    2026111701,
+    2026111704,
+    2026111707,
+    2026111710,
+    2026111712,
+    2026111714
+  ],
+  "n_trajectories": 14,
+  "physical_admission": {
+    "xy": {
+      "horizontal_mm": [
+        40,
+        70
+      ],
+      "abs_gap_max_mm": 2
+    },
+    "height": {
+      "horizontal_max_mm": 10,
+      "gap_mm": [
+        25,
+        50
+      ]
+    },
+    "single_red_start": true,
+    "continues": 2,
+    "red_stable_steps": 100,
+    "green_held": true
+  },
+  "source_folds": "all windows from any single layout held out together",
+  "monitoring": "OOF red starts >=6/7; red moves no early and >=19/21 complete; no early on the designated negatives in either class; blue complete moves >=26/28, starts >=27/28, pairs >=26/28, 28/28 each cursor and doubles, zero continued after clear; support=287, members>=273, zero movement omissions and protocol violations; green nonregression",
+  "recipe": {
+    "groups": [
+      "shared frozen XYZ encoder, scalar begin correction",
+      "independent copied XYZ encoder, scalar begin correction"
+    ],
+    "phase": "FREE/HELD/HELD, previous and current pending empty",
+    "loss": "train on accepted red move/start, signed begin-vs-best-other margin >=2 with squared hinge; .001*head weight norm squared",
+    "balance": "layout, family (original/xy/height), move/start, episode, sample",
+    "standardization": "fold training data only, 64 dims; std floor .05",
+    "epochs": 1000,
+    "optimizer": "full batch AdamW, deterministic CPU float32, seed 42; head lr .02, trainable encoder lr .0005, weight decay .001",
+    "groups_order": "group1 first; group2 only if group1 misses offline gates"
+  },
+  "archive": {
+    "reference": "R33A combined on native archived R8-prefix requests; archive diagnosis only",
+    "strict_equal_events": {
+      "2201": [
+        37
+      ],
+      "2202": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "move_members_red_green": [
+      62,
+      69
+    ],
+    "layout": 2202,
+    "secondary": [
+      74
+    ],
+    "extra_arm_regression": [
+      52,
+      53,
+      75,
+      76
+    ],
+    "no_hyperparameter_adjustment": true
+  },
+  "closed_loops_allowed": false
+}

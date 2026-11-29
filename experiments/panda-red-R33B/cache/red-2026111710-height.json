@@ -1,0 +1,1515 @@
+{
+  "records": [
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 77,
+      "action_pre": [
+        12.226934432983398,
+        -5.363111972808838,
+        -12.428243637084961,
+        -7.3527703285217285,
+        -3.8207263946533203,
+        -26.543745040893555,
+        3.3495397567749023,
+        -11.050701141357422
+      ],
+      "action": [
+        12.226934432983398,
+        -5.363111972808838,
+        -12.428243637084961,
+        -7.3527703285217285,
+        -3.8207263946533203,
+        -26.543745040893555,
+        3.3495397567749023,
+        5.567230701446533
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7965205821852549
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7965205907821655,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 0,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": true,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 78,
+      "action_pre": [
+        12.085161209106445,
+        0.8118302822113037,
+        -26.71674919128418,
+        -13.303290367126465,
+        -16.227075576782227,
+        -29.813989639282227,
+        -4.9292802810668945,
+        -11.14602279663086
+      ],
+      "action": [
+        12.085161209106445,
+        0.8118302822113037,
+        -26.71674919128418,
+        -13.303290367126465,
+        -16.227075576782227,
+        -29.813989639282227,
+        -4.9292802810668945,
+        5.425882339477539
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.8175457964064049
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.8175457715988159,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 0,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 79,
+      "action_pre": [
+        10.247451782226562,
+        -2.204700469970703,
+        -44.01206588745117,
+        -16.78428840637207,
+        -8.617496490478516,
+        -46.17102813720703,
+        -0.9933689832687378,
+        4.3628363609313965
+      ],
+      "action": [
+        10.247451782226562,
+        -2.204700469970703,
+        -44.01206588745117,
+        -16.78428840637207,
+        -8.617496490478516,
+        -46.17102813720703,
+        -0.9933689832687378,
+        3.584892511367798
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 1,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 80,
+      "action_pre": [
+        9.851716995239258,
+        -0.9423122406005859,
+        -16.613256454467773,
+        -12.186079978942871,
+        -4.164826393127441,
+        -16.73952865600586,
+        -4.125877857208252,
+        -10.205159187316895
+      ],
+      "action": [
+        9.851716995239258,
+        -0.9423122406005859,
+        -16.613256454467773,
+        -12.186079978942871,
+        -4.164826393127441,
+        -16.73952865600586,
+        -4.125877857208252,
+        3.189157724380493
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 0,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 81,
+      "action_pre": [
+        6.49677848815918,
+        -1.0040373802185059,
+        -14.842731475830078,
+        -8.672319412231445,
+        -4.406157493591309,
+        -16.89760398864746,
+        -1.6881847381591797,
+        -1.372484803199768
+      ],
+      "action": [
+        6.49677848815918,
+        -1.0040373802185059,
+        -14.842731475830078,
+        -8.672319412231445,
+        -4.406157493591309,
+        -16.89760398864746,
+        -1.6881847381591797,
+        -0.16578084230422974
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 1,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 82,
+      "action_pre": [
+        8.068526268005371,
+        -3.2654101848602295,
+        -15.854477882385254,
+        -12.57485294342041,
+        -3.6807329654693604,
+        -18.256179809570312,
+        0.08267104625701904,
+        -8.589938163757324
+      ],
+      "action": [
+        8.068526268005371,
+        -3.2654101848602295,
+        -15.854477882385254,
+        -12.57485294342041,
+        -3.6807329654693604,
+        -18.256179809570312,
+        0.08267104625701904,
+        1.4059669971466064
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 0,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 83,
+      "action_pre": [
+        8.068389892578125,
+        -2.7660350799560547,
+        -16.310853958129883,
+        -12.30234146118164,
+        -3.8923583030700684,
+        -18.831371307373047,
+        -0.6273893117904663,
+        -6.289275646209717
+      ],
+      "action": [
+        8.068389892578125,
+        -2.7660350799560547,
+        -16.310853958129883,
+        -12.30234146118164,
+        -3.8923583030700684,
+        -18.831371307373047,
+        -0.6273893117904663,
+        1.4058306217193604
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 1,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "move",
+      "event": 84,
+      "action_pre": [
+        8.526891708374023,
+        -3.1370601654052734,
+        -17.15412139892578,
+        -13.160470962524414,
+        -4.556667327880859,
+        -19.81256103515625,
+        -0.42531776428222656,
+        -6.151828289031982
+      ],
+      "action": [
+        8.526891708374023,
+        -3.1370601654052734,
+        -17.15412139892578,
+        -13.160470962524414,
+        -4.556667327880859,
+        -19.81256103515625,
+        -0.42531776428222656,
+        1.8643324375152588
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 0,
+      "member": 6,
+      "support": 2,
+      "ticks": 0,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "begin",
+      "event": 85,
+      "action_pre": [
+        8.837904930114746,
+        -3.2809133529663086,
+        -17.843595504760742,
+        -13.514062881469727,
+        -5.061791896820068,
+        -20.331499099731445,
+        -1.0039021968841553,
+        -4.642564296722412
+      ],
+      "action": [
+        8.837904930114746,
+        -3.2809133529663086,
+        -17.843595504760742,
+        -13.514062881469727,
+        -5.061791896820068,
+        -20.331499099731445,
+        -1.0039021968841553,
+        2.1753456592559814
+      ],
+      "r31": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.655304272120721
+      ],
+      "public": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.6553042531013489,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 6,
+      "member": 2,
+      "support": 2,
+      "ticks": 100,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "p100",
+      "event": 86,
+      "action_pre": [
+        8.125547409057617,
+        -12.577066421508789,
+        -18.52463150024414,
+        -13.835925102233887,
+        -10.492599487304688,
+        -22.277576446533203,
+        -5.225106716156006,
+        9.902405738830566
+      ],
+      "action": [
+        8.125547409057617,
+        -12.577066421508789,
+        -18.52463150024414,
+        -13.835925102233887,
+        -10.492599487304688,
+        -22.277576446533203,
+        -5.225106716156006,
+        10.859590530395508
+      ],
+      "r31": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.3333333333333333,
+        3.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7691867528068767
+      ],
+      "public": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.3333333432674408,
+        3.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7691867351531982,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 7,
+      "member": 2,
+      "support": 2,
+      "ticks": 100,
+      "designated": false,
+      "class": "high"
+    },
+    {
+      "source": "red-2026111710-height",
+      "seed": 2026111710,
+      "arm": 1,
+      "phase": "p200",
+      "event": 87,
+      "action_pre": [
+        8.476034164428711,
+        -16.58794403076172,
+        -18.733600616455078,
+        -15.770296096801758,
+        -12.794623374938965,
+        -23.874746322631836,
+        -9.794611930847168,
+        7.334324836730957
+      ],
+      "action": [
+        8.476034164428711,
+        -16.58794403076172,
+        -18.733600616455078,
+        -15.770296096801758,
+        -12.794623374938965,
+        -23.874746322631836,
+        -9.794611930847168,
+        11.338766098022461
+      ],
+      "r31": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        3.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7691867528068767
+      ],
+      "public": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.6666666865348816,
+        3.0,
+        1.0,
+        1.0,
+        0.0,
+        0.7691867351531982,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "prev_pending": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "estimated_ticks": 100,
+      "kind": 7,
+      "member": 2,
+      "support": 2,
+      "ticks": 100,
+      "designated": false,
+      "class": "high"
+    }
+  ],
+  "npz_sha256": "1e397eb0850bea56fefe1df9c6356bb44354cd24f03631f36a5ee666ced83b30",
+  "folder": "red-2026111710-height-a1",
+  "verdict_sha256": "0eca77703d6b1068aea45a8acba1b9391f3a8e5065bfb2cf239328890f9044c1",
+  "frozen_sha256": [
+    "6fe2abc2a97a59177e334cf7db434e40cfe0c287609d3f91dde635d506f6199b",
+    "f251e6bec1fed5eda8f76cdd6a50513c80c6e0dd7474fea6a27ed2121d9f48e7",
+    "629c41c3e44ce2fdd2601b5a70125370ad1e7186442eb7a468ed0eac02d9f5fa"
+  ],
+  "source_frames": [
+    {
+      "event": 75,
+      "step": 12179,
+      "points_by_camera": {
+        "head_camera": 11896,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051184607884209754,
+          "p95": 0.05363126421099196,
+          "maximum": 0.05382867804928537
+        },
+        "head_camera+right_camera": {
+          "n": 880,
+          "median": 0.050540835287364416,
+          "p95": 0.05490741855533656,
+          "maximum": 0.05532725873831623
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 204,
+          "median": 0.0023835286506539433,
+          "p95": 0.0024243196566260394,
+          "maximum": 0.0024375711336688255
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-75.npz": "216138b47aa4447ac73e333a6257ac5343f8ae70cfd0c8d80f134852ea1fc8b5",
+        "empty-75.npz": "cda5c0c3d3c7cda76c0e6f9c595fec78a1f51d1e379fccd33c5070ca2035b24f",
+        "sensor-75.json": "dc367338231cd87021d3ff683e6b106fbccb2926718d57e8cfa9c9aca94b1fee",
+        "decisions/decision-000075.npz": "76f58c1d8e8f8b579d33a61ea47a0326a010aa8c3e8ddf8cf41c7a8173a8663a",
+        "decisions/decision-000075-request.json": "d00ad8a91194c5a772142b8c06652ae67c9120b15cff93109e88e2bfa7318931"
+      }
+    },
+    {
+      "event": 76,
+      "step": 12259,
+      "points_by_camera": {
+        "head_camera": 11784,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051359141247189655,
+          "p95": 0.053795957355413294,
+          "maximum": 0.0539878542410861
+        },
+        "head_camera+right_camera": {
+          "n": 819,
+          "median": 0.05076982253837059,
+          "p95": 0.05488017286318154,
+          "maximum": 0.055393806099687026
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 194,
+          "median": 0.0024287025097180504,
+          "p95": 0.002470850333014596,
+          "maximum": 0.002486036692914695
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-76.npz": "b4209c8fed9ffd6697af61f53104d4dba36fec0039cfa3a74c5b3fc3042bdba1",
+        "empty-76.npz": "d41b0540668f46c1c2411fe8ab574ececaa05fd323267be784ce451e4d485440",
+        "sensor-76.json": "47d725a5081109368e46a563bc0b10fbd28f4267fccb34d74e27679bb6984c06",
+        "decisions/decision-000076.npz": "aa28c94209cc87bb444231f912305babc0dc3877d4ca41a3870a16c0681c4b2c",
+        "decisions/decision-000076-request.json": "2654705bdd259d1028be55a7bbb36d115149ff21c4c6925c8144f20e4dcefbae"
+      }
+    },
+    {
+      "event": 77,
+      "step": 12377,
+      "points_by_camera": {
+        "head_camera": 11672,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051359141247189655,
+          "p95": 0.053795957355413294,
+          "maximum": 0.0539878542410861
+        },
+        "head_camera+right_camera": {
+          "n": 572,
+          "median": 0.0510221028151534,
+          "p95": 0.05451030739991438,
+          "maximum": 0.05478153638136973
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 116,
+          "median": 0.002545499251567662,
+          "p95": 0.002579142694685288,
+          "maximum": 0.002590626885933034
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-77.npz": "619c3954a6a0649f4559ce61e1dc575eaf2f31756a6af9bf95cf169b45ab84c8",
+        "empty-77.npz": "728243361ff46f18ecb147390db2db536bf12d3dfb074aa791f3bd33e5a71a3d",
+        "sensor-77.json": "347897519f5a19e6c28747495c581127d45e945087c84a3dca4cfaf20999a2ff",
+        "decisions/decision-000077.npz": "551ba72ac549290d965b42290960c0530b05a325ee1a6d4df3b7ce1d8975683c",
+        "decisions/decision-000077-request.json": "f0157dd971b83dab6fdf094bb79816291d7dac76c62459ceda2906fefcbb75f0"
+      }
+    },
+    {
+      "event": 78,
+      "step": 12511,
+      "points_by_camera": {
+        "head_camera": 12150,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051359141247189655,
+          "p95": 0.053795957355413294,
+          "maximum": 0.0539878542410861
+        },
+        "head_camera+right_camera": {
+          "n": 396,
+          "median": 0.05097522176075131,
+          "p95": 0.05376999943416649,
+          "maximum": 0.05404823598888697
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.002464190995908666,
+          "p95": 0.002483783221032354,
+          "maximum": 0.0024918849302366652
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-78.npz": "be64b9b1b4c5d507cee50c6a63aa2806874a5ddf7ccbe85865888f7236a589cd",
+        "empty-78.npz": "413521aee58a9f1eff521de1d3946e13a5a577d2f067293371d7ca9264c361f1",
+        "sensor-78.json": "e7fd7f23430b8225256b1ff46329db056e0fbfecac44be9f56ca30650929734b",
+        "decisions/decision-000078.npz": "b177e227968c5e48cbdf654105f3ed9cc5d2da07c52630db3f583efffa56021c",
+        "decisions/decision-000078-request.json": "9cbb48ea13d5725bb5bd0c6c3f748bbadd965fce28198a0438d3a759a641a7bc"
+      }
+    },
+    {
+      "event": 79,
+      "step": 12561,
+      "points_by_camera": {
+        "head_camera": 12145,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051359141247189655,
+          "p95": 0.053795957355413294,
+          "maximum": 0.0539878542410861
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.050949432153061025,
+          "p95": 0.05374482635293134,
+          "maximum": 0.05403116199084934
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0024416011568177964,
+          "p95": 0.0024637966808427336,
+          "maximum": 0.0024719701925164372
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-79.npz": "98b66fcda0cc7d974f5f739a4a2d4b2a6635f31e20ff4f27bf070b9b9e734b3c",
+        "empty-79.npz": "293b0b51d686e8ee92b227747acb0dfaa50b8ae8e1c940746f6d05e4c693939a",
+        "sensor-79.json": "199c5ce86e8f28ea13a7b432d7a7fa6ab82777dd009f9d440ef0d74fd02cfda2",
+        "decisions/decision-000079.npz": "0b0fc900f221de6b2d6e0af6337d4552b196cdd890b1bf227100312dc6c1ca04",
+        "decisions/decision-000079-request.json": "45089cae38c58310c61b2da3c7cb7681d341335403f182b4ea367ff816944833"
+      }
+    },
+    {
+      "event": 80,
+      "step": 12611,
+      "points_by_camera": {
+        "head_camera": 12146,
+        "left_camera": 22332,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05115383738345258,
+          "p95": 0.053602242426177324,
+          "maximum": 0.05380991218476083
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.050944673360504567,
+          "p95": 0.05373141463247748,
+          "maximum": 0.05401823885597423
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0026369399216719103,
+          "p95": 0.002665201239722137,
+          "maximum": 0.0026757869798075262
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-80.npz": "d35c8b5b647aeeabb2f2f91748b1134cd9bb20fbf2f00813ada53a9c4f8784e4",
+        "empty-80.npz": "53dd4c648dd18167e94a5e8cf2c77d42928d678f0720a1f8dc29a03e0a2edba8",
+        "sensor-80.json": "f61208076b2d8aa200209ac2b31ec51a147876d1fce6c6ab3b8d5a7b701b5ae9",
+        "decisions/decision-000080.npz": "30beb272493b798e4c1f12b3533bf83c12a783f7b96c9ae3411913abeb6c0de8",
+        "decisions/decision-000080-request.json": "6e36135bcfbd9270afde0ab46ff929917a6494a847fe4a267e529fa9dc32e2b7"
+      }
+    },
+    {
+      "event": 81,
+      "step": 12661,
+      "points_by_camera": {
+        "head_camera": 12146,
+        "left_camera": 22333,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05122915269777195,
+          "p95": 0.05367057935647494,
+          "maximum": 0.05387317067163622
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.05102649754223876,
+          "p95": 0.05381222703323374,
+          "maximum": 0.05411636524388541
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.002648181399479199,
+          "p95": 0.002673879389294598,
+          "maximum": 0.002688888196018979
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-81.npz": "82a1b0b54443a554c44c833b6e27d80687c8a05c824900f52fb8a7372fcd01e3",
+        "empty-81.npz": "255035581d71bd41250c73da40c86962b72daae339748228293d4698eaed5938",
+        "sensor-81.json": "aadc61a1af1c122a766101e1a65d34af7e30a860438d86de14f775f73c0da896",
+        "decisions/decision-000081.npz": "0ac27ad002ff324cceae441a915dd203a509d6756fa1fed6e8dd364425beac0c",
+        "decisions/decision-000081-request.json": "a763e987610e676ff95845bb34869a7734f7c7f11b48363a235f1112d2d2a3bf"
+      }
+    },
+    {
+      "event": 82,
+      "step": 12711,
+      "points_by_camera": {
+        "head_camera": 12145,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05116086639458217,
+          "p95": 0.053598899529299616,
+          "maximum": 0.05380371208406132
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.05092815996584932,
+          "p95": 0.053721475684358214,
+          "maximum": 0.054000659751977764
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.002614201186304399,
+          "p95": 0.0026340416176822146,
+          "maximum": 0.002636538493675289
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-82.npz": "58c3c0b087f203e5a31c1d052754b34cd45524ba9c6dd443c0e89c2e885a0e47",
+        "empty-82.npz": "62fcd0b89344b45c11a20f5561179510b554f3c864d7a7e01e32c4a47494218e",
+        "sensor-82.json": "0004660965d06d9106de0d82bf31b34e194cd2e35cde6f561704a64f42e23d24",
+        "decisions/decision-000082.npz": "5e81c4b6c2468878d3aa96911f567b9d0b188d2ba55ab6e38b7d8d6307b84e85",
+        "decisions/decision-000082-request.json": "0ffe2e890de12ada272493fb439618a742c04c3e9fcf00477ef671db9f3d2aeb"
+      }
+    },
+    {
+      "event": 83,
+      "step": 12761,
+      "points_by_camera": {
+        "head_camera": 12145,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.051119023812049136,
+          "p95": 0.05355624367963685,
+          "maximum": 0.05376291067813099
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.05093793518756229,
+          "p95": 0.053730483326222614,
+          "maximum": 0.05401833793223432
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0026598032191600396,
+          "p95": 0.0026846848452237284,
+          "maximum": 0.002696844178444735
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-83.npz": "987d838a5863b246cdf72d6f7931c37ebe2fca68309c0789edf66962b479bbb2",
+        "empty-83.npz": "36721b7a3ea1c2e75ee4640cdf060d6c59cc453ca04e8a1c8b80394d6a09fcea",
+        "sensor-83.json": "c5c1c81fd232e26847344506684b3bd19764fa87e60c2c9a8863464e1e7c63ef",
+        "decisions/decision-000083.npz": "7e023be7c8e98b85de60d2e0f7dfdf784954022fae667402620b77299e51ad7b",
+        "decisions/decision-000083-request.json": "a697ddf9c670d6b780fa400a206d741561a767f3913d99244e2ed5725b89cc45"
+      }
+    },
+    {
+      "event": 84,
+      "step": 12811,
+      "points_by_camera": {
+        "head_camera": 12143,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05144496238065699,
+          "p95": 0.05388361831065254,
+          "maximum": 0.05408286517183569
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.05077594756164672,
+          "p95": 0.05356793782628984,
+          "maximum": 0.05384894401919382
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0021665825511831827,
+          "p95": 0.00219423430248753,
+          "maximum": 0.00220918193832631
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-84.npz": "3ffb5562f2b9598d38a27fe3bfd8650a6cf04117d4aa97f2d172fa9d95a3526b",
+        "empty-84.npz": "bf94aa125f6ab9c15a43e9199ae13ca7f2d096543b2bef38cdc1aa08ec4c17ac",
+        "sensor-84.json": "5a62144d68e123d8574b239383fc18239badbcf928e984ef7bf0e20d287b867e",
+        "decisions/decision-000084.npz": "830b51983bbd7ec8242a2d7ba42efcd57d442f8c1f0da353ee53bce1252ad0bd",
+        "decisions/decision-000084-request.json": "593e37c10dc6d0a5044b944a4a7f154b42966e1f8412e3266e666bb467ad0018"
+      }
+    },
+    {
+      "event": 85,
+      "step": 12861,
+      "points_by_camera": {
+        "head_camera": 12142,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05137763568870923,
+          "p95": 0.053816347590625924,
+          "maximum": 0.05401537151641378
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.050863350850931965,
+          "p95": 0.05365138155053728,
+          "maximum": 0.05394854816768202
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0023340168504546455,
+          "p95": 0.002366161128384192,
+          "maximum": 0.002378114711575563
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-85.npz": "0f1c0fcbaaa5339ce3502ff9f8541659e853df5a68f29eb7e66bbc74bc7eec98",
+        "empty-85.npz": "6f5d2c98943979b172518c3672aa7ad328c091dfab84d5f293c3cae47c330c27",
+        "sensor-85.json": "12bb0a8c043fda8fad2e5ffa42b3f7b403d5096ac0bdd0779fc18e6975ebaebc",
+        "decisions/decision-000085.npz": "652d576f98d6b6879201bfc46a3ca97e70e9870f31cb321687bdf85fcea07e49",
+        "decisions/decision-000085-request.json": "d00140874dafa7c278cb599ad9b8845463cbbb7fbb2fda47def9c13983177a98"
+      }
+    },
+    {
+      "event": 86,
+      "step": 12961,
+      "points_by_camera": {
+        "head_camera": 12142,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05137763568870923,
+          "p95": 0.053816347590625924,
+          "maximum": 0.05401537151641378
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.050904371983108376,
+          "p95": 0.05370142050996947,
+          "maximum": 0.053979107883719735
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.002368143105911713,
+          "p95": 0.0023987027645034687,
+          "maximum": 0.0024035922575080804
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-86.npz": "b585eff043a5cac00495b55a9c74211957a7186214323da022c82d2e5de7e095",
+        "empty-86.npz": "d7c12279112bea4b445966baceb0b425dd0f72cef20eaf6c758249328a6926db",
+        "sensor-86.json": "575f85c768e59f5237448df9eb0b9487fa92f50c5fe02ee8bdcf70d509a2f5d3",
+        "decisions/decision-000086.npz": "b2450bb3124ff0a8697a2b7ab5d75ed07933d24d5c2ce6f126fbb5fbcb1b986f",
+        "decisions/decision-000086-request.json": "6ee32349fe2fe778b95ed7e30cf63027de8c175a17998dce2ffae5a10b368f07"
+      }
+    },
+    {
+      "event": 87,
+      "step": 13061,
+      "points_by_camera": {
+        "head_camera": 12142,
+        "left_camera": 22330,
+        "right_camera": 76800,
+        "third_camera": 0
+      },
+      "overlapping_table_surface_mm": {
+        "head_camera+left_camera": {
+          "n": 244,
+          "median": 0.05137763568870923,
+          "p95": 0.053816347590625924,
+          "maximum": 0.05401537151641378
+        },
+        "head_camera+right_camera": {
+          "n": 395,
+          "median": 0.05094546671131184,
+          "p95": 0.05374520163364878,
+          "maximum": 0.054017391413992755
+        },
+        "head_camera+third_camera": null,
+        "left_camera+right_camera": {
+          "n": 69,
+          "median": 0.0024152331657774084,
+          "p95": 0.0024473970418398493,
+          "maximum": 0.0024560567965750124
+        },
+        "left_camera+third_camera": null,
+        "right_camera+third_camera": null
+      },
+      "input_sha256": {
+        "frame-87.npz": "fdbcd2a3cafe2d94f309a7f9fcd1998f2b75cb19adde89b07f605cab0d429518",
+        "empty-87.npz": "b5f20622869590653fd8b147512e25350e63fe9230e88a287d1c192adb668048",
+        "sensor-87.json": "7347dc1282de6d4a16b9007d411342ed8d185bfee534f742c029b188e230a7ab",
+        "decisions/decision-000087.npz": "192932ead1029f39c20a620ec8e297b4ee2d0ef022719478fca2ffbbe67f4097",
+        "decisions/decision-000087-request.json": "f76d0e2e1fb7d51268b231f55c29d50a7a82855c4a3de4ed65c34ee57f83c2ed"
+      }
+    }
+  ],
+  "label_receipt_sha256": {
+    "77": "ed1f38857a64de1decfeea5a19d668018b550d1663d6f90410b60ca0cd91df1b",
+    "78": "4a28b978963e6917c6b895a1e97771c416def463e7a082609fd0fb6aff8e3d15",
+    "79": "9bf2d97851ead061953e4e5b8a59469f8b426c992bc63d5b2a11b77a920c247c",
+    "80": "35719bd9a8d451c478da1885b264ceb061c1d7a54f106da72e5967f01270d4ac",
+    "81": "fc9f79a798f551cea52f952b0128b04fbf8442ac9705b5ba09349638e68db2c7",
+    "82": "0c3192dfa37120f83360ebe05cb12245109a7a56dbf43e786149c8e749a0c5fe",
+    "83": "f9ecd1301f506e72d450ccaf06eea5cb0f0f7fab5f0dc1ebfcf6d48a441f5ef9",
+    "84": "ab06efc21f8fe1fdaa732f936996e92f6beb4e01ef7f36859db1d278d22dadba",
+    "85": "ead3b7c1834f3a41e07a31cf9ca8ba7adca6848b43b382f1a37517771588a9b4",
+    "86": "4e093fb68d6223b8914b0e22a230a62edb67b507db861149735745d8dc53bf1c",
+    "87": "39211fe28fa24c09828f2a03d3eca2edf8dc9ab15e33b1e74b03476daa91c26b"
+  }
+}

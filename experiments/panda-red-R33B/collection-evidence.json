@@ -1,0 +1,9 @@
+{
+  "path": "collection-evidence.tgz",
+  "bytes": 357540571,
+  "sha256": "9e4f5c2073ee233891188b9735fa99ebf92e8eec7fc42794c5068e6a67278ea5",
+  "index_sha256": "f3922678272ac984def39f84fa4c8d520cc51e123c60420cd1ee2030df0c3945",
+  "files": 4376,
+  "admitted": 14,
+  "failed": 2
+}

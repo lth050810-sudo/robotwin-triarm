@@ -1,0 +1,4042 @@
+{
+  "table": {
+    "group1": {
+      "original": {
+        "elsewhere": {
+          "move_n": 3,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 18,
+          "early": 12,
+          "start_n": 7,
+          "miss": 2
+        }
+      },
+      "xy": {
+        "elsewhere": {
+          "move_n": 21,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 30,
+          "early": 17,
+          "start_n": 7,
+          "miss": 5
+        }
+      },
+      "high": {
+        "elsewhere": {
+          "move_n": 13,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 35,
+          "early": 16,
+          "start_n": 7,
+          "miss": 3
+        }
+      }
+    },
+    "group2": {
+      "original": {
+        "elsewhere": {
+          "move_n": 3,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 18,
+          "early": 12,
+          "start_n": 7,
+          "miss": 2
+        }
+      },
+      "xy": {
+        "elsewhere": {
+          "move_n": 21,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 30,
+          "early": 19,
+          "start_n": 7,
+          "miss": 2
+        }
+      },
+      "high": {
+        "elsewhere": {
+          "move_n": 13,
+          "early": 0,
+          "start_n": 0,
+          "miss": 0
+        },
+        "near_aligned": {
+          "move_n": 35,
+          "early": 18,
+          "start_n": 7,
+          "miss": 3
+        }
+      }
+    }
+  },
+  "details": [
+    {
+      "group": "group1",
+      "source": "full-0",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 79.28882912861101,
+      "xy_mm": 0.44314586809145046,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "full-0",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 49.099308048036164,
+      "xy_mm": 0.8293145496241207,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "full-0",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.672139151565737,
+      "xy_mm": 1.8935425497628156,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "full-0",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": -0.0038993666670350535,
+      "xy_mm": 0.1610291401529841,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111701",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        1,
+        6,
+        2
+      ],
+      "gap_mm": 0.35483045893125365,
+      "xy_mm": 0.1778158389258809,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111701",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3204273355104448,
+      "xy_mm": 0.10985806744964563,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111701",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2664842045666944,
+      "xy_mm": 0.12164118528568274,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111701",
+      "event": 67,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.21975265322671333,
+      "xy_mm": 0.13801100662862964,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111704",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5008086870246586,
+      "xy_mm": 0.43314345098837514,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111704",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4845029883144605,
+      "xy_mm": 0.29924650247567924,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111704",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3816641991745229,
+      "xy_mm": 0.32428852974911326,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111704",
+      "event": 68,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3017134575959801,
+      "xy_mm": 0.3521519232665832,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111707",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.32657859382158705,
+      "xy_mm": 0.3370396516417952,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111707",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.24451604868249888,
+      "xy_mm": 0.3898787489253991,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111707",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.20888328248461363,
+      "xy_mm": 0.390186511434576,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111707",
+      "event": 75,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.1744959851166641,
+      "xy_mm": 0.39846418533794065,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111710",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4385400738421765,
+      "xy_mm": 0.09975916698946598,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111710",
+      "event": 86,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.35545815688270466,
+      "xy_mm": 0.09179982117473098,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111710",
+      "event": 87,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.28864928787540123,
+      "xy_mm": 0.10763109299589711,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111710",
+      "event": 88,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.23489032315195146,
+      "xy_mm": 0.1259425926623268,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111712",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.6155809426534944,
+      "xy_mm": 0.5978716656679103,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111712",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4359987486802481,
+      "xy_mm": 0.6750406085434758,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111712",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.34702854853226484,
+      "xy_mm": 0.6970278268977379,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111712",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.275898906763409,
+      "xy_mm": 0.7207400425495735,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111714",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        1,
+        6,
+        2
+      ],
+      "gap_mm": 0.3518085075249644,
+      "xy_mm": 0.6493098969710822,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111714",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.32403245370018396,
+      "xy_mm": 0.6394054588969227,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111714",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2580563988872129,
+      "xy_mm": 0.655213963594511,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "full-2026111714",
+      "event": 79,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2096687830037638,
+      "xy_mm": 0.6615173206886953,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.42640935944753267,
+      "xy_mm": 52.97079520144265,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.900118381187681,
+      "xy_mm": 46.53090995521976,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 9.141608758528058,
+      "xy_mm": 1.4807344335128456,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-xy",
+      "event": 76,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": -0.007559587470410634,
+      "xy_mm": 0.21927591444061664,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5531637824297917,
+      "xy_mm": 52.99570932952737,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.835048883069561,
+      "xy_mm": 46.236523131260846,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.506001622485087,
+      "xy_mm": 1.4890687614689235,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3113821596495612,
+      "xy_mm": 0.4399829198225742,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.25700225267442534,
+      "xy_mm": 0.4063033235726044,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-xy",
+      "event": 74,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.21333270564090867,
+      "xy_mm": 0.4168903322962315,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5498824607902222,
+      "xy_mm": 52.90673920351173,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.593836260589654,
+      "xy_mm": 46.43240762966117,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 4.225064487135768,
+      "xy_mm": 1.2432306910665782,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.47769924883424153,
+      "xy_mm": 0.41496751029670387,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.47577103233462026,
+      "xy_mm": 0.2778630737251354,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3659936642492312,
+      "xy_mm": 0.31179631396841506,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.31516010073448797,
+      "xy_mm": 0.2572311691572951,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2551333444634025,
+      "xy_mm": 0.27343696120400635,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.19369016088639768,
+      "xy_mm": 0.27063354146890484,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-xy",
+      "event": 75,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.16900878461834168,
+      "xy_mm": 0.2647753113687146,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4676516398175039,
+      "xy_mm": 52.96527338478022,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.580786311865538,
+      "xy_mm": 46.40489207587013,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 3.141128624202338,
+      "xy_mm": 1.1633066153284108,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.561891283646986,
+      "xy_mm": 0.40313938831829826,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.49847836358903663,
+      "xy_mm": 0.30530979649448275,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4130797928084178,
+      "xy_mm": 0.3106567302703787,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3304714775218329,
+      "xy_mm": 0.29019993689600565,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.29193208862201914,
+      "xy_mm": 0.2714688440703948,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.25881989725783683,
+      "xy_mm": 0.23316543286880792,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-xy",
+      "event": 78,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.21053810166191766,
+      "xy_mm": 0.24860540324781977,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 1.7514618428447193,
+      "xy_mm": 53.01821858963514,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 12.755504498640718,
+      "xy_mm": 46.322730901576314,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 1.0009708614607717,
+      "xy_mm": 0.3236734040742204,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.893903847820738,
+      "xy_mm": 0.11391912866217024,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.813819969511151,
+      "xy_mm": 0.12288239256170484,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 86,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.7088379557994315,
+      "xy_mm": 0.12115258688407564,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 87,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.616730013578497,
+      "xy_mm": 0.19786699534909807,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 88,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.509729062969221,
+      "xy_mm": 0.18161236041118406,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 89,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.30111414245963886,
+      "xy_mm": 0.234094737786939,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-xy",
+      "event": 90,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.23225819636328993,
+      "xy_mm": 0.2183358496079694,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4327694259238939,
+      "xy_mm": 53.014113249446474,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.75662890355504,
+      "xy_mm": 46.15438994840422,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.391392152569409,
+      "xy_mm": 1.900984896029532,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.33344128486579905,
+      "xy_mm": 0.7685225372627768,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.577003046662746,
+      "xy_mm": 0.7147177923914805,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5122262232170698,
+      "xy_mm": 0.6732902531369552,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.42391397229324923,
+      "xy_mm": 0.6232212766697165,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.34927848014162066,
+      "xy_mm": 0.6277122962016187,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.30433366250227323,
+      "xy_mm": 0.583796032237906,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2514451792312471,
+      "xy_mm": 0.5922353322621376,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.18508038672066363,
+      "xy_mm": 0.5952544737202404,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-xy",
+      "event": 76,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.1544706741682944,
+      "xy_mm": 0.5986115868020674,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.589786536302455,
+      "xy_mm": 52.990864424735214,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.870690453602123,
+      "xy_mm": 46.16288538491918,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.543912431066744,
+      "xy_mm": 1.3068888334772124,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3077347139913513,
+      "xy_mm": 0.6542268165589817,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.27597339177978597,
+      "xy_mm": 0.6494551376025024,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-xy",
+      "event": 82,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.21600087517145994,
+      "xy_mm": 0.6641205891287852,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.07188145859507,
+      "xy_mm": 0.4636695017586441,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-height",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.438622472565257,
+      "xy_mm": 2.186465699948415,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-0-height",
+      "event": 72,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": -0.005005399525117582,
+      "xy_mm": 0.16411461831795912,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-height",
+      "event": 62,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.088375686079885,
+      "xy_mm": 0.4067475020250258,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.675987973656895,
+      "xy_mm": 1.9871309119939413,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3493019407311664,
+      "xy_mm": 0.289492570622448,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2565641724194734,
+      "xy_mm": 0.26117833540415536,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111701-height",
+      "event": 66,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.22328571724472113,
+      "xy_mm": 0.25620492624283137,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.279240041972486,
+      "xy_mm": 0.4172887922632772,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 3.360459769243434,
+      "xy_mm": 1.9708609278903813,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.47100022418472776,
+      "xy_mm": 0.47929380527823023,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.49850240732736495,
+      "xy_mm": 0.31250422650429954,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.38066680890319304,
+      "xy_mm": 0.3609911940822791,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.33435201721283647,
+      "xy_mm": 0.300972124059201,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2676977880449769,
+      "xy_mm": 0.313501318653762,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.00672810499435883,
+      "xy_mm": 0.31826141321473017,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111704-height",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.009725336140277818,
+      "xy_mm": 0.3590251511033048,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.35494848317258,
+      "xy_mm": 0.2817688396668851,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 2.286030634996578,
+      "xy_mm": 1.7774734442967342,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5237500334178975,
+      "xy_mm": 0.3987806370514528,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4815371857835018,
+      "xy_mm": 0.2845927449427358,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3887584075250672,
+      "xy_mm": 0.30379345780282446,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.30934775489160415,
+      "xy_mm": 0.28497158877973894,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2711647151660799,
+      "xy_mm": 0.26929671098696045,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.20061756304136935,
+      "xy_mm": 0.27185912817763064,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111707-height",
+      "event": 74,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.1736660680578126,
+      "xy_mm": 0.2674905415547967,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.727125309758804,
+      "xy_mm": 0.7739806301907883,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.37362939237485193,
+      "xy_mm": 0.953578403794387,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5616656950557726,
+      "xy_mm": 0.29673261206971346,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.441806756511788,
+      "xy_mm": 0.22106460861962507,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.36113553258120135,
+      "xy_mm": 0.22212738944354854,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.32069266953244124,
+      "xy_mm": 0.1547108394753316,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.25873307746813623,
+      "xy_mm": 0.17303134285690222,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.19499852827946995,
+      "xy_mm": 0.17148243064269483,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111710-height",
+      "event": 85,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.16351655896301764,
+      "xy_mm": 0.17299316558535366,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 62,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 36.86899771685728,
+      "xy_mm": 0.5287352290132759,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.008598897971744,
+      "xy_mm": 2.2189059549358823,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3526783468740433,
+      "xy_mm": 0.7640609560469456,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3304207143346076,
+      "xy_mm": 0.6868400173994459,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2610965590904044,
+      "xy_mm": 0.7177690192475501,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2538956643591064,
+      "xy_mm": 0.6719483739861019,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111712-height",
+      "event": 68,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.19233702653245643,
+      "xy_mm": 0.7024805656043459,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.079135875914346,
+      "xy_mm": 0.4771874875232786,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.612482200898867,
+      "xy_mm": 2.0104095084022777,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3425502768043671,
+      "xy_mm": 0.6152298556717222,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3121423588799104,
+      "xy_mm": 0.5828047658382084,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.24697230363523204,
+      "xy_mm": 0.5907425589833629,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.7873858804219935,
+      "xy_mm": 0.35167380350534166,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.6390797426726778,
+      "xy_mm": 0.48067524366601816,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5452005095849302,
+      "xy_mm": 0.48270750754785263,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4583044240270908,
+      "xy_mm": 0.47563149893866524,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.39245730026008374,
+      "xy_mm": 0.4931302805809509,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.32752653068111215,
+      "xy_mm": 0.48985207015159987,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.28780298473796506,
+      "xy_mm": 0.5054902580376437,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group1",
+      "source": "red-2026111714-height",
+      "event": 86,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2362706929488212,
+      "xy_mm": 0.5007457731012297,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-0",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 79.28882912861101,
+      "xy_mm": 0.44314586809145046,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "full-0",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 49.099308048036164,
+      "xy_mm": 0.8293145496241207,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "full-0",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.672139151565737,
+      "xy_mm": 1.8935425497628156,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "full-0",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": -0.0038993666670350535,
+      "xy_mm": 0.1610291401529841,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111701",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        1,
+        6,
+        2
+      ],
+      "gap_mm": 0.35483045893125365,
+      "xy_mm": 0.1778158389258809,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111701",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3204273355104448,
+      "xy_mm": 0.10985806744964563,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111701",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2664842045666944,
+      "xy_mm": 0.12164118528568274,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111701",
+      "event": 67,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.21975265322671333,
+      "xy_mm": 0.13801100662862964,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111704",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5008086870246586,
+      "xy_mm": 0.43314345098837514,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111704",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4845029883144605,
+      "xy_mm": 0.29924650247567924,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111704",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3816641991745229,
+      "xy_mm": 0.32428852974911326,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111704",
+      "event": 68,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3017134575959801,
+      "xy_mm": 0.3521519232665832,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111707",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.32657859382158705,
+      "xy_mm": 0.3370396516417952,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111707",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.24451604868249888,
+      "xy_mm": 0.3898787489253991,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111707",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.20888328248461363,
+      "xy_mm": 0.390186511434576,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111707",
+      "event": 75,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.1744959851166641,
+      "xy_mm": 0.39846418533794065,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111710",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4385400738421765,
+      "xy_mm": 0.09975916698946598,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111710",
+      "event": 86,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.35545815688270466,
+      "xy_mm": 0.09179982117473098,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111710",
+      "event": 87,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.28864928787540123,
+      "xy_mm": 0.10763109299589711,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111710",
+      "event": 88,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.23489032315195146,
+      "xy_mm": 0.1259425926623268,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111712",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.6155809426534944,
+      "xy_mm": 0.5978716656679103,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111712",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4359987486802481,
+      "xy_mm": 0.6750406085434758,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111712",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.34702854853226484,
+      "xy_mm": 0.6970278268977379,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111712",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.275898906763409,
+      "xy_mm": 0.7207400425495735,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111714",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        1,
+        6,
+        2
+      ],
+      "gap_mm": 0.3518085075249644,
+      "xy_mm": 0.6493098969710822,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111714",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.32403245370018396,
+      "xy_mm": 0.6394054588969227,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111714",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2580563988872129,
+      "xy_mm": 0.655213963594511,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "full-2026111714",
+      "event": 79,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2096687830037638,
+      "xy_mm": 0.6615173206886953,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.42640935944753267,
+      "xy_mm": 52.97079520144265,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.900118381187681,
+      "xy_mm": 46.53090995521976,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 9.141608758528058,
+      "xy_mm": 1.4807344335128456,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-xy",
+      "event": 76,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": -0.007559587470410634,
+      "xy_mm": 0.21927591444061664,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5531637824297917,
+      "xy_mm": 52.99570932952737,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.835048883069561,
+      "xy_mm": 46.236523131260846,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.506001622485087,
+      "xy_mm": 1.4890687614689235,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3113821596495612,
+      "xy_mm": 0.4399829198225742,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.25700225267442534,
+      "xy_mm": 0.4063033235726044,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-xy",
+      "event": 74,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.21333270564090867,
+      "xy_mm": 0.4168903322962315,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5498824607902222,
+      "xy_mm": 52.90673920351173,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.593836260589654,
+      "xy_mm": 46.43240762966117,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 4.225064487135768,
+      "xy_mm": 1.2432306910665782,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.47769924883424153,
+      "xy_mm": 0.41496751029670387,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.47577103233462026,
+      "xy_mm": 0.2778630737251354,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3659936642492312,
+      "xy_mm": 0.31179631396841506,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.31516010073448797,
+      "xy_mm": 0.2572311691572951,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2551333444634025,
+      "xy_mm": 0.27343696120400635,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.19369016088639768,
+      "xy_mm": 0.27063354146890484,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-xy",
+      "event": 75,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.16900878461834168,
+      "xy_mm": 0.2647753113687146,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4676516398175039,
+      "xy_mm": 52.96527338478022,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.580786311865538,
+      "xy_mm": 46.40489207587013,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 3.141128624202338,
+      "xy_mm": 1.1633066153284108,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.561891283646986,
+      "xy_mm": 0.40313938831829826,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.49847836358903663,
+      "xy_mm": 0.30530979649448275,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4130797928084178,
+      "xy_mm": 0.3106567302703787,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3304714775218329,
+      "xy_mm": 0.29019993689600565,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.29193208862201914,
+      "xy_mm": 0.2714688440703948,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.25881989725783683,
+      "xy_mm": 0.23316543286880792,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-xy",
+      "event": 78,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.21053810166191766,
+      "xy_mm": 0.24860540324781977,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 1.7514618428447193,
+      "xy_mm": 53.01821858963514,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 12.755504498640718,
+      "xy_mm": 46.322730901576314,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 1.0009708614607717,
+      "xy_mm": 0.3236734040742204,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.893903847820738,
+      "xy_mm": 0.11391912866217024,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.813819969511151,
+      "xy_mm": 0.12288239256170484,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 86,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.7088379557994315,
+      "xy_mm": 0.12115258688407564,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 87,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.616730013578497,
+      "xy_mm": 0.19786699534909807,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 88,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.509729062969221,
+      "xy_mm": 0.18161236041118406,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 89,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.30111414245963886,
+      "xy_mm": 0.234094737786939,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-xy",
+      "event": 90,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.23225819636328993,
+      "xy_mm": 0.2183358496079694,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4327694259238939,
+      "xy_mm": 53.014113249446474,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.75662890355504,
+      "xy_mm": 46.15438994840422,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.391392152569409,
+      "xy_mm": 1.900984896029532,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.33344128486579905,
+      "xy_mm": 0.7685225372627768,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.577003046662746,
+      "xy_mm": 0.7147177923914805,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5122262232170698,
+      "xy_mm": 0.6732902531369552,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.42391397229324923,
+      "xy_mm": 0.6232212766697165,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.34927848014162066,
+      "xy_mm": 0.6277122962016187,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.30433366250227323,
+      "xy_mm": 0.583796032237906,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2514451792312471,
+      "xy_mm": 0.5922353322621376,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.18508038672066363,
+      "xy_mm": 0.5952544737202404,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-xy",
+      "event": 76,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.1544706741682944,
+      "xy_mm": 0.5986115868020674,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.589786536302455,
+      "xy_mm": 52.990864424735214,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 11.870690453602123,
+      "xy_mm": 46.16288538491918,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.543912431066744,
+      "xy_mm": 1.3068888334772124,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3077347139913513,
+      "xy_mm": 0.6542268165589817,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.27597339177978597,
+      "xy_mm": 0.6494551376025024,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-xy",
+      "event": 82,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.21600087517145994,
+      "xy_mm": 0.6641205891287852,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.07188145859507,
+      "xy_mm": 0.4636695017586441,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-height",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 8.438622472565257,
+      "xy_mm": 2.186465699948415,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-0-height",
+      "event": 72,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": -0.005005399525117582,
+      "xy_mm": 0.16411461831795912,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-height",
+      "event": 62,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.088375686079885,
+      "xy_mm": 0.4067475020250258,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.675987973656895,
+      "xy_mm": 1.9871309119939413,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3493019407311664,
+      "xy_mm": 0.289492570622448,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2565641724194734,
+      "xy_mm": 0.26117833540415536,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111701-height",
+      "event": 66,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.22328571724472113,
+      "xy_mm": 0.25620492624283137,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.279240041972486,
+      "xy_mm": 0.4172887922632772,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 3.360459769243434,
+      "xy_mm": 1.9708609278903813,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.47100022418472776,
+      "xy_mm": 0.47929380527823023,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.49850240732736495,
+      "xy_mm": 0.31250422650429954,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.38066680890319304,
+      "xy_mm": 0.3609911940822791,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.33435201721283647,
+      "xy_mm": 0.300972124059201,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2676977880449769,
+      "xy_mm": 0.313501318653762,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.00672810499435883,
+      "xy_mm": 0.31826141321473017,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111704-height",
+      "event": 71,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.009725336140277818,
+      "xy_mm": 0.3590251511033048,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.35494848317258,
+      "xy_mm": 0.2817688396668851,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 2.286030634996578,
+      "xy_mm": 1.7774734442967342,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 68,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5237500334178975,
+      "xy_mm": 0.3987806370514528,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 69,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.4815371857835018,
+      "xy_mm": 0.2845927449427358,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 70,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.3887584075250672,
+      "xy_mm": 0.30379345780282446,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 71,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.30934775489160415,
+      "xy_mm": 0.28497158877973894,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 72,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2711647151660799,
+      "xy_mm": 0.26929671098696045,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 73,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.20061756304136935,
+      "xy_mm": 0.27185912817763064,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111707-height",
+      "event": 74,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.1736660680578126,
+      "xy_mm": 0.2674905415547967,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.727125309758804,
+      "xy_mm": 0.7739806301907883,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.37362939237485193,
+      "xy_mm": 0.953578403794387,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.5616656950557726,
+      "xy_mm": 0.29673261206971346,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.441806756511788,
+      "xy_mm": 0.22106460861962507,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.36113553258120135,
+      "xy_mm": 0.22212738944354854,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.32069266953244124,
+      "xy_mm": 0.1547108394753316,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.25873307746813623,
+      "xy_mm": 0.17303134285690222,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.19499852827946995,
+      "xy_mm": 0.17148243064269483,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111710-height",
+      "event": 85,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.16351655896301764,
+      "xy_mm": 0.17299316558535366,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 62,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 36.86899771685728,
+      "xy_mm": 0.5287352290132759,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 63,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.008598897971744,
+      "xy_mm": 2.2189059549358823,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 64,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3526783468740433,
+      "xy_mm": 0.7640609560469456,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 65,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3304207143346076,
+      "xy_mm": 0.6868400173994459,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 66,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2610965590904044,
+      "xy_mm": 0.7177690192475501,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 67,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.2538956643591064,
+      "xy_mm": 0.6719483739861019,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111712-height",
+      "event": 68,
+      "phase": "begin",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.19233702653245643,
+      "xy_mm": 0.7024805656043459,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 74,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 37.079135875914346,
+      "xy_mm": 0.4771874875232786,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 75,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 7.612482200898867,
+      "xy_mm": 2.0104095084022777,
+      "band": "elsewhere"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 76,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3425502768043671,
+      "xy_mm": 0.6152298556717222,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 77,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.3121423588799104,
+      "xy_mm": 0.5828047658382084,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 78,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.24697230363523204,
+      "xy_mm": 0.5907425589833629,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 79,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.7873858804219935,
+      "xy_mm": 0.35167380350534166,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 80,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.6390797426726778,
+      "xy_mm": 0.48067524366601816,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 81,
+      "phase": "move",
+      "predicted": [
+        6,
+        2,
+        2
+      ],
+      "gap_mm": 0.5452005095849302,
+      "xy_mm": 0.48270750754785263,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 82,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.4583044240270908,
+      "xy_mm": 0.47563149893866524,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 83,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.39245730026008374,
+      "xy_mm": 0.4931302805809509,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 84,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.32752653068111215,
+      "xy_mm": 0.48985207015159987,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 85,
+      "phase": "move",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.28780298473796506,
+      "xy_mm": 0.5054902580376437,
+      "band": "near_aligned"
+    },
+    {
+      "group": "group2",
+      "source": "red-2026111714-height",
+      "event": 86,
+      "phase": "begin",
+      "predicted": [
+        0,
+        6,
+        2
+      ],
+      "gap_mm": 0.2362706929488212,
+      "xy_mm": 0.5007457731012297,
+      "band": "near_aligned"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "accepted": [
+    {
+      "seed": 0,
+      "category": "height",
+      "run": "red-0-height-a1",
+      "designated": 70,
+      "start": 72,
+      "events": 5,
+      "phase_counts": {
+        "move": 2,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 7,
+      "sensor_gap_mm": 37.07188145859507,
+      "sensor_xy_mm": 0.4636695017586441,
+      "phys_gap_mm": 37.07491755651515,
+      "phys_xy_mm": 0.47138024138330364,
+      "red_stable_steps": 446,
+      "raw_window_sha256": "cc73bd89debe38a9eaecda6e1653a9b1325e9e70cd225fd9ba025174200e9d6d"
+    },
+    {
+      "seed": 0,
+      "category": "xy",
+      "run": "red-0-xy-a1",
+      "designated": 73,
+      "start": 76,
+      "events": 6,
+      "phase_counts": {
+        "move": 3,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 8,
+      "sensor_gap_mm": 0.42640935944753267,
+      "sensor_xy_mm": 52.97079520144265,
+      "phys_gap_mm": 0.4232631279250665,
+      "phys_xy_mm": 56.0381221487593,
+      "red_stable_steps": 446,
+      "raw_window_sha256": "cef2601d437ce99bf1f51d840b037b1c4fcf693a75a1cde5749f6af56d655d60"
+    },
+    {
+      "seed": 2026111701,
+      "category": "height",
+      "run": "red-2026111701-height-a1",
+      "designated": 62,
+      "start": 66,
+      "events": 7,
+      "phase_counts": {
+        "move": 4,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 9,
+      "sensor_gap_mm": 37.088375686079885,
+      "sensor_xy_mm": 0.4067475020250258,
+      "phys_gap_mm": 37.06775673017548,
+      "phys_xy_mm": 0.4154440348902139,
+      "red_stable_steps": 446,
+      "raw_window_sha256": "68b1ba136ec932c27f5af2f85dbd0b71d00375bcd8b2d46d593f413bf091b059"
+    },
+    {
+      "seed": 2026111701,
+      "category": "xy",
+      "run": "red-2026111701-xy-a2",
+      "designated": 69,
+      "start": 74,
+      "events": 8,
+      "phase_counts": {
+        "move": 5,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 10,
+      "sensor_gap_mm": 0.5531637824297917,
+      "sensor_xy_mm": 52.99570932952737,
+      "phys_gap_mm": 0.5260677429305138,
+      "phys_xy_mm": 56.06797919709153,
+      "red_stable_steps": 446,
+      "raw_window_sha256": "5781f6bbd7555e5b89b21c91368995758057d52e3c01bf69bedf22bc51a52e8d"
+    },
+    {
+      "seed": 2026111704,
+      "category": "height",
+      "run": "red-2026111704-height-a1",
+      "designated": 63,
+      "start": 71,
+      "events": 11,
+      "phase_counts": {
+        "move": 8,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 13,
+      "sensor_gap_mm": 37.279240041972486,
+      "sensor_xy_mm": 0.4172887922632772,
+      "phys_gap_mm": 37.26437591608378,
+      "phys_xy_mm": 0.4205149171331377,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "721be66333be6fc36d3062b285815d0fef963cc246705d96850133906575a16d"
+    },
+    {
+      "seed": 2026111704,
+      "category": "xy",
+      "run": "red-2026111704-xy-a1",
+      "designated": 66,
+      "start": 75,
+      "events": 12,
+      "phase_counts": {
+        "move": 9,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 14,
+      "sensor_gap_mm": 0.5498824607902222,
+      "sensor_xy_mm": 52.90673920351173,
+      "phys_gap_mm": 0.5294660332196832,
+      "phys_xy_mm": 55.92186016507672,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "0f87b54afb825e390095fbf2100dde09877f2230a793e8f68bc7d3eae0412334"
+    },
+    {
+      "seed": 2026111707,
+      "category": "height",
+      "run": "red-2026111707-height-a2",
+      "designated": 66,
+      "start": 74,
+      "events": 11,
+      "phase_counts": {
+        "move": 8,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 13,
+      "sensor_gap_mm": 37.35494848317258,
+      "sensor_xy_mm": 0.2817688396668851,
+      "phys_gap_mm": 37.348465394222764,
+      "phys_xy_mm": 0.29199340568033555,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "22803f9c5c66f2f027203029c4b54cb2f19f6dd58e9874240f9db0c786352a91"
+    },
+    {
+      "seed": 2026111707,
+      "category": "xy",
+      "run": "red-2026111707-xy-a1",
+      "designated": 69,
+      "start": 78,
+      "events": 12,
+      "phase_counts": {
+        "move": 9,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 14,
+      "sensor_gap_mm": 0.4676516398175039,
+      "sensor_xy_mm": 52.96527338478022,
+      "phys_gap_mm": 0.4547482394456903,
+      "phys_xy_mm": 55.89032959417149,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "4b8dd6146458d272c3a857178493073f5e459a2d58e1739afb33ea0835cfa79c"
+    },
+    {
+      "seed": 2026111710,
+      "category": "height",
+      "run": "red-2026111710-height-a1",
+      "designated": 77,
+      "start": 85,
+      "events": 11,
+      "phase_counts": {
+        "move": 8,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 13,
+      "sensor_gap_mm": 37.727125309758804,
+      "sensor_xy_mm": 0.7739806301907883,
+      "phys_gap_mm": 37.72047319905592,
+      "phys_xy_mm": 0.7842370874456913,
+      "red_stable_steps": 442,
+      "raw_window_sha256": "2021a9cee2446baabcde56b0dbc7451bcae2b102b089bf3242f4ce220aebf04c"
+    },
+    {
+      "seed": 2026111710,
+      "category": "xy",
+      "run": "red-2026111710-xy-a1",
+      "designated": 81,
+      "start": 90,
+      "events": 12,
+      "phase_counts": {
+        "move": 9,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 14,
+      "sensor_gap_mm": 1.7514618428447193,
+      "sensor_xy_mm": 53.01821858963514,
+      "phys_gap_mm": 1.7444040590702814,
+      "phys_xy_mm": 55.86446981798518,
+      "red_stable_steps": 442,
+      "raw_window_sha256": "2daa5cc1d1e80e7ddd76e9f781a5e4efb0e0021af80816ca145e99d54283a7d8"
+    },
+    {
+      "seed": 2026111712,
+      "category": "height",
+      "run": "red-2026111712-height-a1",
+      "designated": 62,
+      "start": 68,
+      "events": 9,
+      "phase_counts": {
+        "move": 6,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 11,
+      "sensor_gap_mm": 36.86899771685728,
+      "sensor_xy_mm": 0.5287352290132759,
+      "phys_gap_mm": 36.84586701653247,
+      "phys_xy_mm": 0.5361942898767259,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "a2f2cb83f0846d1eb4a8c3f78b2086a8631ced385627eb5795a13d179c4ddd32"
+    },
+    {
+      "seed": 2026111712,
+      "category": "xy",
+      "run": "red-2026111712-xy-a1",
+      "designated": 65,
+      "start": 76,
+      "events": 14,
+      "phase_counts": {
+        "move": 11,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 16,
+      "sensor_gap_mm": 0.4327694259238939,
+      "sensor_xy_mm": 53.014113249446474,
+      "phys_gap_mm": 0.4039158101590834,
+      "phys_xy_mm": 56.08952342575776,
+      "red_stable_steps": 448,
+      "raw_window_sha256": "3baf7423211ecdfa15defdd29a3a08ace0277186a4b7d8117e6f11c72abaf4a3"
+    },
+    {
+      "seed": 2026111714,
+      "category": "height",
+      "run": "red-2026111714-height-a1",
+      "designated": 74,
+      "start": 86,
+      "events": 15,
+      "phase_counts": {
+        "move": 12,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 17,
+      "sensor_gap_mm": 37.079135875914346,
+      "sensor_xy_mm": 0.4771874875232786,
+      "phys_gap_mm": 37.06037781125815,
+      "phys_xy_mm": 0.47766954433256437,
+      "red_stable_steps": 447,
+      "raw_window_sha256": "de01b7aa760cc9f9d70f3a76f1ba0132da77223ad77eb44ecf83b5a8060f63c6"
+    },
+    {
+      "seed": 2026111714,
+      "category": "xy",
+      "run": "red-2026111714-xy-a1",
+      "designated": 77,
+      "start": 82,
+      "events": 8,
+      "phase_counts": {
+        "move": 5,
+        "begin": 1,
+        "p100": 1,
+        "p200": 1
+      },
+      "frames": 10,
+      "sensor_gap_mm": 0.589786536302455,
+      "sensor_xy_mm": 52.990864424735214,
+      "phys_gap_mm": 0.5647650383252545,
+      "phys_xy_mm": 56.02763268271098,
+      "red_stable_steps": 446,
+      "raw_window_sha256": "9bc028dbf1a1344d63b9e37b68468be324bcf99434d86cfb3dc554b08f6c7a58"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "folder": "red-2026111701-xy-a1",
+      "error": [
+        "ValueError: Prefix changed at 47: Release needs client approach: gap_m=0.00030284261680213476"
+      ]
+    },
+    {
+      "folder": "red-2026111707-height-a1",
+      "error": [
+        "envs.robot.triarm_execution.ExecutionStopped: Collision guard stopped before physics"
+      ]
+    }
+  ]
+}

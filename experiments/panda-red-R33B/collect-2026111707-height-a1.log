@@ -1,0 +1,31 @@
+missing pytorch3d
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-R33B/collect_run.py", line 89, in <module>
+    run(task,args.seed,args.category,args.attempt,verdict,out)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-red-R33B/collect_run.py", line 51, in run
+    task.setup_demo(**cfg)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/stack_blocks_triarm.py", line 50, in setup_demo
+    super().setup_demo(**kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/collection_runtime.py", line 31, in setup_demo
+    if not flag:return super().setup_demo(**kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/factory_task.py", line 75, in setup_demo
+    super().setup_demo(**kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/cube_candidate.py", line 43, in setup_demo
+    super().setup_demo(**kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/cube_scene.py", line 21, in setup_demo
+    Base_Task._init_task_env_(self, **kwargs)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/_base_task.py", line 142, in _init_task_env_
+    self.load_camera(**kwags)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/_base_task.py", line 502, in load_camera
+    self._step_scene()  # run a physical step
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/collection_runtime.py", line 146, in _step_scene
+    if j is None:return super()._step_scene()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/task_support/stack_blocks_triarm/factory_task.py", line 283, in _step_scene
+    try:return super()._step_scene()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/sort_woodenblocks_triarm.py", line 207, in _step_scene
+    super()._step_scene()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-history-20261120-R2/candidate/src/envs/_base_task.py", line 207, in _step_scene
+    raise ExecutionStopped("Collision guard stopped before physics")
+envs.robot.triarm_execution.ExecutionStopped: Collision guard stopped before physics
+

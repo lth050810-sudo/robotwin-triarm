@@ -1,0 +1,34 @@
+{
+  "group1": {
+    "replayed_packets": 428,
+    "identical_frozen_encoders": 8,
+    "verified_weight_hashes": 8,
+    "gates": {
+      "red_begin": false,
+      "red_move": false,
+      "new_designated_no_early": true,
+      "blue": true,
+      "green": true,
+      "support": true,
+      "members": false,
+      "move_omission": true,
+      "legal": true
+    }
+  },
+  "group2": {
+    "replayed_packets": 428,
+    "identical_frozen_encoders": 0,
+    "verified_weight_hashes": 8,
+    "gates": {
+      "red_begin": false,
+      "red_move": false,
+      "new_designated_no_early": true,
+      "blue": true,
+      "green": true,
+      "support": true,
+      "members": false,
+      "move_omission": true,
+      "legal": true
+    }
+  }
+}
