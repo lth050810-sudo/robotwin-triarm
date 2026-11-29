@@ -1,0 +1,18 @@
+{
+  "coverage": {
+    "(1, 0)": 7,
+    "(2, 6)": 3,
+    "(2, 0)": 4
+  },
+  "same_windows": 287,
+  "same_layouts": 7,
+  "history_member_weights_equal": true,
+  "adapter_checks": 9,
+  "gate": {
+    "e37_to_e64": true,
+    "no_omission": true,
+    "legal": true,
+    "both": true,
+    "support_target": true
+  }
+}

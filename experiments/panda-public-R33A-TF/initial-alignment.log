@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-public-R33A-TF/ablation.py", line 116, in <module>
+    main()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-public-R33A-TF/ablation.py", line 59, in main
+    rows, features, history = load_data()
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-public-R33A-TF/ablation.py", line 35, in load_data
+    h, step = previous(folder, event)
+  File "/mnt/yy2607004_hs/robotwin-triarm/panda-public-R33A-TF/ablation.py", line 22, in previous
+    assert obs["sim_step"] == receipt["start_step"]
+KeyError: 'start_step'
