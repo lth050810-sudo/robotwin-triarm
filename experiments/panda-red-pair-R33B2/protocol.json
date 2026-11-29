@@ -1,0 +1,6 @@
+{
+  "comparison": "Frozen R33B2 log 7f95ae8 vs log+pair on exactly its seven folds, inputs, balance, pointwise squared hinge and L2.",
+  "pair": "One equally weighted pair per training trajectory. Pre-continuation begin score = frozen XYZ-adjusted begin logit plus trainable timing delta. Add mean(max(0,2-(begin_score_at_true_first_release-begin_score_at_last_accepted_move))^2), coefficient 1. No tuning.",
+  "selection": "Require four confirmed refusals predicted move, fourteen designated offsets move, archive e62/e69 negative and moving red+green, no loss in blue/member/support vs log. Among eligible candidates prefer more complete first releases, then fewer early releases, then original log on ties.",
+  "rollout": "Selected all-data checkpoint only; cold server + sim per heldout layout, unchanged R33A R8 prefix, seed 42, 256 requests and native safety budgets. No parameter/online-rule edits after selection."
+}

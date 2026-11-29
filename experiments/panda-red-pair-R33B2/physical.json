@@ -1,0 +1,294 @@
+{
+  "2026112201": {
+    "requests": 43,
+    "predictions": 43,
+    "last_event": 42,
+    "prefix_R33A": {
+      "equal_length": true,
+      "compared": 33,
+      "mismatches": [],
+      "gate_fields": {
+        "index": true,
+        "inputs": true,
+        "history": true,
+        "rng": true
+      },
+      "physical_equal": true,
+      "steps": [
+        8171,
+        8171
+      ],
+      "xyz_window_equal": true,
+      "first_execution_divergence": 39
+    },
+    "first_rejection": {
+      "event": 38,
+      "reason": "Release needs client approach: gap_m=0.0011052340583410647"
+    },
+    "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+    "physical_success": false,
+    "all_home": false,
+    "blue_stable_steps": 0,
+    "red_stable_steps": 0,
+    "red_operations": [],
+    "safety_abort": false,
+    "last_autonomous": [
+      {
+        "event": 42,
+        "step": 8715,
+        "kind": 0,
+        "members": [
+          true,
+          true,
+          true
+        ],
+        "support": [
+          true,
+          false,
+          false
+        ],
+        "ticks": 100,
+        "eligible": true,
+        "ready": false,
+        "gap_mm": 1.1052340583410647,
+        "xy_mm": 2.076721065709654,
+        "state": "HELD",
+        "states": [
+          "HELD",
+          "HELD",
+          "HELD"
+        ],
+        "submitted": true,
+        "accepted": false,
+        "reason": "Release adjustment frame/time budget exhausted",
+        "begin_score": -8.034181594848633,
+        "move_score": 8.743806838989258,
+        "gaps_mm": [
+          1.1052340583410647,
+          29.2439027864021,
+          -39.97705599758772
+        ],
+        "errors_xy_mm": [
+          2.076721065709654,
+          310.9123198077456,
+          261.74945158435503
+        ],
+        "action_scores": [
+          8.743806838989258,
+          2.296725034713745,
+          -16.533586502075195,
+          -22.743345260620117,
+          -15.574956893920898,
+          -17.938302993774414,
+          -8.034181594848633,
+          2.026522636413574
+        ],
+        "member_scores": [
+          -2.5970964431762695,
+          1.9218339920043945,
+          -2.5613865852355957,
+          -1.1788443326950073,
+          -3.4995710849761963,
+          -0.7023072242736816,
+          1.6523849964141846,
+          9.029671669006348
+        ],
+        "support_scores": [
+          7.756950378417969,
+          -6.015543460845947,
+          -6.039741516113281
+        ],
+        "executed_steps": 0
+      }
+    ],
+    "rejected": [
+      [
+        38,
+        "Release needs client approach: gap_m=0.0011052340583410647"
+      ],
+      [
+        39,
+        "Release adjustment target or cumulative budget exceeded"
+      ],
+      [
+        40,
+        "Release adjustment frame/time budget exhausted"
+      ],
+      [
+        41,
+        "Release adjustment frame/time budget exhausted"
+      ],
+      [
+        42,
+        "Release adjustment frame/time budget exhausted"
+      ]
+    ]
+  },
+  "2026112202": {
+    "requests": 63,
+    "predictions": 63,
+    "last_event": 62,
+    "prefix_R33A": {
+      "equal_length": true,
+      "compared": 33,
+      "mismatches": [],
+      "gate_fields": {
+        "index": true,
+        "inputs": true,
+        "history": true,
+        "rng": true
+      },
+      "physical_equal": true,
+      "steps": [
+        8171,
+        8171
+      ],
+      "xyz_window_equal": true,
+      "first_execution_divergence": 61
+    },
+    "first_rejection": {
+      "event": 51,
+      "reason": "Gripper targets must be in [0, 1]"
+    },
+    "terminal": "ValueError: Safety stop",
+    "physical_success": false,
+    "all_home": false,
+    "blue_stable_steps": 2869,
+    "red_stable_steps": 0,
+    "red_operations": [],
+    "safety_abort": true,
+    "last_autonomous": [
+      {
+        "event": 62,
+        "step": 11810,
+        "kind": 1,
+        "members": [
+          false,
+          true,
+          true
+        ],
+        "support": [
+          false,
+          true,
+          false
+        ],
+        "ticks": 100,
+        "eligible": false,
+        "ready": false,
+        "gap_mm": -0.0002132157385092981,
+        "xy_mm": 1.7562519399942043,
+        "state": "FREE",
+        "states": [
+          "FREE",
+          "HELD",
+          "HELD"
+        ],
+        "submitted": true,
+        "accepted": false,
+        "reason": "Support penetration",
+        "begin_score": -15.936841011047363,
+        "move_score": 1.0040814876556396,
+        "gaps_mm": [
+          -0.0002132157385092981,
+          -0.29660681806831235,
+          -11.896792480547425
+        ],
+        "errors_xy_mm": [
+          1.7562519399942043,
+          56.16507445533603,
+          298.3604841528886
+        ],
+        "action_scores": [
+          1.0040814876556396,
+          1.2560559511184692,
+          -13.66843318939209,
+          -19.272991180419922,
+          -11.198376655578613,
+          -16.67279052734375,
+          -15.936841011047363,
+          -5.404742240905762
+        ],
+        "member_scores": [
+          -3.309612989425659,
+          -3.0900144577026367,
+          0.8896825313568115,
+          -3.4595601558685303,
+          0.2047967165708542,
+          -3.4936769008636475,
+          4.968046188354492,
+          1.2840231657028198
+        ],
+        "support_scores": [
+          -5.411266803741455,
+          3.4474780559539795,
+          -5.886448860168457
+        ],
+        "executed_steps": 0
+      }
+    ],
+    "rejected": [
+      [
+        51,
+        "Gripper targets must be in [0, 1]"
+      ],
+      [
+        52,
+        "Move must identify every held object"
+      ],
+      [
+        53,
+        "Move must identify every held object"
+      ],
+      [
+        62,
+        "Support penetration"
+      ]
+    ]
+  },
+  "2026112203": {
+    "requests": 20,
+    "predictions": 20,
+    "last_event": 19,
+    "prefix_R33A": {
+      "equal_length": true,
+      "compared": 20,
+      "mismatches": []
+    },
+    "first_rejection": {
+      "event": 15,
+      "reason": "Invalid or uncentered cube closing geometry"
+    },
+    "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+    "physical_success": false,
+    "all_home": false,
+    "blue_stable_steps": 0,
+    "red_stable_steps": 0,
+    "red_operations": [],
+    "safety_abort": false,
+    "last_autonomous": [],
+    "rejected": []
+  },
+  "2026112204": {
+    "requests": 20,
+    "predictions": 20,
+    "last_event": 19,
+    "prefix_R33A": {
+      "equal_length": true,
+      "compared": 20,
+      "mismatches": []
+    },
+    "first_rejection": {
+      "event": 15,
+      "reason": "Invalid or uncentered cube closing geometry"
+    },
+    "terminal": "ValueError: Consecutive zero-step refusal budget exceeded",
+    "physical_success": false,
+    "all_home": false,
+    "blue_stable_steps": 0,
+    "red_stable_steps": 0,
+    "red_operations": [],
+    "safety_abort": false,
+    "last_autonomous": [],
+    "rejected": []
+  }
+}
