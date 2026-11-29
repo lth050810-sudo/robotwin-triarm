@@ -35,9 +35,9 @@ class ReviewBoundaryTests(unittest.TestCase):
         encoded=json.dumps(obs['previous_result'])
         for secret in ('secret_hash','snapshot_version','hidden_link','sample_position'):
             self.assertNotIn(secret,encoded)
-    def test_release_gap_has_explicit_safe_semantics(self):
+    def test_release_gap_is_redacted_from_model_feedback(self):
         obs=learning.observation(raw(),'stack',capability(),dict(accepted=False,reason='Release needs client approach: gap_m=0.0012'))
-        self.assertEqual(obs['previous_result']['reason'],dict(code='release_approach_required',gap_m=.0012))
+        self.assertEqual(obs['previous_result']['reason'],dict(code='release_approach_required'))
     def test_duplicate_sequence_cannot_pass_even_with_updated_hashes(self):
         with tempfile.TemporaryDirectory() as d:
             s=new_session(Path(d)/'new')

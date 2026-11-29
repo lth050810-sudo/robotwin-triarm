@@ -43,11 +43,7 @@ def model_reason(reason):
     if reason is None:return None
     prefix='Release needs client approach: gap_m='
     if isinstance(reason,str) and reason.startswith(prefix):
-        try:
-            gap=float(reason[len(prefix):])
-            if math.isfinite(gap) and .0003<gap<=.003:
-                return dict(code='release_approach_required',gap_m=gap)
-        except ValueError:pass
+        return dict(code='release_approach_required')
     # Do not recursively expose a full engineering result or arbitrary free text.
     return dict(code='request_rejected')
 
