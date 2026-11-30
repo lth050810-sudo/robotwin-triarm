@@ -17,13 +17,37 @@ class Frame:
     depth: np.ndarray
     intrinsic: np.ndarray
     extrinsic: np.ndarray
+    pixel_offset: tuple = (.5,.5)
+    camera_to_world: np.ndarray = None
 
 
-def locate_blocks(frames,*,max_uncertainty_m=.006):
+def sensor_pixel_offset(position,intrinsic):
+    """Recover this exposure's rays from the RGB-D sensor, never scene actors.
+
+    Ray-traced Position may use subpixel jitter instead of nominal pixel centers.
+    A single offset is valid only if every usable sensor ray agrees to 0.001 px.
+    """
+    p=np.asarray(position);k=np.asarray(intrinsic)
+    if p.ndim!=3 or p.shape[2]!=4 or k.shape!=(3,3) or not np.isfinite(k).all():
+        raise PrefixError('Invalid sensor projection input')
+    cv=p[:,:,:3]*[1.,-1.,-1.]
+    valid=(p[:,:,3]<1)&np.isfinite(cv).all(axis=-1)&(cv[:,:,2]>.05)
+    if valid.sum()<20:raise PrefixError('Insufficient sensor rays')
+    v,u=np.indices(p.shape[:2]);uv=cv[valid]@k.T
+    offsets=uv[:,:2]/uv[:,2,None]-np.stack([u,v],axis=-1)[valid]
+    offset=np.median(offsets,axis=0)
+    if (not np.isfinite(offsets).all() or np.any(offset<0) or np.any(offset>1)
+            or np.max(np.abs(offsets-offset))>.001):
+        raise PrefixError('Sensor rays disagree with declared projection')
+    return tuple(map(float,offset))
+
+
+def locate_blocks(frames,*,max_uncertainty_m=.006,fuse_views=False):
     from scipy.ndimage import label
     clouds=[[] for _ in range(3)]
     view_ids=[[] for _ in range(3)]
     counts=[[] for _ in range(3)]
+    calibration_errors=[]
     for view_id,frame in enumerate(frames):
         rgb,depth,k,e=map(np.asarray,(frame.rgb,frame.depth,frame.intrinsic,frame.extrinsic))
         if (rgb.dtype!=np.uint8 or rgb.ndim!=3 or rgb.shape[2]!=3
@@ -32,11 +56,31 @@ def locate_blocks(frames,*,max_uncertainty_m=.006):
                 or abs(np.linalg.det(k))<1e-9 or abs(np.linalg.det(e[:,:3]))<1e-9):
             raise PrefixError('Invalid RGB-D calibration/shape')
         v,u=np.indices(depth.shape)
-        rays=np.stack((u+.5,v+.5,np.ones_like(u)),axis=-1)@np.linalg.inv(k).T
+        offset=np.asarray(frame.pixel_offset,float)
+        if offset.shape!=(2,) or not np.isfinite(offset).all() or np.any(offset<0) or np.any(offset>1):
+            raise PrefixError('Invalid calibrated pixel offset')
+        rays=np.stack((u+offset[0],v+offset[1],np.ones_like(u)),axis=-1)@np.linalg.inv(k).T
         world=(rays*depth[...,None]-e[:,3])@np.linalg.inv(e[:,:3]).T
         valid=(np.isfinite(depth)&(depth>0)&np.isfinite(world).all(axis=-1)
                &(np.abs(world[:,:,0])<.5)&(np.abs(world[:,:,1])<.5)
                &(world[:,:,2]>.65)&(world[:,:,2]<1.15))
+        calibration_error=0.
+        if fuse_views:
+            model=np.asarray(frame.camera_to_world,float)
+            cv_from_gl=np.diag([1.,-1.,-1.,1.])
+            if (model.shape!=(4,4) or not np.isfinite(model).all()
+                    or not np.allclose(model[3],[0,0,0,1],atol=1e-9,rtol=0)
+                    or np.max(np.abs(e@model-cv_from_gl[:3]))>1e-6):
+                raise PrefixError('Extrinsic disagrees with native camera pose calibration')
+            # Independent renderer camera-to-world matrix checks the declared CV
+            # extrinsic; it is not inferred from cube positions or adjusted to fit.
+            gl=rays*depth[:,:,None]*[1.,-1.,-1.]
+            model_world=gl@model[:3,:3].T+model[:3,3]
+            if valid.any():
+                registration=float(np.max(np.abs((model_world-world)[valid])))
+                ray_bound=.001*float(depth[valid].max())*float(np.abs(np.linalg.inv(e[:,:3])@np.linalg.inv(k)[:,:2]).sum(axis=1).max())
+                calibration_error=registration+ray_bound
+        calibration_errors.append(calibration_error)
         channels=rgb.astype(float)
         for i,c in enumerate((2,0,1)):
             others=np.max(channels[:,:,[j for j in range(3) if j!=c]],axis=-1)
@@ -53,26 +97,58 @@ def locate_blocks(frames,*,max_uncertainty_m=.006):
     centers=[];audit=[]
     for i,views in enumerate(clouds):
         if not views:raise PrefixError('Missing RGB-D evidence for color '+str(i))
-        candidates=[]
+        candidates=[];tops=[];per_view=[];excluded=[]
         for view,points in enumerate(views):
             top_z=np.quantile(points[:,2],.995)
             # Colored reflections on the table are not part of the cube's top.
             top=points[points[:,2]>=top_z-.0003]
-            if len(top)<20:continue
+            if len(top)<20:
+                excluded.append(dict(view=view_ids[i][view],reason='insufficient_top_pixels'));continue
             lo,hi=np.quantile(top,[.001,.999],axis=0);span=hi-lo
-            if np.any(span[:2]<.04) or np.any(span[:2]>.051):continue
+            if fuse_views and np.any(span[:2]>.05):
+                raise PrefixError('Overwide individual view for color '+str(i)+' view '+str(view_ids[i][view]))
+            if np.any(span[:2]<.04) or np.any(span[:2]>.051):
+                excluded.append(dict(view=view_ids[i][view],reason='incomplete_top',span_m=span.tolist()));continue
             uncertainty=np.maximum(0.,(.05-span[:2])/2)
             center=(lo+hi)/2;center[2]=float(np.median(top[:,2]))-.025
             candidates.append((float(uncertainty.max()),-len(top),center,lo,hi,view))
+            tops.append(top)
+            per_view.append(dict(view=view_ids[i][view],center_m=center.tolist(),
+                bounds_m=[lo.tolist(),hi.tolist()],raw_bounds_m=[top.min(axis=0).tolist(),top.max(axis=0).tolist()],
+                span_m=span.tolist(),top_pixels=len(top),pixel_offset=list(frames[view_ids[i][view]].pixel_offset),
+                calibration_error_bound_m=calibration_errors[view_ids[i][view]]))
         if not candidates:raise PrefixError('Missing complete visible top face '+str(i))
         uncertainty,negative_pixels,center,lo,hi,view=min(candidates,key=lambda x:x[:2])
+        fusion={}
+        if fuse_views:
+            # Do not let quantile trimming hide a shifted camera or a wide union.
+            union=np.concatenate(tops);lo=union.min(axis=0);hi=union.max(axis=0)
+            span=hi-lo
+            if np.any(span[:2]>.05):
+                raise PrefixError('Inconsistent multi-view width exceeds 50 mm for color '+str(i)+': '+str(span[:2]))
+            planes=[float(np.median(t[:,2])) for t in tops]
+            if np.ptp(planes)>.0003:raise PrefixError('Multi-view top planes disagree')
+            # Every accepted measured point must lie inside the same known 50 mm face.
+            calibration_error=max(v['calibration_error_bound_m'] for v in per_view)
+            lower=hi[:2]-.025-calibration_error;upper=lo[:2]+.025+calibration_error
+            center=np.r_[(lower+upper)/2,float(np.median(union[:,2]))-.025]
+            uncertainty=float(np.max((upper-lower)/2));negative_pixels=-len(union)
+            fusion=dict(per_view=per_view,excluded_views=excluded,raw_union_span_m=span.tolist(),
+                calibration_error_bound_m=calibration_error,
+                interval_assumption='registered native camera pose and known axis-aligned 50 mm top face; not an external-camera calibration certificate',
+                center_interval_m=[lower.tolist(),upper.tolist()],
+                pair_differences=[dict(views=[a['view'],b['view']],
+                    center_delta_m=(np.array(b['center_m'])-a['center_m']).tolist(),
+                    bounds_delta_m=(np.array(b['bounds_m'])-a['bounds_m']).tolist())
+                    for n,a in enumerate(per_view) for b in per_view[n+1:]],
+                extra_view_moves=0,source_mode='calibrated_consistent_union')
         if uncertainty>max_uncertainty_m:
             raise PrefixError('Visual centering uncertainty exceeds limit for color '+str(i)+': '+str(uncertainty))
         centers.append(center)
         audit.append(dict(color=('blue','red','green')[i],pixels_per_view=counts[i],
                           bounds_m=[lo.tolist(),hi.tolist()],center_m=center.tolist(),
                           chosen_visible_view=view_ids[i][view],top_pixels=-negative_pixels,centering_interval_radius_m=uncertainty,
-                          source='actual_color_optical_depth_calibration'))
+                          source='actual_color_optical_depth_calibration',**fusion))
     centers=np.asarray(centers)
     if min(np.linalg.norm(centers[a]-centers[b]) for a,b in ((0,1),(0,2),(1,2)))<.06:
         raise PrefixError('Visual identities overlap')

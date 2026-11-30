@@ -13,7 +13,7 @@ def save(path,value):
 
 def capture_frames(cameras,obs):
     import numpy as np
-    from scripts.rgbd_prefix import Frame
+    from scripts.rgbd_prefix import Frame,sensor_pixel_offset
     devices=[cameras.static_camera_list[cameras.head_camera_id],cameras.left_camera,cameras.right_camera,cameras.third_camera]
     names=('head_camera','left_camera','right_camera','third_camera')
     frames=[]
@@ -23,7 +23,8 @@ def capture_frames(cameras,obs):
         depth[(p[:,:,3]>=1)|~np.isfinite(depth)|(depth<=0)]=0
         rgb=(camera.get_picture('Color')*255).clip(0,255).astype(np.uint8)[:,:,:3]
         if not np.array_equal(rgb,obs['images'][name]):raise ValueError('RGB/depth exposures differ')
-        frames.append(Frame(rgb,depth,camera.get_intrinsic_matrix(),camera.get_extrinsic_matrix()))
+        intrinsic=camera.get_intrinsic_matrix()
+        frames.append(Frame(rgb,depth,intrinsic,camera.get_extrinsic_matrix(),sensor_pixel_offset(p,intrinsic),camera.get_model_matrix()))
     return frames
 
 
@@ -93,7 +94,7 @@ def main():
         obs=session.observe()
         frames=capture_frames(task.cameras,obs)
         for i,frame in enumerate(frames):
-            np.savez_compressed(out/'sensors'/f'initial-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic)
+            np.savez_compressed(out/'sensors'/f'initial-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic,pixel_offset=frame.pixel_offset,camera_to_world=frame.camera_to_world)
         # Robot-only visibility motion. No visual position estimate or layout value
         # is available here. These are recorded prefix requests and warmup inputs.
         for index in range(3):
@@ -110,7 +111,7 @@ def main():
             if not accepted:raise ValueError('Viewing request refused: '+str(task.last_action_result))
         obs=session.observe();frames=capture_frames(task.cameras,obs)
         for i,frame in enumerate(frames):
-            np.savez_compressed(out/'sensors'/f'visible-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic)
+            np.savez_compressed(out/'sensors'/f'visible-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic,pixel_offset=frame.pixel_offset,camera_to_world=frame.camera_to_world)
         centers,visual=locate_blocks(frames)
         offset=pad_offset(json.loads((ROOT/'env_cfg/stack_blocks_triarm_contact.json').read_text()))
         save(out/'vision.json',dict(measurements=visual,pad_offset_m=offset))
@@ -129,8 +130,8 @@ def main():
             if not accepted:raise ValueError('Camera centering request refused: '+str(task.last_action_result))
         obs=session.observe();frames=capture_frames(task.cameras,obs)
         for i,frame in enumerate(frames):
-            np.savez_compressed(out/'sensors'/f'fine-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic)
-        fine,fine_audit=locate_blocks(frames,max_uncertainty_m=.0004)
+            np.savez_compressed(out/'sensors'/f'fine-{i}.npz',rgb=frame.rgb,depth=frame.depth,intrinsic=frame.intrinsic,extrinsic=frame.extrinsic,pixel_offset=frame.pixel_offset,camera_to_world=frame.camera_to_world)
+        fine,fine_audit=locate_blocks(frames,max_uncertainty_m=.0004,fuse_views=True)
         save(out/'vision-refined.json',dict(measurements=fine_audit))
         centers=validate_refinement(centers,fine)
         controller=Prefix(centers,offset,kinematics=kinematics)
