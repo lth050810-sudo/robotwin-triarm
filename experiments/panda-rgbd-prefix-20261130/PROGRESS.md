@@ -103,3 +103,20 @@ Later three-model identical takeover is still a required acceptance gate, not a
 result of these prefix tests: live global EE preparation has shown differing
 physical step counts between resets. Saved inputs/RNG are auditable but are not
 by themselves a complete restorable physics/contact/solver state.
+
+## Terminal qualification outcome
+
+All twenty registered fresh resets completed: 17/20. Layouts 2201=5/5,
+2202=4/5,2203=5/5,2204=3/5. No hidden retries or substitutions.
+2204 r1/r3 stopped on green visual uncertainty0.413522mm>0.400mm;
+2202 r4 reproduced the cube/table support-evidence boundary at step4869.
+Twenty distinct episode generations and all layout bindings independently match.
+All17 gates pass the supplemental hold/staging audit. Frozen input hashes unchanged.
+Root and mirror baseline1350 hashes unchanged; five new source files match root,
+runtime and mirror. Current sync status and direct hashes archived.
+Final report: REPORT.md. Full evidence shared;1.2MB summary bundle downloaded and
+SHA-256 verified. Core1141/1141; post-review/archive regression fixtures10/10.
+The initial offline summary failed on legitimate FREE-arm None samples; failure
+retained and a RED-to-GREEN regression added. No native case rerun or altered.
+Qualification FAILED. No freeze or12-model run. Further protocol changes and
+verified identical physical takeover require the next confirmed plan.

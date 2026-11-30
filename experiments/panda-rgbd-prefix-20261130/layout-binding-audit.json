@@ -1,0 +1,187 @@
+{
+  "passed": true,
+  "manifest_sha256": "7eecd0ef57c2bc06dba3a1376a76a0d251ed9b223a3d23005f3949de5c5e1a8b",
+  "cases": [
+    {
+      "case": "2026112201-r1",
+      "passed": true,
+      "layout_id": "layout-045933f609fa4fadbeb387b3",
+      "goal_xy": [
+        0.004,
+        -0.083
+      ]
+    },
+    {
+      "case": "2026112202-r1",
+      "passed": true,
+      "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf",
+      "goal_xy": [
+        -0.004,
+        -0.077
+      ]
+    },
+    {
+      "case": "2026112203-r1",
+      "passed": true,
+      "layout_id": "layout-37e9a49371beceb8b46fbd23",
+      "goal_xy": [
+        -0.004267568443,
+        -0.073483778244
+      ]
+    },
+    {
+      "case": "2026112204-r1",
+      "passed": true,
+      "layout_id": "layout-240021355d71ad6bbe229ca4",
+      "goal_xy": [
+        -0.006368481942,
+        -0.082073783123
+      ]
+    },
+    {
+      "case": "2026112201-r2",
+      "passed": true,
+      "layout_id": "layout-045933f609fa4fadbeb387b3",
+      "goal_xy": [
+        0.004,
+        -0.083
+      ]
+    },
+    {
+      "case": "2026112202-r2",
+      "passed": true,
+      "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf",
+      "goal_xy": [
+        -0.004,
+        -0.077
+      ]
+    },
+    {
+      "case": "2026112203-r2",
+      "passed": true,
+      "layout_id": "layout-37e9a49371beceb8b46fbd23",
+      "goal_xy": [
+        -0.004267568443,
+        -0.073483778244
+      ]
+    },
+    {
+      "case": "2026112204-r2",
+      "passed": true,
+      "layout_id": "layout-240021355d71ad6bbe229ca4",
+      "goal_xy": [
+        -0.006368481942,
+        -0.082073783123
+      ]
+    },
+    {
+      "case": "2026112201-r3",
+      "passed": true,
+      "layout_id": "layout-045933f609fa4fadbeb387b3",
+      "goal_xy": [
+        0.004,
+        -0.083
+      ]
+    },
+    {
+      "case": "2026112202-r3",
+      "passed": true,
+      "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf",
+      "goal_xy": [
+        -0.004,
+        -0.077
+      ]
+    },
+    {
+      "case": "2026112203-r3",
+      "passed": true,
+      "layout_id": "layout-37e9a49371beceb8b46fbd23",
+      "goal_xy": [
+        -0.004267568443,
+        -0.073483778244
+      ]
+    },
+    {
+      "case": "2026112204-r3",
+      "passed": true,
+      "layout_id": "layout-240021355d71ad6bbe229ca4",
+      "goal_xy": [
+        -0.006368481942,
+        -0.082073783123
+      ]
+    },
+    {
+      "case": "2026112201-r4",
+      "passed": true,
+      "layout_id": "layout-045933f609fa4fadbeb387b3",
+      "goal_xy": [
+        0.004,
+        -0.083
+      ]
+    },
+    {
+      "case": "2026112202-r4",
+      "passed": true,
+      "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf",
+      "goal_xy": [
+        -0.004,
+        -0.077
+      ]
+    },
+    {
+      "case": "2026112203-r4",
+      "passed": true,
+      "layout_id": "layout-37e9a49371beceb8b46fbd23",
+      "goal_xy": [
+        -0.004267568443,
+        -0.073483778244
+      ]
+    },
+    {
+      "case": "2026112204-r4",
+      "passed": true,
+      "layout_id": "layout-240021355d71ad6bbe229ca4",
+      "goal_xy": [
+        -0.006368481942,
+        -0.082073783123
+      ]
+    },
+    {
+      "case": "2026112201-r5",
+      "passed": true,
+      "layout_id": "layout-045933f609fa4fadbeb387b3",
+      "goal_xy": [
+        0.004,
+        -0.083
+      ]
+    },
+    {
+      "case": "2026112202-r5",
+      "passed": true,
+      "layout_id": "layout-d16a5aaba88bb9f6d7d3eeaf",
+      "goal_xy": [
+        -0.004,
+        -0.077
+      ]
+    },
+    {
+      "case": "2026112203-r5",
+      "passed": true,
+      "layout_id": "layout-37e9a49371beceb8b46fbd23",
+      "goal_xy": [
+        -0.004267568443,
+        -0.073483778244
+      ]
+    },
+    {
+      "case": "2026112204-r5",
+      "passed": true,
+      "layout_id": "layout-240021355d71ad6bbe229ca4",
+      "goal_xy": [
+        -0.006368481942,
+        -0.082073783123
+      ]
+    }
+  ],
+  "note": "2201 and 2202 intentionally share pickup starts and differ in stack goal. Manifest is audit-only, never a controller input."
+}

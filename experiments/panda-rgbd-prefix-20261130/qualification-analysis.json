@@ -1,0 +1,1506 @@
+{
+  "registration_sha256": "079d93a133f7e1034e302a7949485597d149f42aa4e035dbd3a0a4726b5ad697",
+  "complete": true,
+  "passed": 17,
+  "total": 20,
+  "by_layout": {
+    "2026112201": {
+      "passed": 5,
+      "completed": 5,
+      "total": 5
+    },
+    "2026112202": {
+      "passed": 4,
+      "completed": 5,
+      "total": 5
+    },
+    "2026112203": {
+      "passed": 5,
+      "completed": 5,
+      "total": 5
+    },
+    "2026112204": {
+      "passed": 3,
+      "completed": 5,
+      "total": 5
+    }
+  },
+  "unique_episode_generations": 20,
+  "twenty_independent_episode_ids": true,
+  "changed_registered_inputs": [],
+  "qualified": false,
+  "freeze_authorized": false,
+  "model_comparisons_started": false,
+  "exact_three_model_takeover_pairing_proven": false,
+  "cases": [
+    {
+      "case": "2026112201-r1",
+      "layout_seed": 2026112201,
+      "repeat": 1,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "64be8c843be94ae8bb3f4fe775b02eb1",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8598,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112201-r1/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8598,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5797,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00026608098596452544,
+            0.0001423420282744281,
+            0.0008938703048456675
+          ],
+          [
+            2.663311379769162e-06,
+            1.2762818715761348e-06,
+            6.659116859819569e-06
+          ],
+          [
+            9.351528868963704e-07,
+            3.888464815970938e-06,
+            1.6075779429414183e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112202-r1",
+      "layout_seed": 2026112202,
+      "repeat": 1,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "6cc9e9a9c3214e86868325d7b99ac893",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8587,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112202-r1/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8587,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5786,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00028165750225041773,
+            0.00027136263844187297,
+            0.0008848701715989948
+          ],
+          [
+            2.9599496567944694e-06,
+            6.728705988778838e-07,
+            6.897543363026948e-06
+          ],
+          [
+            6.28444177129886e-07,
+            4.514637714198022e-06,
+            1.6731421363491705e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112203-r1",
+      "layout_seed": 2026112203,
+      "repeat": 1,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "aefb0a8ba78743f1bc4294cb012a1ff8",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8638,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112203-r1/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8638,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5837,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.0002571842332225408,
+            0.00016811191238870482,
+            0.0009112118173463246
+          ],
+          [
+            3.081056842157981e-06,
+            1.1651453434430303e-06,
+            6.241889000668799e-06
+          ],
+          [
+            1.0594816859596512e-06,
+            6.464505465680892e-06,
+            1.792351271712178e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112204-r1",
+      "layout_seed": 2026112204,
+      "repeat": 1,
+      "completed": true,
+      "qualified": false,
+      "gate_reached": false,
+      "episode_generation": "f1acdb9f69514c668f2623615cb77abe",
+      "actual_requests": 6,
+      "last_phase": "camera_center",
+      "last_step": 3480,
+      "reason": null,
+      "detail": null,
+      "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/rgbd-prefix-qualification-20261130-miaet6tx/runtime-src/scripts/run_rgbd_prefix.py\", line 133, in main\n    fine,fine_audit=locate_blocks(frames,max_uncertainty_m=.0004)\n  File \"/root/robotwin-triarm/experiments/rgbd-prefix-qualification-20261130-miaet6tx/runtime-src/scripts/rgbd_prefix.py\", line 70, in locate_blocks\n    raise PrefixError('Visual centering uncertainty exceeds limit for color '+str(i)+': '+str(uncertainty))\nscripts.rgbd_prefix.PrefixError: Visual centering uncertainty exceeds limit for color 2: 0.0004135216436626614\n",
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112204-r1/attempt",
+      "last_operation": "ee",
+      "last_physical_samples": []
+    },
+    {
+      "case": "2026112201-r2",
+      "layout_seed": 2026112201,
+      "repeat": 2,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "e3f3494da35d4352916f26ac8a0368c3",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8594,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112201-r2/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8594,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5793,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00026556048937245724,
+            0.00014105492562477978,
+            0.0008933928565354465
+          ],
+          [
+            2.9647328085857794e-06,
+            1.2551502596575004e-06,
+            6.718717464493373e-06
+          ],
+          [
+            1.7040232341229006e-06,
+            4.444526405023019e-06,
+            1.6552623045340553e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112202-r2",
+      "layout_seed": 2026112202,
+      "repeat": 2,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "46b6efbb13a8446ca6932af10f6b5253",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8595,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112202-r2/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8595,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5794,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00026304503990499765,
+            0.00011453541755664792,
+            0.000895001475970103
+          ],
+          [
+            2.8310260213049165e-06,
+            7.921741142918881e-07,
+            7.016742314736035e-06
+          ],
+          [
+            5.734649749251225e-07,
+            4.269531300060692e-06,
+            1.6492997356509775e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112203-r2",
+      "layout_seed": 2026112203,
+      "repeat": 2,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "ffbe5ddd424c43c5be32bc30851d4684",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8636,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112203-r2/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8636,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5835,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00024790049422820926,
+            7.750560636179266e-05,
+            0.0009156826042865385
+          ],
+          [
+            3.1347342771270714e-06,
+            9.658917137084222e-07,
+            6.539906631242154e-06
+          ],
+          [
+            7.0103328523273e-07,
+            4.23867870223138e-05,
+            1.7744697491162142e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112204-r2",
+      "layout_seed": 2026112204,
+      "repeat": 2,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "5342caa6c41e4fa4b08de68ee3b7ca30",
+      "actual_requests": 50,
+      "last_phase": "stage_blue",
+      "last_step": 8719,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112204-r2/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 50,
+        "step": 8719,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 50,
+        "physics_steps": 5918,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "0ad89c3cba01b7fa13165bb2c07adefc6ffaf2c68ce9c9e4141ee5febd6db65e",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.0002571485995583548,
+            0.0001558518171979259,
+            0.000912941388122479
+          ],
+          [
+            3.1016106804004906e-06,
+            1.2380706759101967e-06,
+            6.420699766418458e-06
+          ],
+          [
+            1.664531050564813e-06,
+            3.354996527038523e-06,
+            1.547972790394425e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112201-r3",
+      "layout_seed": 2026112201,
+      "repeat": 3,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "00b41f33e5ad41fb960f75618c0ee57c",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8587,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112201-r3/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8587,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5786,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00028165750225041773,
+            0.00027136263844187297,
+            0.0008848701715989948
+          ],
+          [
+            2.9599496567944694e-06,
+            6.728705988778838e-07,
+            6.897543363026948e-06
+          ],
+          [
+            6.28444177129886e-07,
+            4.514637714198022e-06,
+            1.6731421363491705e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112202-r3",
+      "layout_seed": 2026112202,
+      "repeat": 3,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "2c1db29bd6b947bfa0b2946b5f9efbbb",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8599,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112202-r3/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8599,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5798,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00026784960124600146,
+            0.00014228321103240682,
+            0.0008939883314211805
+          ],
+          [
+            2.9632954149927393e-06,
+            1.2175152678817192e-06,
+            7.135972422300796e-06
+          ],
+          [
+            1.1277255009389114e-06,
+            4.126063764819943e-06,
+            1.6194983241346605e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112203-r3",
+      "layout_seed": 2026112203,
+      "repeat": 3,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "35900375764545528d2db0fe2c1320ba",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8618,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112203-r3/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8618,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5817,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00025961337311806304,
+            0.0001744544734782888,
+            0.0009121063382697692
+          ],
+          [
+            3.329088153647408e-06,
+            1.140985872963296e-06,
+            6.122675185515902e-06
+          ],
+          [
+            8.366636126307114e-07,
+            5.995305905476256e-06,
+            1.7804299966561743e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112204-r3",
+      "layout_seed": 2026112204,
+      "repeat": 3,
+      "completed": true,
+      "qualified": false,
+      "gate_reached": false,
+      "episode_generation": "c18dd6fb1ee745789e800d613ab8483f",
+      "actual_requests": 6,
+      "last_phase": "camera_center",
+      "last_step": 3480,
+      "reason": null,
+      "detail": null,
+      "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/rgbd-prefix-qualification-20261130-miaet6tx/runtime-src/scripts/run_rgbd_prefix.py\", line 133, in main\n    fine,fine_audit=locate_blocks(frames,max_uncertainty_m=.0004)\n  File \"/root/robotwin-triarm/experiments/rgbd-prefix-qualification-20261130-miaet6tx/runtime-src/scripts/rgbd_prefix.py\", line 70, in locate_blocks\n    raise PrefixError('Visual centering uncertainty exceeds limit for color '+str(i)+': '+str(uncertainty))\nscripts.rgbd_prefix.PrefixError: Visual centering uncertainty exceeds limit for color 2: 0.0004135216436626614\n",
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "FREE",
+        "arm_1": "FREE",
+        "arm_2": "FREE"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112204-r3/attempt",
+      "last_operation": "ee",
+      "last_physical_samples": []
+    },
+    {
+      "case": "2026112201-r4",
+      "layout_seed": 2026112201,
+      "repeat": 4,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "1436f87590aa4b4bbed9f50ce3c045a4",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8587,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112201-r4/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8587,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5786,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00028165750225041773,
+            0.00027136263844187297,
+            0.0008848701715989948
+          ],
+          [
+            2.9599496567944694e-06,
+            6.728705988778838e-07,
+            6.897543363026948e-06
+          ],
+          [
+            6.28444177129886e-07,
+            4.514637714198022e-06,
+            1.6731421363491705e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112202-r4",
+      "layout_seed": 2026112202,
+      "repeat": 4,
+      "completed": true,
+      "qualified": false,
+      "gate_reached": false,
+      "episode_generation": "f1c30a68386f498b9bdc455cd794bf31",
+      "actual_requests": 21,
+      "last_phase": "secure",
+      "last_step": 4869,
+      "reason": "WORLD_UNVERIFIED",
+      "detail": "Native collision has no valid controlled-contact evidence: ('stack_screen_cube_0_55', 'table_5')",
+      "error": "Traceback (most recent call last):\n  File \"/root/robotwin-triarm/experiments/rgbd-prefix-qualification-20261130-miaet6tx/runtime-src/scripts/run_rgbd_prefix.py\", line 175, in main\n    if not accepted:raise ValueError('Preparation request refused: '+str(task.last_action_result))\nValueError: Preparation request refused: {'success': False, 'accepted': False, 'executed_steps': 10, 'sim_step': 4869, 'sim_time': 19.47600092506036, 'policy_contact': {'protocol': 'policy_contact_v2', 'embodiment': 'franka_panda_triarm', 'arm_joint_dims': [7, 7, 7], 'episode_generation': 'f1c30a68386f498b9bdc455cd794bf31', 'next_sequence': 21, 'states': {'arm_0': 'FAULT', 'arm_1': 'FAULT', 'arm_2': 'FAULT'}, 'gripper_targets': {'arm_0': 0.6022902671247721, 'arm_1': 0.6028518080711365, 'arm_2': 0.6033198442310095}, 'release_adjustment': None, 'completion': {'physical_task_success': False, 'arms': {'left': {'valid': True, 'position_error_m': 0.12779878071196096, 'rotation_error_rad': 0.12759291074426798, 'at_home': False}, 'right': {'valid': True, 'position_error_m': 0.1275983153196244, 'rotation_error_rad': 0.12757446760306154, 'at_home': False}, 'third': {'valid': True, 'position_error_m': 0.20390290668803587, 'rotation_error_rad': 0.1274591163621344, 'at_home': False}}, 'position_tolerance_m': 0.005, 'rotation_tolerance_rad': 0.05, 'all_arms_home': False}, 'pending': None}, 'safety_abort': True, 'reason': 'WORLD_UNVERIFIED', 'execution': {'success': False, 'stage': 'after_step', 'safety_abort': True, 'accepted': False, 'reason': 'WORLD_UNVERIFIED', 'detail': \"Native collision has no valid controlled-contact evidence: ('stack_screen_cube_0_55', 'table_5')\", 'elapsed_s': 0.022142037749290466}, 'stage': 'after_step', 'detail': \"Native collision has no valid controlled-contact evidence: ('stack_screen_cube_0_55', 'table_5')\"}\n",
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": false,
+        "failures": [
+          "unclassified_query_rejection"
+        ],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "FAULT",
+        "arm_1": "FAULT",
+        "arm_2": "FAULT"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112202-r4/attempt",
+      "last_operation": "qpos",
+      "last_physical_samples": [
+        {
+          "arm": "arm_0",
+          "slip_m": 3.474547389155926e-05,
+          "turn_rad": 0.0024924262887776067,
+          "support": {
+            "step": 4869,
+            "actual_contact": false,
+            "near_contact": true,
+            "force_N": 0.0,
+            "bottom_m": 0.7399999680495967,
+            "height_m": 0.74
+          },
+          "support_separations_m": [
+            3.1311064958572388e-06,
+            3.818422555923462e-07,
+            2.907589077949524e-06,
+            1.5832483768463135e-07
+          ],
+          "support_impulses": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "arm_1",
+          "slip_m": 2.7623099150335443e-05,
+          "turn_rad": 0.0020726931576777676,
+          "support": {
+            "step": 4869,
+            "actual_contact": false,
+            "near_contact": true,
+            "force_N": 0.0,
+            "bottom_m": 0.7400234312870453,
+            "height_m": 0.74
+          },
+          "support_separations_m": [
+            1.5469267964363098e-05,
+            2.6727095246315002e-05,
+            1.1490657925605774e-05,
+            2.2748485207557678e-05
+          ],
+          "support_impulses": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "arm_2",
+          "slip_m": 4.732747679810636e-05,
+          "turn_rad": 0.0019885907963194515,
+          "support": {
+            "step": 4869,
+            "actual_contact": true,
+            "near_contact": true,
+            "force_N": 0.28292875251675365,
+            "bottom_m": 0.7399996383858707,
+            "height_m": 0.74
+          },
+          "support_separations_m": [
+            -1.9185245037078857e-07,
+            2.4400651454925537e-07,
+            -5.4016709327697754e-08,
+            3.818422555923462e-07
+          ],
+          "support_impulses": [
+            [
+              0.0,
+              0.0,
+              0.0004651570925489068
+            ],
+            [
+              0.0,
+              0.0,
+              0.00025571638252586126
+            ],
+            [
+              0.0,
+              0.0,
+              0.00010658490646164864
+            ],
+            [
+              0.0,
+              0.0,
+              0.00030425668228417635
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "2026112203-r4",
+      "layout_seed": 2026112203,
+      "repeat": 4,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "8c8d6cf1e84e477a805152ecb535ef9c",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8634,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112203-r4/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8634,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5833,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.000254875409098446,
+            0.00013815588044145677,
+            0.0009136559326157201
+          ],
+          [
+            3.4026364573724877e-06,
+            9.42136578890862e-07,
+            6.122692958854259e-06
+          ],
+          [
+            4.044242658818309e-07,
+            0.00011394694906805003,
+            1.6612208528998806e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112204-r4",
+      "layout_seed": 2026112204,
+      "repeat": 4,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "250b22b9e90c4dfbaf909db3bddc27d9",
+      "actual_requests": 50,
+      "last_phase": "stage_blue",
+      "last_step": 8711,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112204-r4/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 50,
+        "step": 8711,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 50,
+        "physics_steps": 5910,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "0ad89c3cba01b7fa13165bb2c07adefc6ffaf2c68ce9c9e4141ee5febd6db65e",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.0002583536544040928,
+            0.00015640224580331513,
+            0.0009135369406368943
+          ],
+          [
+            3.0475417473752042e-06,
+            1.2468147656402584e-06,
+            6.480305489553473e-06
+          ],
+          [
+            7.958018889003826e-07,
+            3.357307380658092e-06,
+            1.553932663700408e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112201-r5",
+      "layout_seed": 2026112201,
+      "repeat": 5,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "0de7fd23396b464bad8ca7943dd3e14b",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8587,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112201-r5/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8587,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5786,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00028165750225041773,
+            0.00027136263844187297,
+            0.0008848701715989948
+          ],
+          [
+            2.9599496567944694e-06,
+            6.728705988778838e-07,
+            6.897543363026948e-06
+          ],
+          [
+            6.28444177129886e-07,
+            4.514637714198022e-06,
+            1.6731421363491705e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112202-r5",
+      "layout_seed": 2026112202,
+      "repeat": 5,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "b5ee5f8db6ad40cd839457407ade5e86",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8587,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112202-r5/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8587,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5786,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00028165750225041773,
+            0.00027136263844187297,
+            0.0008848701715989948
+          ],
+          [
+            2.9599496567944694e-06,
+            6.728705988778838e-07,
+            6.897543363026948e-06
+          ],
+          [
+            6.28444177129886e-07,
+            4.514637714198022e-06,
+            1.6731421363491705e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112203-r5",
+      "layout_seed": 2026112203,
+      "repeat": 5,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "89a3ee9437e242fd9e9ae6c044761aa0",
+      "actual_requests": 49,
+      "last_phase": "stage_blue",
+      "last_step": 8634,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112203-r5/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 49,
+        "step": 8634,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 49,
+        "physics_steps": 5833,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "f58f6e17c9c0a74ad027afd45087e983605805e75e0ed964a1ba91ffbfffb733",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.0002594974392023004,
+            0.00017710243475169835,
+            0.0009122848051730248
+          ],
+          [
+            3.275252536405482e-06,
+            1.0607068264001374e-06,
+            6.301490421245504e-06
+          ],
+          [
+            6.985753951017221e-07,
+            5.308843854939793e-05,
+            1.6492998313744067e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    },
+    {
+      "case": "2026112204-r5",
+      "layout_seed": 2026112204,
+      "repeat": 5,
+      "completed": true,
+      "qualified": true,
+      "gate_reached": true,
+      "episode_generation": "faa3825786b7409389b59cc4e0603c4b",
+      "actual_requests": 50,
+      "last_phase": "stage_blue",
+      "last_step": 8715,
+      "reason": null,
+      "detail": null,
+      "error": null,
+      "source_unchanged": true,
+      "registered_inputs_unchanged": true,
+      "timing": {
+        "passed": true,
+        "failures": [],
+        "counts": {
+          "collision_rejected": 0,
+          "internal_query_timeout": 0,
+          "outer_query_overrun": 0
+        }
+      },
+      "states": {
+        "arm_0": "HELD",
+        "arm_1": "HELD",
+        "arm_2": "HELD"
+      },
+      "path": "/mnt/yy2607004_hs/robotwin-triarm/rgbd-prefix-qualification-20261130-miaet6tx/qualification-v1/runs/2026112204-r5/attempt",
+      "last_operation": "qpos",
+      "gate": {
+        "requests": 50,
+        "step": 8715,
+        "remaining_requests": 223
+      },
+      "handoff_audit": {
+        "passed": true,
+        "prefix_requests": 50,
+        "physics_steps": 5914,
+        "stable_held_steps_checked": 100,
+        "history_matches_actual_requests": true,
+        "all_model_inputs_reconstructed": true,
+        "lag_and_client_buffers_preserved": true,
+        "rng_sha256": "0ad89c3cba01b7fa13165bb2c07adefc6ffaf2c68ce9c9e4141ee5febd6db65e",
+        "remaining_requests": 223,
+        "full_task_success_claimed": false,
+        "three_model_pairing_not_yet_executed": true
+      },
+      "supplemental_hold_staging": {
+        "passed": true,
+        "secure_hold_steps": 200,
+        "staging_axis_errors_m": [
+          [
+            0.00025705613289986676,
+            0.00015526316999645712,
+            0.0009131199627491204
+          ],
+          [
+            2.851458924979511e-06,
+            9.777834165114463e-07,
+            6.599518900474166e-06
+          ],
+          [
+            2.925982562143603e-08,
+            6.110661176256249e-06,
+            1.7685089926500197e-05
+          ]
+        ],
+        "targets_reconstructed_from_visual_measurement_and_fixed_task_constants": true
+      }
+    }
+  ]
+}

@@ -48,6 +48,7 @@ def summarize(root):
             with gzip.open(out/'physical_trace.json.gz','rt') as stream:trace=json.load(stream)
             item['last_physical_samples']=[]
             for sample in (trace[-1].get('samples',[]) if trace else []):
+                if sample is None:continue  # FREE arms have no controlled-contact sample.
                 support=sample.get('support_sample',{})
                 # Physical geometry belongs exclusively to post-run diagnostics.
                 item['last_physical_samples'].append(dict(arm=sample.get('arm'),
