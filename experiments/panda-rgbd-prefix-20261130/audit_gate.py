@@ -1,4 +1,8 @@
-"""Independently reconstruct causal handoff inputs from actual request records."""
+"""Independently reconstruct causal handoff inputs from actual request records.
+
+Post-review version adds independent hold/staging adjudication. qualification-v1
+retains its original registered auditor and receives a separate read-only report.
+"""
 import argparse,gzip,hashlib,json,pickle,sys
 from pathlib import Path
 import numpy as np
@@ -51,10 +55,13 @@ def audit(out,src):
     rng_sha=hashlib.sha256(snapshot['generator_state'].numpy().tobytes()).hexdigest()
     assert rng_sha==read(out/'warmup-gate.json')['rng']
     assert result['source_unchanged'] and result['validation']['passed'] and result['timing']['passed']
+    from supplemental_audit import verify_hold_and_staging
+    staging=verify_hold_and_staging(rows,read(out/'vision-refined.json'),observation(n)['ee'])
     return dict(passed=True,prefix_requests=n,physics_steps=end-start,stable_held_steps_checked=100,
                 history_matches_actual_requests=True,all_model_inputs_reconstructed=True,
                 lag_and_client_buffers_preserved=True,rng_sha256=rng_sha,remaining_requests=223,
-                full_task_success_claimed=False,three_model_pairing_not_yet_executed=True)
+                full_task_success_claimed=False,three_model_pairing_not_yet_executed=True,
+                independent_hold_and_staging=staging)
 
 
 if __name__=='__main__':

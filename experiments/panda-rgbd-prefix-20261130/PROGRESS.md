@@ -95,8 +95,8 @@ tests/test_rgbd_prefix.py and tests/test_rgbd_prefix_kinematics.py (latest versi
 Protected preexisting root baseline: 1350 source/config files recorded before
 deployment. Final identity/sync verification pending.
 
-Qualification registration/start pending. The contact-boundary failure is known
-before registration: the fixed matrix must retain it if reproduced, not replace
+Qualification-v1 registered and started with the native candidate at `ff75e87`.
+The contact-boundary failure was known before registration: the fixed matrix must retain it if reproduced, not replace
 it with later successes. No 20/20 or model-performance claim is made.
 
 Later three-model identical takeover is still a required acceptance gate, not a

@@ -1,4 +1,9 @@
-"""Preregistered 4x5 matrix: no substitutions, retries, or silent version changes."""
+"""Preregistered 4x5 matrix: no substitutions, retries, or silent version changes.
+
+Post-review robustness revision. This file was NOT substituted into the already
+registered qualification-v1 run; that run retains its original ff75e87 launcher.
+Any use of this revised launcher requires a fresh registration.
+"""
 import argparse,concurrent.futures,hashlib,json,os,subprocess,time
 from pathlib import Path
 
@@ -6,6 +11,36 @@ BASE=Path('/mnt/yy2607004_hs/robotwin-triarm')
 def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def write(path,value):
     with path.open('x') as f:json.dump(value,f,indent=2)
+
+
+def run_one_case(c,e,src,dst,inputs,*,runner=subprocess.run):
+    out=dst/'runs'/c['id']/'attempt';parent=out.parent;start=time.time()
+    code=None;audit_code=None;result={};errors=[]
+    parent.mkdir(parents=True,exist_ok=False)
+    cmd=['python3','-Bu',str(e/'qualification.py'),'run','--experiment',str(e),
+         '--output',str(out),'--case',str(c['layout_seed']),'--slot',str(c['slot'])]
+    with (parent/'launcher.log').open('x') as stream:
+        try:
+            code=runner(cmd,stdout=stream,stderr=subprocess.STDOUT).returncode
+            if (out/'gate.json').exists():
+                audit_code=runner(['/root/robotwin-runtime-20261024/venv/bin/python','-Bu',str(e/'audit_gate.py'),
+                                   str(out),str(src)],stdout=stream,stderr=subprocess.STDOUT).returncode
+            result=json.loads((out/'result.json').read_text())
+            if not isinstance(result,dict):raise ValueError('Result must be a JSON object')
+        except Exception as error:
+            errors.append(repr(error));result={}
+    unchanged=True
+    for name,expected in inputs.items():
+        try:
+            if sha(name)!=expected:unchanged=False
+        except Exception as error:
+            unchanged=False;errors.append(repr(error))
+    row=dict(**c,exit_code=code,audit_exit_code=audit_code,
+             qualified=bool(code==0 and result.get('qualified') and audit_code==0 and unchanged and not errors),
+             inputs_unchanged=unchanged,infrastructure_error='; '.join(errors) if errors else None,
+             elapsed_s=time.time()-start,path=str(out))
+    write(parent/'launch-result.json',row)
+    return row
 
 
 def main():
@@ -16,7 +51,7 @@ def main():
         dst.mkdir(parents=True,exist_ok=False)
         files={str(p):sha(p) for directory in ('envs','envs_gen','scripts','tests','env_cfg','policy')
                for p in (src/directory).rglob('*') if p.is_file() and p.suffix in ('.py','.yml','.yaml','.json')}
-        for p in [e/'qualification.py',e/'audit_gate.py',e/'suite.py',BASE/'panda-history-20261120-R2/candidate/qpos.pt',
+        for p in [e/'qualification.py',e/'audit_gate.py',e/'supplemental_audit.py',e/'suite.py',BASE/'panda-history-20261120-R2/candidate/qpos.pt',
                   BASE/'panda-immediate-R8/history.npz',BASE/'panda-onpolicy-R13/layouts.json',BASE/'panda-onpolicy-R13/protocol.json',
                   BASE/'panda-rgbd-R30D/sensor.py',BASE/'panda-rgbd-R30BC/geometry.py',BASE/'panda-depth-pilot-R30/measure.py']:
             files[str(p)]=sha(p)
@@ -42,19 +77,7 @@ def main():
         results=[]
         for c in r['cases']:
             if c['slot']!=slot:continue
-            out=dst/'runs'/c['id']/'attempt';start=time.time()
-            cmd=['python3','-Bu',str(e/'qualification.py'),'run','--experiment',str(e),'--output',str(out),'--case',str(c['layout_seed']),'--slot',str(slot)]
-            parent=out.parent;parent.mkdir(parents=True,exist_ok=False)
-            with (parent/'launcher.log').open('x') as f:
-                code=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT).returncode
-                audit_code=None
-                if (out/'gate.json').exists():
-                    audit_code=subprocess.run(['/root/robotwin-runtime-20261024/venv/bin/python','-Bu',str(e/'audit_gate.py'),str(out),str(src)],stdout=f,stderr=subprocess.STDOUT).returncode
-            result=json.loads((out/'result.json').read_text()) if (out/'result.json').exists() else {}
-            unchanged=all(sha(name)==h for name,h in r['inputs'].items())
-            row=dict(**c,exit_code=code,audit_exit_code=audit_code,qualified=bool(result.get('qualified') and audit_code==0 and unchanged),
-                     inputs_unchanged=unchanged,elapsed_s=time.time()-start,path=str(out))
-            write(parent/'launch-result.json',row);results.append(row);print(json.dumps(row),flush=True)
+            row=run_one_case(c,e,src,dst,r['inputs']);results.append(row);print(json.dumps(row),flush=True)
         return results
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         groups=list(pool.map(worker,[0,1,2,3]))
